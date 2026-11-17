@@ -1,0 +1,136 @@
+# More companies for the job collector (attempt 2)
+
+Attempt 1 (the private repo `attempt-1`) reads IT job ads from company careers sites. Its 893 sites come from the exploration chat's company list (`config/targets.csv`, built mainly from job-fair exhibitors), plus 409 employers found on arbeitnow (`config/new_employers.csv`, 604 on an open branch). This repo finds companies that are in **neither** list, **mostly German Mittelstand and startups**, and checks that each one has IT jobs open right now.
+
+**Result (17 Nov 2026): 1,389 new companies** that attempt-1 does not target yet, matched against `targets.csv`, `new_employers.csv` and the open branches as of 17 Nov. Every row has open IT jobs in Germany, the UK or the Netherlands. In short: about 735 Mittelstand firms, 245 startups, 407 other small or mid-sized firms (type unknown, or UK/NL) and 2 large ones.
+
+| Segment | Companies | Tier 1 |
+|---|---|---|
+| `startup` | 26 | 19 |
+| `startup?` | 219 | 87 |
+| `Mittelstand` | 58 | 20 |
+| `Mittelstand?` | 677 | 258 |
+| `SME` | 15 | 0 |
+| `SME?` | 392 | 16 |
+| `large` | 1 | 1 |
+| `large?` | 1 | 1 |
+| **all** | **1389** | **402** |
+
+- **Tier 1** (402): 3+ IT jobs in Germany, or IT jobs in Germany plus a Highlight job or a startup. **Tier 2** (987): the rest, mostly 1–2 IT jobs or jobs only in the UK/NL.
+- **Segment** comes from Wikidata (staff and founding year) where the company has an entry. Otherwise it is a guess, marked with `?`:
+  - `startup?`: a Greenhouse/Lever/Ashby board, or ads written mainly in English
+  - `Mittelstand?`: a German company whose ads are written mainly in German
+  - `large?`: 300+ open jobs
+  - `SME?`: either a small-company job system (Personio, softgarden …) with no ad text to judge, or a firm with jobs only in the UK/NL. Mittelstand is kept for German companies.
+- **Verdicts** (Highlight / Check / Exclude) come from attempt-1's own language rule, run on the ads of the checked boards: 1,094 Highlight, 1,955 Check and 560 Exclude among the IT jobs in scope.
+
+| Job system | Companies |
+|---|---|
+| Personio | 833 |
+| Recruitee | 253 |
+| softgarden | 228 |
+| Teamtailor | 30 |
+| d.vinci | 18 |
+| Greenhouse | 16 |
+| Lever | 11 |
+
+## Files
+
+| File | What it is |
+|---|---|
+| [`new_targets.csv`](new_targets.csv) | The new companies in the format of attempt-1's `config/new_employers.csv` (`source` = `attempt-2`). `notes` says the tier, segment, evidence and job counts, e.g. `new tier 1 (startup – founded 2018, 400 staff (Wikidata)): 24 IT jobs (DE 24), 22 Highlight / 2 Check / 0 Exclude on greenhouse`. `company_ids` is the company's id in attempt-1's `data/companies.csv` if it is listed there; otherwise it is a new `N…` id. |
+| [`research/accounts.csv`](research/accounts.csv) | Every job-board account that was checked (12,425), with jobs, IT jobs per country, verdict counts and status. Use it to avoid checking an account twice. |
+| [`research/cc_accounts.json`](research/cc_accounts.json) | The job-board accounts found in Common Crawl, per job system. |
+| [`discovery/`](discovery) | The scripts that produced the files. See [How to rerun](#how-to-rerun). |
+
+## Add them to attempt-1
+
+Attempt-1 keeps employers from outside the company data in `config/new_employers.csv`, with their own workbook, so append the rows there:
+
+```bash
+cd attempt-1
+tail -n +2 ../Attempt-2/new_targets.csv >> config/new_employers.csv                    # all rows
+# or only tier 1:
+grep -E ',"?new tier 1' ../Attempt-2/new_targets.csv >> config/new_employers.csv
+```
+
+Their jobs then show in the new-employers workbook, with "attempt-2" in its *From* column.
+
+- **Personio, Recruitee, d.vinci, Greenhouse, Lever and Ashby rows** carry `platform` and `slug`, so the collector reads the job system's feed directly. Each one costs one or two requests per run.
+- **softgarden, Teamtailor and coveto rows** point at the public job list, which attempt-1 reads as a careers page. These cost more, because each ad page is opened.
+- **Run time.** Adding everything roughly doubles the number of sites (1,302 → 2,691). Two options:
+  - raise the shard count in `.github/workflows/collect.yml`, e.g. 20 → 40 runners
+  - add tier 1 only (402 rows)
+
+## How they were found
+
+Attempt-1's `discover` step only scans companies that are already in its fair data. This repo starts from the **job systems** instead. Most Mittelstand firms and startups publish their jobs on a hosted board, such as `acme.jobs.personio.de`, `acme.softgarden.io` or `job-boards.greenhouse.io/acme`. Each board is one company.
+
+1. **List the boards.** [Common Crawl](https://commoncrawl.org) publishes an index of every URL it crawled. `cc_accounts.py` reads only the parts of that index that cover the job-system hosts (a few MB per snapshot, five snapshots from June to October 2026). It found 7,065 Greenhouse, 6,859 Workable, 5,162 JOIN, 4,388 Ashby, 4,378 Personio, 2,283 Teamtailor, 1,695 Recruitee, 1,463 softgarden, 1,297 SmartRecruiters, 285 Lever, 97 coveto, 53 d.vinci, 41 d.vinci easy accounts.
+2. **Read each board the way the collector will.** `check_boards.py` imports attempt-1's own code:
+   - the ATS readers for feeds (Personio, Recruitee, d.vinci, Greenhouse, Lever, Ashby)
+   - the page readers for job lists (softgarden, Teamtailor, coveto)
+   - the IT title filter, the country detection and `language.judge()`
+   
+   It counts IT jobs per country and the verdicts, and reads the company's name and website from the board page. It obeys robots.txt and waits 2–4 s between requests to the same host, as the collector does.
+3. **Startup names.** `name_guesses.py` takes employers with IT jobs in Germany from the arbeitnow job API (names only) and active Y Combinator companies with a German or Dutch office. It turns each name into likely Greenhouse/Lever/Ashby accounts, which are then checked like the rest.
+4. **Choose.** `select_new.py` keeps companies that:
+   - have at least one IT job in DE/GB/NL. Places the collector does not recognise are looked up in GeoNames, e.g. "Oberkochen".
+   - have at least one in-profile IT job, i.e. not only support/admin, sales or network jobs
+   - are not public bodies, non-profits, schools, hospitals, care providers, churches, research institutes or staffing agencies
+   - are not already in attempt-1, matched by board account, website domain or name against `targets.csv`, `new_employers.csv`, the open branches and the job systems of the last run
+
+   It then merges several boards of one company into one row, and looks up staff numbers and founding years on Wikidata.
+
+Funnel of this run:
+
+| Step | Count |
+|---|---|
+| Job-board accounts in Common Crawl (5 snapshots) | 35,066 |
+| Accounts checked: all Personio, Recruitee, d.vinci, softgarden, Teamtailor, coveto and Lever; part of Ashby and Greenhouse; plus the startup-name guesses | 12,425 |
+| … board online with jobs | 6,547 |
+| … with IT jobs in Europe | 2,736 |
+| – no IT job in DE/GB/NL | 965 |
+| – already in attempt-1 (list, new employers, open branches) | 142 |
+| – public body, non-profit, school, care or agency | 44 |
+| – only IT support/admin, sales or network jobs | 157 |
+| – duplicate boards merged | 29 |
+| – large firm with fewer than 3 IT jobs in Germany | 10 |
+| **= new targets** | **1,389** |
+
+## How to rerun
+
+You need a local checkout of attempt-1 next to this repo, or `ATTEMPT1=/path/to/attempt-1`, with its dependencies installed (`pip install -e ../attempt-1`). The scripts reuse its code, so the checks match what the collector does.
+
+```bash
+python discovery/cc_accounts.py CC-MAIN-2026-43 CC-MAIN-2026-39 --out research/cc_accounts.json
+python discovery/cc_accounts.py --todo todo.txt
+python discovery/name_guesses.py --out todo-names.txt
+python discovery/check_boards.py todo.txt research/accounts.csv --workers 12        # resumable
+python discovery/check_boards.py todo-names.txt research/accounts.csv --workers 4
+python discovery/select_new.py research/accounts.csv --out new_targets.csv
+pytest -q
+```
+
+## Not done yet
+
+- **Most Ashby and Greenhouse boards.** Common Crawl lists about 4,388 Ashby and 7,065 Greenhouse accounts, mostly US companies. Their APIs sit on one host each, so at 2–4 s per request a full pass takes hours. So far only these were checked:
+  - the startup-name guesses
+  - the Greenhouse boards with German-language pages
+  - the first Ashby accounts (348 Ashby and 414 Greenhouse boards checked in all)
+
+  Run `check_boards.py` again to continue. It skips accounts already in `research/accounts.csv`.
+- **JOIN** (5,162 accounts in Common Crawl; 14,000+ company pages in JOIN's sitemap). JOIN is the job system of many small German firms and startups. Attempt-1 has no JOIN reader:
+  - it reads only the 5 jobs embedded in a company page, without the ad text
+  - when those 5 jobs include no IT job, the sitemap fallback picks up JOIN's own "Stellenbeschreibungen" template pages as if they were jobs
+
+  A JOIN reader would page through the embedded Next.js data and open each ad. JOIN's job sitemap is behind a Cloudflare challenge, so it was left alone.
+- **Workable** (6,859 accounts) and **SmartRecruiters** (1,297). Attempt-1 has no Workable reader. The SmartRecruiters reader sends 8 keyword searches per company, so a full pass is too slow.
+- **Federal Employment Agency (BA) employers.** The job search API lists 4,134 employers with IT ads in Germany. It gives no company websites: the links point to job boards. Guessing their Personio accounts from the names found 1 board in 300 tries, so they were not added. Website discovery per name (as in attempt-1's `discover`) would be the next step.
+- **Segments are guesses** unless Wikidata knows the company (`?` marks a guess). JOIN pages state the staff band ("11-50"), and a JOIN reader would give that for free.
+
+## Notes
+
+- **This repo is public; attempt-1 is private.** No attempt-1 code, data or docs are copied here. The scripts import attempt-1 from a local checkout.
+- Only company job boards are read. Aggregators are not scraped. arbeitnow and Y Combinator are used for company names only, which is the use attempt-1's handoff (§5.3–5.4) allows. No contact data is stored.
+- Place names: [GeoNames](https://www.geonames.org) (CC BY 4.0). Company facts: [Wikidata](https://www.wikidata.org) (CC0). Board lists: [Common Crawl](https://commoncrawl.org) index.

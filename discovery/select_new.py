@@ -24,6 +24,7 @@ from jobcollector.detect import detect
 from jobcollector.registry import TARGET_FIELDS
 from jobcollector.relevance import area
 
+SOURCE = "attempt-2"  # attempt-1 puts rows with a source in config/new_employers.csv and their own workbook
 FEED_PLATFORMS = {"personio", "recruitee", "dvinci", "greenhouse", "lever", "ashby"}
 STARTUP_BOARDS = {"greenhouse", "lever", "ashby"}  # the job systems of VC-backed startups and scale-ups
 ATS_DOMAINS = {"personio.de", "personio.com", "greenhouse.io", "lever.co", "ashbyhq.com", "recruitee.com",
@@ -32,25 +33,31 @@ ATS_DOMAINS = {"personio.de", "personio.com", "greenhouse.io", "lever.co", "ashb
 
 NOT_A_COMPANY = re.compile(
     r"\bggmbh\b|gemeinn(ü|ue)tzig|\be\.\s?v\.?(?=\s|$|,)|eingetragener verein|stiftung|foundation|"  # non-profits
-    r"universit|hochschule|fachhochschule|\bschule\b|school|\bkita\b|"  # education
+    r"universit|hochschule|fachhochschule|hogeschool|\bschule\b|school|college|\bkita\b|"  # education
     r"klinik|krankenhaus|hospital|pflege|senioren|diakon|caritas|\bawo\b|\bdrk\b|rotes kreuz|lebenshilfe|johanniter|"
-    r"malteser|agaplesion|alexianer|helios|asklepios|vivantes|"  # health and social care
+    r"malteser|agaplesion|alexianer|helios|asklepios|vivantes|\bggz\b|zorg|ziekenhuis|\bnhs\b|"  # health and care
     r"\bstadt\b|stadtwerke|landkreis|kreisverwaltung|gemeinde|bezirksamt|ministerium|bundesamt|landesamt|bundesanstalt|"
-    r"polizei|bundeswehr|beh(ö|oe)rde|kommunal|zweckverband|landesbetrieb|jobcenter|"  # public sector
+    r"polizei|bundeswehr|beh(ö|oe)rde|kommunal|zweckverband|landesbetrieb|jobcenter|gemeente|provincie|"
+    r"\bcouncil\b|stichting|"  # public sector
     r"kirche|bistum|di(ö|oe)zese|evangelisch|katholisch|"  # churches
     r"\binstitut\b|institute of|forschungszentrum|fraunhofer|max-planck|helmholtz|leibniz|"  # research bodies
-    r"personal(dienst|vermittlung|beratung|service|partner|management|leasing)|zeitarbeit|arbeitnehmer(ü|ue)berlassung|"
+    r"personal(dienst|vermittlung|beratung|service|partner|management|leasing)|\bpersonal (gmbh|ag|service)|"
+    r"zeitarbeit|arbeitnehmer(ü|ue)berlassung|"
     r"recruit|staffing|headhunt|executive search|\btalents?\b|personnel|jobgether|\bhays\b|randstad|ferchau|brunel|"
+    r"detacher|uitzend|werving|"
     r"amadeus fire|orizon|adecco|manpower|experis|akkodis|job wrapping",  # staffing agencies and recruiters
     re.I)
 AREA_GROUP = {"Embedded": "hardware", "Data & AI": "data/ai", "SAP & ERP": "other IT", "IT support & admin": "other IT",
               "Security": "other IT", "IT (other)": "other IT"}
 
 
-def covered(attempt1=ATTEMPT1):
-    """Refs, domains and names attempt-1 already targets (config/targets.csv and the results branch)."""
+TARGET_FILES = ("config/targets.csv", "config/new_employers.csv")  # attempt-1's own list and its arbeitnow employers
+
+
+def covered(attempt1=ATTEMPT1, extra=()):
+    """Refs, domains and names attempt-1 already targets (its target files, any extra ones, the results branch)."""
     refs, domains, names = set(), set(), set()
-    rows = read_rows(Path(attempt1) / "config/targets.csv")
+    rows = [r for f in TARGET_FILES for r in read_rows(Path(attempt1) / f)] + [r for f in extra for r in read_rows(f)]
     for r in rows:
         for url in (r["careers_url"], r["website"]):
             d = reg_domain(url)
@@ -97,18 +104,25 @@ def in_target_countries(r):
                 r["platform"] in ("softgarden", "coveto", "personio", "dvinci"))
 
 
-_NAME_NOISE = re.compile(r"^(dein einstieg bei( der| dem)?|karriere bei( der)?|jobs bei|jobs at|careers at|join)\s+|"
-                         r"\s+(career|careers|karriere|jobs|en|de|recruiting)$", re.I)
+_PREFIX = re.compile(r"^(dein einstieg bei( der| dem)?|karriere( bei( der| dem)?)?|jobs?( bei| at| @)?|careers?( at)?|"
+                     r"stellenangebote( der| des| bei)?|join)(\s*[-|:@–]\s*|\s+)", re.I)
+_SUFFIX = re.compile(r"(\s*[-|–:]\s*|\s+)(career|careers|karriere|jobs|jobsite|stellenportal|stellenangebote|recruiting|"
+                     r"en|de)(\s*[-|–:].*)?$", re.I)
+_GLUED = re.compile(r"(?<=[a-z])(jobs|careers)$")  # "Kamaxjobs"
+_GENERIC_NAME = re.compile(r"(?i)(jobs?|careers?|karriere|stellenangebote|trabajos|vacatures)( bei| at| en)?|home(page)?|"
+                           r"jobs? list|freie stellen|(current )?job openings|open positions|offene (stellen|positionen)|"
+                           r"all jobs|alle jobs|career site|karriereseite|career opportunities|jobs for .*|https?://.*")
 
 
 def clean_name(name, slug):
-    """Board titles carry extras ("MaibornWolff Career", "IONOS EN"); fall back to the account name if nothing is left."""
-    n = name or ""
-    for _ in range(2):
-        n = _NAME_NOISE.sub("", n).strip(" -|–")
-    if len(n) < 2 or re.fullmatch(r"(?i)(jobs?|careers?|karriere|stellenangebote|trabajos|vacatures)( bei| at| en)?|"
-                                  r"home(page)?", n):
-        n = slug.split(".")[0].replace("-", " ").title()
+    """Board titles carry extras ("MaibornWolff Career", "Karriere - SEITENBAU", "Kamaxjobs"); if nothing useful is
+    left, the account name is used."""
+    n = (name or "").strip()
+    if not _GENERIC_NAME.fullmatch(n):
+        for _ in range(2):
+            n = _GLUED.sub("", _SUFFIX.sub("", _PREFIX.sub("", n))).strip(" -|–:@")
+    if len(n) < 2 or _GENERIC_NAME.fullmatch(n):
+        n = re.sub(r"-\d{6,}$", "", slug.split(".")[0]).replace("-", " ").title()  # Teamtailor adds "-1728891424"
     return n
 
 
@@ -150,15 +164,20 @@ def wikidata_sizes(domains, cache_path):
 
 
 def segment(r, facts):
-    """(segment, why): startup / Mittelstand / large from Wikidata facts if known, else a marked guess from the board."""
+    """(segment, why): startup / Mittelstand / large from Wikidata facts if known, else a marked guess from the board.
+
+    "Mittelstand" is kept for German companies; firms with jobs only in the UK or the Netherlands are "SME".
+    """
     emp, founded = facts.get("employees", 0), facts.get("founded") or 0
+    german = num(r["it_de"]) > 0 or not (num(r["it_gb"]) + num(r["it_nl"]))
+    mid = "Mittelstand" if german else "SME"
     if emp >= 5000:
         return "large", f"{emp:,} staff (Wikidata)"
     if founded >= 2010:
         return "startup", f"founded {founded}" + (f", {emp:,} staff" if emp else "") + " (Wikidata)"
     if emp or founded:
-        return "Mittelstand", ", ".join(x for x in (f"{emp:,} staff" if emp else "", f"founded {founded}" if founded
-                                                     else "") if x) + " (Wikidata)"
+        return mid, ", ".join(x for x in (f"{emp:,} staff" if emp else "", f"founded {founded}" if founded else "")
+                              if x) + " (Wikidata)"
     if num(r["jobs"]) >= 300:
         return "large?", f"{r['jobs']} open jobs"
     en, judged = num(r["english_ads"]), num(r["highlight"]) + num(r["check"]) + num(r["exclude"])
@@ -167,7 +186,7 @@ def segment(r, facts):
     if judged and en * 2 > judged:
         return "startup?", "English-first ads"
     if judged:
-        return "Mittelstand?", "German-first ads"
+        return mid + "?", "German-first ads" if german else "ads in the local language"
     return "SME?", f"{r['platform']} board"
 
 
@@ -194,8 +213,8 @@ def site_id(name, taken):
     return sid
 
 
-def select(rows, attempt1=ATTEMPT1, wikidata_cache=None):
-    refs, domains, names, taken = covered(attempt1)
+def select(rows, attempt1=ATTEMPT1, wikidata_cache=None, extra=()):
+    refs, domains, names, taken = covered(attempt1, extra)
     by_name, by_domain = exploration_ids(attempt1)
     stats = Counter()
     kept = []
@@ -237,8 +256,8 @@ def select(rows, attempt1=ATTEMPT1, wikidata_cache=None):
     for r in sorted(chosen, key=lambda r: (-num(r["it_de"]), -num(r["it_in_scope"]), r["company"].lower())):
         f = facts.get(reg_domain(r["website"]), {}) if r["website"] else {}
         seg, why = segment(r, f)
-        if seg.startswith("large") and num(r["it_de"]) == 0:
-            stats["dropped: large board without German IT jobs"] += 1
+        if seg.startswith("large") and num(r["it_de"]) < 3:  # big firms only where they hire IT staff in Germany
+            stats["dropped: large firm with fewer than 3 IT jobs in Germany"] += 1
             continue
         dom = reg_domain(r["website"])
         cid = (dom and by_domain.get(dom)) or (norm_name(r["company"]) and by_name.get(norm_name(r["company"]))) or ""
@@ -253,7 +272,8 @@ def select(rows, attempt1=ATTEMPT1, wikidata_cache=None):
                     "company_ids": cid or "", "careers_url": r["careers_url"], "website": r["website"],
                     "platform": r["platform"], "slug": r["slug"], "search_url": "",
                     "countries": "DE;GB;NL" if seg.startswith("large") else "", "keywords": "", "match": "",
-                    "size": size_of(f.get("employees")), "area": area_of(r), "notes": notes, "_segment": seg,
+                    "size": size_of(f.get("employees")), "area": area_of(r), "notes": notes, "source": SOURCE,
+                    "_segment": seg,
                     "_tier": tier})
     for i, row in enumerate(out, 1):
         row["company_ids"] = row["company_ids"] or f"N{i:04d}"  # not in attempt-1's data yet
@@ -266,9 +286,11 @@ def main(argv=None):
     ap.add_argument("accounts", nargs="+", help="research CSVs written by check_boards.py")
     ap.add_argument("--out", default="new_targets.csv")
     ap.add_argument("--wikidata", default="research/wikidata.json", help="cache of sizes looked up on Wikidata ('' = off)")
+    ap.add_argument("--covered", nargs="*", default=[],
+                    help="more target files whose companies count as covered (e.g. new_employers.csv of an open branch)")
     args = ap.parse_args(argv)
     rows = [r for path in args.accounts for r in read_rows(path)]
-    out, stats = select(rows, wikidata_cache=args.wikidata or None)
+    out, stats = select(rows, wikidata_cache=args.wikidata or None, extra=args.covered)
     with open(args.out, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=TARGET_FIELDS, extrasaction="ignore")
         w.writeheader()

@@ -43,8 +43,13 @@ _NOT_SITE = re.compile(r"personio|greenhouse|lever\.co|ashbyhq|recruitee|smartre
 
 
 def country_of(posting):
-    """ISO2 country of a job: attempt-1's detection, then German regions, then GeoNames place names."""
+    """ISO2 country of a job: attempt-1's detection, then German regions, then GeoNames place names.
+
+    Job lists without a place field (Teamtailor) put it in the link text: "Data Engineer · Hamburg, Germany".
+    """
     c = best_country(posting.location, posting.country)
+    if not c and not posting.location:
+        c = best_country(posting.title)
     if not c and DE_REGIONS.search(posting.location or ""):
         c = "DE"
     return c or place_country(posting.location)
@@ -66,8 +71,9 @@ def website_of(html, slug, name):
     """The company's own site among the board page's links: one naming the company, else the most linked one."""
     tokens = {w for w in re.findall(r"[a-z0-9äöü]{3,}", f"{slug.split('.')[0].replace('-', ' ')} {name}".lower())
               if w not in ("gmbh", "jobs", "group", "gruppe", "careers", "karriere", "und", "the", "com")}
-    hosts = Counter(urlsplit(link).netloc.lower() for link in re.findall(r'href=["\'](https?://[^"\'#?\s]+)', html or ""))
-    best = sorted((not any(t in h for t in tokens), -c, h) for h, c in hosts.items() if h and not _NOT_SITE.search(h))
+    hosts = Counter((urlsplit(link).hostname or "") for link in re.findall(r'href=["\'](https?://[^"\'#?\s]+)', html or ""))
+    best = sorted((not any(t in h for t in tokens), -c, h) for h, c in hosts.items()
+                  if re.fullmatch(r"[a-z0-9-]+(\.[a-z0-9-]+)+", h) and not _NOT_SITE.search(h))
     return f"https://{best[0][2]}/" if best and (not best[0][0] or -best[0][1] >= 2) else ""
 
 
