@@ -51,6 +51,12 @@ AREA_GROUP = {"Embedded": "hardware", "Data & AI": "data/ai", "SAP & ERP": "othe
               "Security": "other IT", "IT (other)": "other IT"}
 
 
+def ref_key(platform, slug):
+    """A job-system account as (platform, account); Personio's domain is dropped ("acme.de" and "acme.com" are one)."""
+    slug = (slug or "").strip().lower()
+    return platform, slug.rsplit(".", 1)[0] if platform == "personio" else slug
+
+
 TARGET_FILES = ("config/targets.csv", "config/new_employers.csv")  # attempt-1's own list and its arbeitnow employers
 
 
@@ -63,16 +69,16 @@ def covered(attempt1=ATTEMPT1, extra=()):
             d = reg_domain(url)
             if d and d not in ATS_DOMAINS:
                 domains.add(d)
-            refs |= {(x.platform, x.slug.split(".")[0].lower()) for x in detect(url or "") if x.slug}
+            refs |= {ref_key(x.platform, x.slug) for x in detect(url or "") if x.slug}
         if r["platform"] and r["slug"]:
-            refs.add((r["platform"], r["slug"].split(".")[0].lower()))
+            refs.add(ref_key(r["platform"], r["slug"]))
         names.add(norm_name(r["name"]))
     found = subprocess.run(["git", "-C", str(attempt1), "show", "origin/results:discovered_sources.csv"],
                            capture_output=True, text=True).stdout
     for r in csv.DictReader(found.splitlines()):
         for p, s in zip((r.get("platform") or "").split(", "), (r.get("slug") or "").split(", ")):
             if p and s:
-                refs.add((p, s.split(".")[0].lower()))
+                refs.add(ref_key(p, s))
     return refs, domains, names, {r["site_id"] for r in rows}
 
 
@@ -233,7 +239,7 @@ def select(rows, attempt1=ATTEMPT1, wikidata_cache=None, extra=()):
             stats["dropped: public body, non-profit, school, care or agency"] += 1
             continue
         dom, key = reg_domain(r["website"]), norm_name(r["company"]) or norm_name(r["slug"])
-        if (r["platform"], r["slug"].split(".")[0].lower()) in refs or (dom and dom in domains) or (key and key in names):
+        if ref_key(r["platform"], r["slug"]) in refs or (dom and dom in domains) or (key and key in names):
             stats["dropped: already an attempt-1 target"] += 1
             continue
         kept.append(r)

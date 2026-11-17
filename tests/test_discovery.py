@@ -191,6 +191,14 @@ def test_segment_prefers_facts_and_marks_guesses():
     assert segment(row(it_de=0, it_gb=1), {"founded": 1996})[0] == "SME"
 
 
+def test_ref_key_keeps_hosts_whole():
+    pytest.importorskip("jobcollector")
+    from select_new import ref_key
+
+    assert ref_key("personio", "Acme.de") == ref_key("personio", "acme.com") == ("personio", "acme")
+    assert ref_key("successfactors", "jobs.sap.com") != ref_key("successfactors", "jobs.bayer.com")
+
+
 def test_in_target_countries():
     pytest.importorskip("jobcollector")
     from select_new import in_target_countries

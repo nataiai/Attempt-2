@@ -4,6 +4,8 @@ Attempt 1 (the private repo `attempt-1`) reads IT job ads from company careers s
 
 **Result (17 Nov 2026): 1,389 new companies** that attempt-1 does not target yet, matched against `targets.csv`, `new_employers.csv` and the open branches as of 17 Nov. Every row has open IT jobs in Germany, the UK or the Netherlands. In short: about 735 Mittelstand firms, 245 startups, 407 other small or mid-sized firms (type unknown, or UK/NL) and 2 large ones.
 
+**Plus 171 famous Germany-based companies** that both repos were missing, in [`famous_targets.csv`](famous_targets.csv), e.g. SAP, Zalando, BMW, Deutsche Bank, Delivery Hero, Porsche, N26, Trade Republic, GetYourGuide, Check24 and DATEV. Flix was already in attempt-1. See [Famous Germany-based companies](#famous-germany-based-companies).
+
 | Segment | Companies | Tier 1 |
 |---|---|---|
 | `startup` | 26 | 19 |
@@ -34,11 +36,50 @@ Attempt 1 (the private repo `attempt-1`) reads IT job ads from company careers s
 | Greenhouse | 16 |
 | Lever | 11 |
 
+## Famous Germany-based companies
+
+**Are the well-known companies in?** A list of 317 famous companies with headquarters in Germany was matched against attempt-1 and this repo. The list covers:
+- DAX, MDAX and TecDAX members
+- unicorns and well-known startups
+- big family firms and hidden champions
+- media groups and public-owned IT employers
+
+Research agents built the list from three angles (listed groups, startups, family firms and others), then ran a completeness pass. They also looked up the job board of each missing company. Every board was then read with attempt-1's own collector (`collect_site`, with the browser when the page needed it), so "added" means the collector really found IT jobs there on 17 Nov.
+
+| Result | Companies |
+|---|---|
+| already covered: attempt-1 (your list) | 56 |
+| already covered: attempt-1 (new employers) | 14 |
+| already covered: attempt-1 (open branch) | 5 |
+| already covered: Attempt-2 (new_targets.csv) | 15 |
+| already covered: same job board as an existing row | 5 |
+| **added now, IT jobs read by the collector** | 166 |
+| added now, Workday board not verified here (HTTP 429) | 5 |
+| still missing | 51 |
+| **all** | **317** |
+
+- **Added now** (171): in [`famous_targets.csv`](famous_targets.csv), same format as `new_targets.csv`, e.g. adesso (207 IT jobs), Porsche (145 IT jobs), Neura Robotics (75 IT jobs), Delivery Hero (63 IT jobs), Boehringer Ingelheim (61 IT jobs), Schaeffler (58 IT jobs), SAP, Zalando, Deutsche Bank, BMW, Siemens Healthineers, N26, Trade Republic, GetYourGuide, Check24, DATEV, Rohde & Schwarz.
+- **Already covered** includes Flix (attempt-1 new employers, Greenhouse, 37 IT jobs in run 31), Celonis, DeepL, Isar Aerospace, Enpal, Siemens Energy, Lufthansa, Volkswagen and HENSOLDT.
+- **Still missing** (51). Each row of [`research/famous_coverage.csv`](research/famous_coverage.csv) gives the reason:
+  - the board refuses automated visitors (firewall or bot challenge): Freudenberg, Dräger, Knauf, mobile.de, Blinkist, Ecosia
+  - robots.txt forbids it: Axel Springer
+  - rate limits, or a Workable board that attempt-1 has no reader for: Personio, Pitch, Mondu
+  - the page could be read but showed no IT job: Mercedes-Benz, Audi, Otto Group, Hugo Boss, Traton
+
+Gaps in attempt-1 that this check found:
+- **JavaScript job searches.** Mercedes-Benz, Audi, Otto Group and Traton show only a handful of jobs to the collector, even with the browser. Their search APIs would need their own reader.
+- **Workday rate limits.** Workday tenants answered HTTP 429 to this machine; attempt-1 now waits and retries (run #31 saw the same on wd103).
+- **SuccessFactors places.** Many SuccessFactors boards give no place, so most of their IT jobs have no country. The open branch `ccr-79d02115-7ul3eb` reads the place columns.
+- **Workable.** Pitch and Mondu have no reader.
+- **Firewalls.** Some boards are behind firewalls. Leave them, as attempt-1's rules say.
+
 ## Files
 
 | File | What it is |
 |---|---|
 | [`new_targets.csv`](new_targets.csv) | The new companies in the format of attempt-1's `config/new_employers.csv` (`source` = `attempt-2`). `notes` says the tier, segment, evidence and job counts, e.g. `new tier 1 (startup – founded 2018, 400 staff (Wikidata)): 24 IT jobs (DE 24), 22 Highlight / 2 Check / 0 Exclude on greenhouse`. `company_ids` is the company's id in attempt-1's `data/companies.csv` if it is listed there; otherwise it is a new `N…` id. |
+| [`famous_targets.csv`](famous_targets.csv) | 171 famous Germany-based companies that were missing, same format (see [Famous Germany-based companies](#famous-germany-based-companies)). |
+| [`research/famous_coverage.csv`](research/famous_coverage.csv) | The 317 famous companies checked, where each one is covered or why it is still missing. |
 | [`research/accounts.csv`](research/accounts.csv) | Every job-board account that was checked (12,425), with jobs, IT jobs per country, verdict counts and status. Use it to avoid checking an account twice. |
 | [`research/cc_accounts.json`](research/cc_accounts.json) | The job-board accounts found in Common Crawl, per job system. |
 | [`discovery/`](discovery) | The scripts that produced the files. See [How to rerun](#how-to-rerun). |
@@ -50,6 +91,7 @@ Attempt-1 keeps employers from outside the company data in `config/new_employers
 ```bash
 cd attempt-1
 tail -n +2 ../Attempt-2/new_targets.csv >> config/new_employers.csv                    # all rows
+tail -n +2 ../Attempt-2/famous_targets.csv >> config/new_employers.csv                 # the famous companies
 # or only tier 1:
 grep -E ',"?new tier 1' ../Attempt-2/new_targets.csv >> config/new_employers.csv
 ```
