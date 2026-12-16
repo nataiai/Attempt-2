@@ -80,7 +80,8 @@ Gaps in attempt-1 that this check found:
 | [`new_targets.csv`](new_targets.csv) | The new companies in the format of attempt-1's `config/new_employers.csv` (`source` = `attempt-2`). `notes` says the tier, segment, evidence and job counts, e.g. `new tier 1 (startup – founded 2018, 400 staff (Wikidata)): 24 IT jobs (DE 24), 22 Highlight / 2 Check / 0 Exclude on greenhouse`. `company_ids` is the company's id in attempt-1's `data/companies.csv` if it is listed there; otherwise it is a new `N…` id. |
 | [`famous_targets.csv`](famous_targets.csv) | 171 famous Germany-based companies that were missing, same format (see [Famous Germany-based companies](#famous-germany-based-companies)). |
 | [`research/famous_coverage.csv`](research/famous_coverage.csv) | The 317 famous companies checked, where each one is covered or why it is still missing. |
-| [`research/accounts.csv`](research/accounts.csv) | Every job-board account that was checked (12,425), with jobs, IT jobs per country, verdict counts and status. Use it to avoid checking an account twice. |
+| [`research/accounts.csv`](research/accounts.csv) | Every job-board account that was checked (12,438), with jobs, IT jobs per country, verdict counts and status. Use it to avoid checking an account twice. |
+| [`research/quantum_de.csv`](research/quantum_de.csv) | 59 quantum-technology companies in Germany (Dec 2026 search: ecosystem lists, startup news, company imprints), with careers page, job system and the IT jobs attempt-1's collector read. Large corporations with quantum teams are left out. |
 | [`research/cc_accounts.json`](research/cc_accounts.json) | The job-board accounts found in Common Crawl, per job system. |
 | [`discovery/`](discovery) | The scripts that produced the files. See [How to rerun](#how-to-rerun). |
 

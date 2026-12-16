@@ -1,0 +1,60 @@
+name,city,kind,website,careers_url,platform,slug,it_jobs_in_scope,highlight,status,in_attempt1,found_via
+Qubig GmbH,Munich,photonics/lasers,qubig.com,https://www.qubig.com/search-268?keywords={kw},own page,,7,3,"read: site search (5 distinct titles, most without readable ad text)",,gaps
+Multiverse Computing GmbH,Munich,software/algorithms,multiversecomputing.com,https://multiversecomputing.teamtailor.com/jobs,teamtailor,multiversecomputing,6,0,"board read: 11 jobs, 6 IT in scope (0 DE)",yes,gaps
+Quantinuum GmbH,Munich,computing hardware,quantinuum.com,https://jobs.lever.co/quantinuum,lever,quantinuum,4,4,"board read: 118 jobs, 4 IT in scope (0 DE)",yes,gaps
+Aqarios Quantum Technologies AG,Munich,software/algorithms,aqarios.com,https://careers.aqarios.com/de,own page,,2,1,read: job links on page,,gaps
+attocube systems AG,Haar,cryogenics/electronics/supplier,attocube.com,https://attocube-systems-ag.jobs.personio.de/,personio,attocube-systems-ag,1,1,"board read: 9 jobs, 1 IT in scope (1 DE)",yes,corporate
+HQS Quantum Simulations GmbH,Karlsruhe,software/algorithms,quantumsimulations.de,https://jobs.quantumsimulations.de/en,own page,,1,1,read: job links on page,,ecosystem
+neQxt GmbH,Weiterstadt (Frankfurt area),computing hardware,neqxt.org,https://www.neqxt.org/careers/,own page,,1,1,read: job links on page,,ecosystem
+Bluefors GmbH,Erding (Munich),cryogenics/electronics/supplier,bluefors.com,https://careers.bluefors.com/jobs,own page,,0,0,read: job links on page,,gaps
+data cybernetics ssc GmbH,Landsberg am Lech,software/algorithms,data-cybernetics.com,,,,0,0,read: no job list found,,gaps
+JoS QUANTUM GmbH,Frankfurt am Main,software/algorithms,jos-quantum.de,,,,0,0,read: no job list found,,ecosystem
+KEEQuant GmbH,Fuerth,communication/cryptography,keequant.com,,,,0,0,read: no job list found,,ecosystem
+Magnicon GmbH,Hamburg,sensing/metrology,magnicon.com,http://www.magnicon.com/jobs,own page,,0,0,read: job links on page,,gaps
+MO-SPACE Raumfahrttechnik GmbH,Berlin (Adlershof),communication/cryptography,mo-space.de,https://www.mo-space.de/CAREERS.html,own page,,0,0,read: no job list found,,gaps
+Munich Quantum Instruments,Munich,sensing/metrology,munich-quantum-instruments.com,,,,0,0,read: no job list found,,"ecosystem,corporate"
+Munich Quantum Software Company GmbH,Garching,software/algorithms,munichquantum.software,,,,0,0,read: no job list found,,ecosystem
+Parity Quantum Computing Germany GmbH,Hamburg / Munich,software/algorithms,parityqc.com,,,,0,0,read: site unreachable,,gaps
+Pixel Photonics GmbH,Muenster,photonics/lasers,pixelphotonics.com,https://pixel-photonics-gmbh.jobs.personio.de/,personio,pixel-photonics-gmbh,0,0,"board read: 2 jobs, 0 IT in scope (0 DE)",,ecosystem
+Pressure Wave Systems GmbH,Taufkirchen (Munich),cryogenics/electronics/supplier,pressurewave.de,,,,0,0,read: no job list found,,gaps
+Q-CTRL,Berlin,software/algorithms,q-ctrl.com,https://jobs.lever.co/q-ctrl,lever,q-ctrl,0,0,"board read: 28 jobs, 0 IT in scope (0 DE)",,gaps
+QC Design GmbH,Ulm,software/algorithms,qc.design,https://www.qc.design/careers,own page,,0,0,read: job links on page,,gaps
+Qinu GmbH,Karlsruhe,cryogenics/electronics/supplier,qinu.de,https://qinu.de/jobs/,own page,,0,0,read: no job list found,,gaps
+Qlibri GmbH,Munich,photonics/lasers,qlibri.eu,https://www.qlibri.eu/jobs,own page,,0,0,read: no job list found,,ecosystem
+QTAS GmbH,Munich,sensing/metrology,qtas.io,https://qtas.jobs.personio.de/,personio,qtas,0,0,"board read: 1 jobs, 0 IT in scope (0 DE)",,gaps
+Quant-X Security & Coding GmbH,Hannover,communication/cryptography,quant-x-sec.com,,,,0,0,read: no job list found,,gaps
+Quantagonia GmbH,Bad Homburg,software/algorithms,,https://quantagonia.jobs.personio.de/,personio,quantagonia,0,0,"board read: 0 jobs, 0 IT in scope (0 DE)",,ecosystem
+QuantiCor Security GmbH,Darmstadt,communication/cryptography,quanticor-security.de,,,,0,0,read: no job list found,,ecosystem
+Quantistry GmbH,Berlin,software/algorithms,quantistry.ai,https://qod.jobs.personio.de/,personio,qod,0,0,"board read: 1 jobs, 0 IT in scope (0 DE)",,gaps
+Quantum Brilliance GmbH,Stuttgart,computing hardware,quantumbrilliance.com,https://quantumbrilliance.com/careers/,own page,,0,0,read: no job list found,,ecosystem
+QUARTIQ GmbH,Berlin,cryogenics/electronics/supplier,quartiq.de,,,,0,0,read: no job list found,,"ecosystem,startups"
+QUDORA Technologies GmbH,Braunschweig,computing hardware,qudora.com,https://qudora.com/careers/,own page,,0,0,read: job links on page,,ecosystem
+Quint Computing,Erlangen,computing hardware,quint-computing.com,https://career.quint-computing.com/de,,,0,0,read: job links on page,,"ecosystem,startups"
+qutools GmbH,Munich,cryogenics/electronics/supplier,qutools.com,https://qutools.com,own page,,0,0,read: sitemap,,gaps
+Rydberg Photonics GmbH,Berlin (Adlershof),photonics/lasers,rydbergphotonics.com,https://www.rydbergphotonics.com/careers,own page,,0,0,read: no job list found,,startups
+SaxonQ GmbH,Leipzig,computing hardware,saxonq.com,https://www.saxonq.com/careers/,own page,,0,0,read: no job list found,,"ecosystem,startups"
+SpinMagIC,Stuttgart,sensing/metrology,spinmagic.eu,,,,0,0,read: site unreachable,,"ecosystem,startups"
+SQUTEC - Solid State Quantum Technologies,Stuttgart,sensing/metrology,squtec-tti.com,,,,0,0,read: no job list found,,gaps
+Supracon AG,Jena,sensing/metrology,supracon.de,https://supracon.de/unternehmen/karriere,own page,,0,0,read: no job list found,,gaps
+Swabian Instruments GmbH,Stuttgart (Zuffenhausen),cryogenics/electronics/supplier,swabianinstruments.com,https://swabianinstruments.recruitee.com/,recruitee,swabianinstruments,0,0,"board read: 4 jobs, 0 IT in scope (0 DE)",,ecosystem
+TOPTICA Photonics,Graefelfing,photonics/lasers,toptica.com,https://careers.toptica.com/,own page,,0,0,read: no job list found (its page lists about 40 jobs as plain links; the collector misses them),,corporate
+TwinPhotonics GmbH,Hannover,photonics/lasers,twinphotonics.com,,,,0,0,read: no job list found,,gaps
+VOC - Vacuum Optimizing Components GmbH,Jena,cryogenics/electronics/supplier,voc-vacuum.com,,,,0,0,read: site unreachable,,gaps
+XeedQ GmbH,Leipzig,computing hardware,xeedq.com,https://xeedq.com/careers/,own page,,0,0,read: no job list found,,"ecosystem,startups"
+Adva Network Security GmbH,Berlin,communication/cryptography,advasecurity.com,https://www.advasecurity.com/en/about-us/careers,workday,adtran/ANS,,,not read: no reader for workday,,gaps
+Advanced Quantum GmbH,Allmersbach im Tal,sensing/metrology,,,,,,,not read: no careers page found,,"ecosystem,startups,corporate"
+ARQUE Systems GmbH,Juelich / Aachen,computing hardware,,,,,,,not read: no careers page found,,startups
+Atomiq One GmbH,Stuttgart (unsure),software/algorithms,,,,,,,not read: no careers page found,,"startups,corporate"
+Avanetix,Berlin,software/algorithms,,,,,,,not read: no careers page found,,ecosystem
+Diatope GmbH,Ummendorf (Biberach district),computing hardware,,,,,,,not read: no careers page found,,"ecosystem,corporate"
+HochQuant,Cottbus,cryogenics/electronics/supplier,,,,,,,not read: no careers page found,,startups
+Linq Photonics GmbH,Heidelberg,photonics/lasers,,,,,,,not read: no careers page found,,startups
+Nomad Atomics GmbH,Berlin,sensing/metrology,nomadatomics.com,https://apply.workable.com/nomad-atomics/,workable,nomad-atomics,,,not read: no reader for workable,,gaps
+Peak Quantum GmbH,Munich,computing hardware,,,,,,,not read: no careers page found,,"ecosystem,startups"
+QMunicate,Munich,computing hardware,,,,,,,not read: no careers page found,,ecosystem
+QMware AG,Munich,computing hardware,,,,,,,not read: no careers page found,,startups
+quantum grade materials [qgm] GmbH,Cottbus / Senftenberg,cryogenics/electronics/supplier,,,,,,,not read: no careers page found,,gaps
+Quantum Optics Jena GmbH,Jena,communication/cryptography,,,,,,,not read: no careers page found,,startups
+Quantum Technologies,Leipzig,sensing/metrology,,,,,,,not read: no careers page found,,ecosystem
+Solidcryo,Augsburg,cryogenics/electronics/supplier,,,,,,,not read: no careers page found,,startups
+zeptocision GmbH,Neustadt am Rübenberge (QVLS-HTI Braunschweig),photonics/lasers,,,,,,,not read: no careers page found,,gaps
