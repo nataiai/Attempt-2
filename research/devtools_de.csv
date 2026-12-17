@@ -1,0 +1,267 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+Canonical,London,GB,Ubuntu and open-source infrastructure software,canonical.com,https://canonical.com/careers,greenhouse,canonical,320,158,0,157,added,uk_nl
+Elastic,London,GB,search and observability platform,elastic.co,https://www.elastic.co/careers,greenhouse,elastic,309,100,1,100,added,uk_nl
+Cloudflare,Munich (German office),DE,"CDN, edge network, DNS",cloudflare.com,https://www.cloudflare.com/careers/,greenhouse,cloudflare,556,96,7,89,added,cloud
+Checkout.com,London,GB,payments platform,checkout.com,https://www.checkout.com/jobs,ashby,checkout.com,151,26,0,25,added,uk_nl
+Intercom,London,GB,customer messaging SaaS,intercom.com,https://job-boards.greenhouse.io/intercom,greenhouse,intercom,152,22,3,22,added,uk_nl
+Backbase,Amsterdam,NL,digital banking platform,backbase.com,https://backbase.com/careers/jobs,own,backbase.com,35,17,0,17,added,uk_nl
+SEEBURGER,Bretten,DE,B2B/EDI integration platform,seeburger.com,https://www.seeburger.com/about-us/career,own,,36,16,11,13,added,gaps
+TeamViewer,Göppingen,DE,remote access and support software (listed),teamviewer.com,https://careers.teamviewer.com/jobs,teamtailor,careers.teamviewer.com,100,14,2,12,added,saas
+Datadog,London,GB,observability and monitoring SaaS,datadoghq.com,https://job-boards.greenhouse.io/datadog,greenhouse,datadog,403,12,0,12,added,uk_nl
+GoCardless,London,GB,bank payments API platform,gocardless.com,https://job-boards.greenhouse.io/gocardless,greenhouse,gocardless,26,11,0,11,added,uk_nl
+Ohpen,Amsterdam,NL,digital banking and pensions SaaS,ohpen.com,https://ohpen.jobs.personio.com,personio,ohpen.com,16,10,0,10,added,uk_nl
+secunet,Essen,DE,IT security products,secunet.com,https://jobs.secunet.com/stellenangebote.html,own,jobs.secunet.com,22,10,10,0,added,devtools
+d.velop,Gescher,DE,document management / workflow SaaS,d-velop.de,https://karriere.d-velop.de/stellenanzeigen/,own,karriere.d-velop.de,13,9,0,0,added,gaps
+Leaseweb,Amsterdam,NL,cloud and hosting infrastructure,leaseweb.com,https://leaseweb.com/en/about-us/career/open-positions,own,leaseweb.com,16,9,3,7,added,uk_nl
+Paessler,Nuremberg,DE,IT/network monitoring software (PRTG),paessler.com,https://jobs.paessler.com,own,jobs.paessler.com,15,9,1,8,added,gaps
+Exact,Delft,NL,ERP and business software SaaS,exact.com,https://exact.com/careers,own,exact.com,47,8,0,5,added,uk_nl
+Hetzner,Gunzenhausen,DE,cloud and dedicated server hosting,hetzner.com,https://career.hetzner.com/en/,own,,30,8,0,0,added,devtools
+Framer,Amsterdam,NL,website builder for designers,framer.com,https://framer.com/careers,own,framer.com,9,7,0,7,added,uk_nl
+Scopevisio,Bonn,DE,cloud ERP,scopevisio.com,https://scopevisio.softgarden.io/,softgarden,scopevisio,12,7,7,0,added,gaps
+Civo,Stevenage,GB,"cloud provider (Kubernetes, AI)",civo.com,https://careers.civo.com/,teamtailor,careers.civo.com,7,6,0,0,added,gaps
+Zenloop,Berlin,DE,customer feedback management,zenloop.com,https://saas.group/careers/,greenhouse,saasgroup,16,6,0,6,added,saas
+Cognism,London,GB,B2B sales intelligence SaaS,cognism.com,https://www.cognism.com/careers,greenhouse,cognism,8,5,0,5,added,gaps
+Mollie,Amsterdam,NL,payments API platform,mollie.com,https://jobs.mollie.com/,own,jobs.mollie.com,9,5,0,5,added,uk_nl
+Planon,Nijmegen,NL,facility and real-estate management software,planonsoftware.com,https://www.planonsoftware.com/uk/careers/vacancies/,none,,18,5,1,5,added,gaps
+PTV Group,Karlsruhe,DE,traffic and logistics planning software,ptvgroup.com,https://careers.ptvgroup.com/de/jobs/,own,ptvgroup,17,5,5,1,added,saas
+Codat,London,GB,business data API,codat.io,https://codat.io/careers/,ashby,codat,7,4,0,4,added,gaps
+JTL-Software,Hueckelhoven,DE,e-commerce ERP software,jtl-software.com,https://www.jtl-software.com/de/jobs/,personio,unverified.de,6,4,0,0,added,gaps
+Kubermatic,Hamburg,DE,Kubernetes management platform (kcp project),kubermatic.com,https://jobs.ashbyhq.com/kubermatic,ashby,kubermatic,7,4,0,4,added,devtools
+Nemetschek,Munich,DE,construction and design software,nemetschek.com,https://www.nemetschek.com/karriere,smartrecruiters,NemetschekSE2,60,4,2,2,added,devtools
+plusserver,Cologne,DE,managed cloud and Kubernetes,plusserver.com,https://karriere.plusserver.com/,other,,16,4,4,0,added,devtools
+Sendcloud,Eindhoven,NL,shipping software SaaS,sendcloud.com,https://www.sendcloud.com/careers/,teamtailor,jobs.sendcloud.com,36,4,0,4,added,gaps
+Sophos,Abingdon,GB,cybersecurity software,sophos.com,https://jobs.ashbyhq.com/sophos,ashby,sophos,112,4,0,2,added,gaps
+Dext,London,GB,accounting data capture SaaS,dext.com,https://dext.com/us/careers,ashby,Dext-Careers,11,3,0,3,added,uk_nl
+KNIME,Konstanz,DE,data analytics and workflow platform,knime.com,https://knime.jobs.personio.de/xml,personio,knime.de,6,3,3,3,added,saas
+Cloudsmith,Belfast,GB,artifact / package management dev tool,cloudsmith.com,https://cloudsmith.com/careers/jobs,own,cloudsmith.com/careers,8,2,0,2,added,gaps
+CM.com,Breda,NL,communications platform (CPaaS),cm.com,https://www.cm.com/careers/,none,,16,2,0,2,added,gaps
+Collabora,Cambridge,GB,open-source software engineering (Collabora Online),collabora.com,https://www.collabora.com/careers,lever,collabora,2,2,0,2,added,gaps
+Contentful,Berlin,DE,headless CMS and content API,contentful.com,https://job-boards.greenhouse.io/contentful,greenhouse,contentful,44,2,0,2,added,devtools
+Heinlein Support (mailbox.org),Berlin,DE,open-source Linux and email hosting,heinlein-support.de,https://heinlein-support-gmbh.jobs.personio.de/,personio,heinlein-support-gmbh.de,3,2,2,0,added,devtools
+Icinga,Cologne,DE,open-source monitoring,icinga.com,https://icinga.com/company/careers/,own,icinga.com,2,2,0,2,added,devtools
+Link11,Frankfurt am Main,DE,DDoS protection / CDN,link11.com,https://www.link11.com/de/karriere/,own,link11.com/de/karriere,6,2,0,0,added,gaps
+Redis,London,GB,in-memory database platform,redis.io,https://redis.io/company/careers/,own,,12,2,0,0,added,uk_nl
+ubirch,Berlin,DE,IoT data integrity platform,ubirch.com,https://www.ubirch.com/jobs/,join,,3,2,2,1,added,devtools
+all-inkl,Neuss,DE,web hosting,all-inkl.com,https://all-inkl.com/jobs,own,,2,1,0,0,added,saas
+Candis,Berlin,DE,invoice/accounts payable automation SaaS,candis.io,https://jobs.candis.io,teamtailor,jobs.candis.io,2,1,1,0,added,gaps
+Cloud&Heat,Dresden,DE,green cloud infrastructure,cloudandheat.com,https://www.cloudandheat.com/karriere/stellenangebote/,own,,1,1,0,0,added,devtools
+Cloudogu,Braunschweig,DE,"dev tool ecosystem, SCM-Manager",cloudogu.com,https://www.cloudogu.com/karriere/stellenangebote,softgarden,cloudogu,1,1,1,0,added,gaps
+commercetools,Hamburg,DE,composable commerce API platform,commercetools.com,https://commercetools.com/careers,greenhouse,commercetools,16,1,0,1,added,saas
+Fourthline,Amsterdam,NL,KYC / identity verification SaaS,fourthline.com,https://www.fourthline.com/careers,greenhouse,fourthline (job-boards.eu.greenhouse.io),3,1,0,1,added,gaps
+G DATA CyberDefense,Bochum,DE,security software,gdata.de,https://gdata.onlyfy.jobs/de,other,gdata,7,1,0,0,added,gaps
+Greenbone,Osnabrueck,DE,vulnerability scanning (OpenVAS),greenbone.net,https://www.greenbone.net/karriere/,personio,greenbone-ag.de,1,1,1,0,added,devtools
+ilert,Cologne,DE,incident management and on-call SaaS,ilert.com,https://join.com/companies/ilert,join,ilert,3,1,1,0,added,saas
+Lobster,Poecking,DE,data integration / iPaaS,lobstersoftware.com,https://www.lobstersoftware.com/en/career/,personio,lobster-data-gmbh.de,7,1,1,1,added,gaps
+maincubes,"Frankfurt am Main (region, verify)",DE,colocation data centres,maincubes.com,https://www.maincubes.com/karriere/,personio,maincubes-1.de,4,1,0,0,added,cloud
+netcup,Karlsruhe,DE,hosting and cloud servers,netcup.de,https://www.netcup.de/de/jobs,own,,4,1,0,0,added,devtools
+Raidboxes,Muenster,DE,managed WordPress hosting,raidboxes.io,https://raidboxes.teamtailor.com/jobs,teamtailor,raidboxes,3,1,1,0,added,gaps
+Simplifier,Wuerzburg,DE,low-code platform,simplifier.io,https://simplifier.io/karriere/,own,,2,1,0,1,added,gaps
+sipgate,Duesseldorf,DE,cloud telephony / communications platform,sipgate.de,https://hello.sipgate.de/jobs,personio,sipgate.de,4,1,1,0,added,gaps
+Strato,Berlin,DE,web hosting,strato.de,https://job-boards.eu.greenhouse.io/strato,greenhouse,strato,1,1,1,0,added,devtools
+Tradebyte,Ansbach,DE,commerce network SaaS,tradebyte.com,https://www.tradebyte.com/en/jobs/,none,,6,1,0,1,added,gaps
+Tuta,Hannover,DE,encrypted email and calendar,tuta.com,https://tuta.com/jobs,own,tuta.com/jobs,1,1,1,1,added,gaps
+Uberall,Berlin,DE,location marketing SaaS,uberall.com,https://uberall.com/de/company/careers,ashby,Uberall,4,1,0,1,added,gaps
+Zammad,Berlin,DE,open-source helpdesk/support platform,zammad.com,https://zammad.com/en/company/jobs,own,zammad.com,1,1,1,1,added,gaps
+Choco,Berlin,DE,B2B ordering SaaS for food distributors,choco.com,https://choco.com/us/careers,other,choco,0,0,0,0,added,gaps
+CoachHub,Berlin,DE,coaching platform for enterprises,coachhub.com,https://www.coachhub.com/career,ashby,CoachHub Careers,3,0,0,0,added,saas
+CoreMedia,Hamburg,DE,enterprise content management,coremedia.com,https://www.coremedia.com/careers,personio,coremedia-gmbh.de,3,0,0,0,added,cloud
+CyrusOne Germany,Frankfurt am Main,DE,colocation data centres,cyrusone.com,https://www.cyrusone.com/company/careers,workday,cyrusone/wd1/CyrusOneCareerPortal,0,0,0,0,added,cloud
+Dash0,Solingen,DE,OpenTelemetry-native observability platform,dash0.com,https://jobs.ashbyhq.com/dash0,ashby,dash0,7,0,0,0,added,gaps
+ELO Digital Office,Stuttgart,DE,enterprise content management software,elo.com,https://jobs.elo.com/,own,jobs.elo.com,0,0,0,0,added,gaps
+finAPI,Munich,DE,open banking API,finapi.io,https://www.finapi.io/ueber-finapi/karriere/,personio,finapi-gmbh.de,4,0,0,0,added,gaps
+Giant Swarm,Cologne,DE,managed Kubernetes platform,giantswarm.io,https://giantswarm.io/careers/,own,giantswarm.io,0,0,0,0,added,devtools
+iomart,Glasgow,GB,cloud and managed hosting,iomart.com,https://www.iomart.com/about-us/careers,other,careers-iomart.occupop-careers.com,0,0,0,0,added,gaps
+Matillion,Manchester,GB,data integration / ETL SaaS,matillion.com,https://jobs.lever.co/matillion,lever,matillion,11,0,0,0,added,gaps
+Miro,Amsterdam,NL,collaborative whiteboard SaaS,miro.com,https://jobs.ashbyhq.com/miro,ashby,miro,10,0,0,0,added,uk_nl
+ownCloud,Nuremberg,DE,open-source file sync and share,owncloud.com,https://owncloud.com/career/,own,owncloud.com,0,0,0,0,added,devtools
+parcelLab,Munich,DE,post-purchase and shipping communication SaaS,parcellab.com,https://parcellab.com/careers/,teamtailor,parcellab,1,0,0,0,added,saas
+Pitch,Berlin,DE,presentation software,pitch.com,https://pitch.com/jobs,other,,0,0,0,0,added,devtools
+PlentyONE,Kassel,DE,e-commerce ERP SaaS,plentyone.com,https://join.com/companies/plentymarkets,join,plentymarkets,1,0,0,0,added,gaps
+Posteo,Berlin,DE,email hosting,posteo.de,https://posteo.de/site/jobs,own,,0,0,0,0,added,cloud
+Postman,London,GB,API development platform,postman.com,https://postman.wd108.myworkdayjobs.com/careers,workday,postman/wd108/careers,52,0,0,0,added,uk_nl
+Productsup,Berlin,DE,product content syndication SaaS,productsup.com,https://www.productsup.com/careers/,other,productsup,0,0,0,0,added,gaps
+Stackable,Berlin,DE,open-source data platform on Kubernetes,stackable.tech,https://jobs.stackable.de/,own,,0,0,0,0,added,devtools
+Tray.ai,London,GB,integration / iPaaS platform,tray.ai,https://tray.ai/company/careers/,ashby,tray-ai,0,0,0,0,added,gaps
+TrueLayer,London,GB,open banking API,truelayer.com,https://jobs.ashbyhq.com/truelayer,ashby,truelayer,4,0,0,0,added,gaps
+Unily,London,GB,employee experience / intranet SaaS,unily.com,https://www.unily.com/careers,none,,0,0,0,0,added,gaps
+Weaviate,Amsterdam,NL,open-source vector database,weaviate.io,https://weaviate.io/company/careers,ashby,weaviate,1,0,0,0,added,gaps
+Wire,Berlin,DE,secure messaging and collaboration,wire.com,https://wire.com/en/join-our-team,personio,wire-1.de,4,0,0,0,added,devtools
+Yoti,London,GB,digital identity SaaS,yoti.com,https://www.yoti.com/jobs/,own,,1,0,0,0,added,uk_nl
+10x Banking,London,GB,SaaS core banking platform,10xbanking.com,https://apply.workable.com/10xbanking/,workable,10xbanking,,,,,ok (workable),gaps
+abas Software,Karlsruhe,DE,ERP software for mid-sized manufacturers,abas.de,,none,,,,,,blocked,saas
+Ably,London,GB,realtime messaging API,ably.com,https://ably.com/careers,none,,,,,,blocked,gaps
+Adjust,Berlin,DE,mobile measurement and attribution,adjust.com,,none,,,,,,blocked,saas
+Adyen,Amsterdam,NL,payments platform,adyen.com,https://careers.adyen.com,own,careers.adyen.com,,,,,held back: left out: its careers page shows another company's (talon.one) posts; Adyen's own list is not readable here,uk_nl
+AFAS Software,Leusden,NL,ERP and business software SaaS,afas.nl,,none,,,,,,no careers page,uk_nl
+Aleph Alpha,Heidelberg,DE,sovereign LLM platform,aleph-alpha.com,,,,,,,,already in attempt-1,devtools
+Almato,Stuttgart,DE,AI / process automation (HIRO platform),almato.com,https://almato-ag.softgarden.io/en/,softgarden,almato-ag,,,,,already in attempt-1,gaps
+ArangoDB,Cologne,DE,multi-model database,arangodb.com,https://arango.ai/careers/,own,,,,,,blocked,saas
+ATOSS Software,Munich,DE,workforce management software,atoss.com,,,,,,,,already in attempt-1,devtools
+baramundi software,Augsburg,DE,endpoint management software,baramundi.com,,none,,,,,,already in attempt-1,gaps
+Billie,Berlin,DE,B2B invoicing and payment terms,billie.io,,,,,,,,already in attempt-1,saas
+Bird,Amsterdam,NL,omnichannel messaging and CX platform,bird.com,https://bird.com/careers,own,bird.com,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",uk_nl
+Black Forest Labs,Freiburg,DE,image generation models and API,bfl.ai,https://bfl.ai/careers,none,,,,,,blocked,saas
+Blue Yonder,Karlsruhe,DE,supply chain SaaS,blueyonder.com,https://careers.blueyonder.com/us/en/,own,,,,,,already in attempt-1,devtools
+Bynder,Amsterdam,NL,digital asset management SaaS,bynder.com,,none,,,,,,blocked,uk_nl
+Camunda,Berlin,DE,process orchestration and decision automation,camunda.com,,none,,,,,,already in attempt-1,devtools
+Cargo One,Berlin,DE,digital air freight platform,cargo.one,https://jobs.ashbyhq.com/cargo-one,ashby,cargo-one,,,,,blocked,saas
+CAS Software,Karlsruhe,DE,CRM software (listed),cas-software.com,,none,,,,,,already in attempt-1,saas
+Celonis,Munich,DE,process mining platform,celonis.com,,,,,,,,already in attempt-1,devtools
+Channable,Utrecht,NL,product feed and marketplace SaaS,channable.com,https://www.channable.com/careers,,,,,,,blocked,gaps
+Checkly,Berlin,DE,synthetic monitoring / reliability dev tool,checklyhq.com,,none,,,,,,already in attempt-1,gaps
+Checkmk,Cologne,DE,IT infrastructure monitoring,checkmk.com,,none,,,,,,already in attempt-1,devtools
+Circula,Berlin,DE,circular fashion B2B SaaS,circula.com,,none,,,,,,blocked,saas
+CleverReach,Rastede,DE,email marketing SaaS,cleverreach.com,,none,,,,,,no careers page,gaps
+ClickHouse Amsterdam,Amsterdam,NL,open-source analytical database,clickhouse.com,,,,,,,,already in attempt-1,gaps
+Code Intelligence,Bonn,DE,AI fuzz testing dev tool (CI Fuzz),code-intelligence.com,,none,,,,,,site down,gaps
+Codeberg e.V.,Berlin,DE,Git hosting (non-profit),codeberg.org,,none,,,,,,blocked,cloud
+Codesphere,Karlsruhe,DE,cloud and developer platform,codesphere.com,,none,,,,,,already in attempt-1,devtools
+Cognigy,Duesseldorf,DE,conversational AI platform,cognigy.com,https://www.cognigy.com/careers,own,,,,,,already in attempt-1,devtools
+CompuGroup Medical,Koblenz,DE,healthcare software (listed),cgm.com,,workday,cgm/wd3/cgm,,,,,already in attempt-1,saas
+Confluent,London,GB,data streaming platform (Kafka),confluent.io,https://careers.confluent.io,own,,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",uk_nl
+Contabo,Munich,DE,VPS and cloud hosting,contabo.com,,,,,,,,already in attempt-1,devtools
+CrateDB,Berlin,DE,distributed SQL database,cratedb.com,https://cratedb.com/company/career,personio,crate-io.com,,,,,already in attempt-1,devtools
+Cumulocity,Duesseldorf,DE,industrial IoT platform,cumulocity.com,,none,,,,,,no careers page,gaps
+Darktrace,Cambridge,GB,AI-based cyber security platform,darktrace.com,https://www.darktrace.com/de/careers,workday,darktrace/wd3/DarktaceExternal,,,,,blocked,uk_nl
+Databricks Amsterdam,Amsterdam,NL,data and AI platform,databricks.com,,,,,,,,already in attempt-1,gaps
+DataGuard,Munich,DE,privacy compliance SaaS,dataguard.de,,,,,,,,already in attempt-1,saas
+Datawrapper,Berlin,DE,data visualisation SaaS,datawrapper.de,https://www.datawrapper.de/careers,own,datawrapper.de/careers,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",gaps
+DATEV,Nuremberg,DE,accounting and business software cooperative,datev.de,,,,,,,,already in attempt-1,devtools
+DeepL,Cologne,DE,translation API and software,deepl.com,,none,,,,,,already in attempt-1,devtools
+deepset,Berlin,DE,Haystack open-source NLP framework,deepset.ai,https://jobs.ashbyhq.com/deepsetai,ashby,deepsetai,,,,,already in attempt-1,devtools
+Digital Realty (Interxion),Frankfurt am Main,DE,colocation data centres,digitalrealty.com,https://careers.digitalrealty.com/,other,,,,,,blocked,cloud
+dogado,Dortmund,DE,"web hosting, cloud servers",dogado.de,,none,,,,,,no careers page,cloud
+domainfactory,Ismaning,DE,"web hosting, domains",domainfactory.de,https://www.domainfactory.de/karriere,none,,,,,,site down,cloud
+Edgeless Systems,Bochum,DE,open-source confidential computing,edgeless.systems,,none,,,,,,already in attempt-1,gaps
+Element,London,GB,open-source secure messaging (Matrix),element.io,https://element.io/careers,other,element.careers.hibob.com,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",gaps
+ElevenLabs,London,GB,AI voice API and agents platform,elevenlabs.io,https://elevenlabs.io/careers,,,,,,,already in attempt-1,gaps
+Emporix,Stuttgart,DE,composable commerce SaaS,emporix.com,https://www.emporix.com/company/career,bamboohr,emporix,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",gaps
+ePages,Hamburg,DE,e-commerce software for SMBs,epages.com,,none,,,,,,already in attempt-1,saas
+eperi,Darmstadt,DE,data encryption and cloud security,eperi.com,https://www.eperi.com/de/inside-eperi/karriere/,none,,,,,,blocked,saas
+Equinix Germany,Frankfurt am Main,DE,"colocation data centres, interconnection",equinix.com,https://careers.equinix.com/,workday,equinix/wd1/External,,,,,blocked,cloud
+Exasol,Nuremberg,DE,in-memory analytics database,exasol.com,https://careers.exasol.com/,teamtailor,careers.exasol.com,,,,,already in attempt-1,devtools
+FactFinder,Pforzheim,DE,e-commerce search SaaS,factfinder.com,,,,,,,,already in attempt-1,gaps
+Fluidstack,London,GB,GPU cloud,fluidstack.io,https://www.fluidstack.io/careers,ashby,fluidstack,,,,,already in attempt-1,gaps
+Form3,London,GB,cloud payments infrastructure,form3.tech,,none,,,,,,already in attempt-1,gaps
+GBTEC,Bochum,DE,BPM and GRC software,gbtec.com,,none,,,,,,already in attempt-1,gaps
+Genua,Munich,DE,network security products,genua.de,https://jobs.genua.de/search,successfactors,jobs.genua.de,,,,,blocked,devtools
+GitLab,London,GB,DevSecOps platform,gitlab.com,,,,,,,,already in attempt-1,uk_nl
+gridscale,Köln,DE,"IaaS cloud, managed Kubernetes",gridscale.io,,none,,,,,,already in attempt-1,cloud
+Hanko,Kiel,DE,open-source passkey/authentication,hanko.io,,none,,,,,,no careers page,gaps
+Haufe Group,Freiburg,DE,"tax, accounting and HR software (listed)",haufe.com,,none,,,,,,already in attempt-1,saas
+HERE Technologies,Berlin,DE,location platform and APIs,here.com,https://www.here.com/about/careers,none,,,,,,blocked,saas
+Heyflow,Berlin,DE,no-code form and funnel builder,heyflow.com,https://heyflow.com/jobs/,own,heyflow.com/jobs,,,,,blocked,saas
+Hornetsecurity,Hannover,DE,email security SaaS,hornetsecurity.com,,,,,,,,already in attempt-1,devtools
+Host Europe,Köln,DE,"web hosting, cloud",hosteurope.de,https://www.hosteurope.de/Host-Europe/Karriere/,other,careers.godaddy,,,,,blocked,cloud
+Humanitec,Berlin,DE,internal developer platform / platform engineering,humanitec.com,https://humanitec.com/careers,bamboohr,humanitec,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",gaps
+incident.io,London,GB,incident management / reliability platform,incident.io,,none,,,,,,already in attempt-1,gaps
+Intershop,Jena,DE,commerce platform,intershop.com,https://www.intershop.com/de/karriere,own,,,,,,blocked,saas
+IONOS,Montabaur,DE,cloud and web hosting,ionos.com,,,,,,,,already in attempt-1,devtools
+Jedox,Freiburg,DE,FP&A / planning software,jedox.com,,,,,,,,already in attempt-1,gaps
+JetBrains,Munich,DE,IDEs and developer tools,jetbrains.com,,none,,,,,,already in attempt-1,devtools
+Jimdo,Hamburg,DE,website builder,jimdo.com,,none,,,,,,already in attempt-1,devtools
+Kinexon,Munich,DE,IoT sensor and data platform,kinexon.com,,,,,,,,already in attempt-1,devtools
+Langdock,Berlin,DE,enterprise AI platform SaaS,langdock.com,,,,,,,,already in attempt-1,gaps
+Lauterbach,Hoehenkirchen-Siegertsbrunn,DE,embedded debug and trace tools (TRACE32),lauterbach.com,,,,,,,,already in attempt-1,gaps
+Leapsome,Berlin,DE,people performance platform,leapsome.com,https://www.leapsome.com/careers,ashby,Leapsome,,,,,blocked,saas
+Ledgy,Berlin,DE,equity management SaaS,ledgy.com,,,,,,,,already in attempt-1,saas
+Lightspeed,Amsterdam,NL,commerce SaaS (POS and e-commerce),lightspeedhq.com,,none,,,,,,already in attempt-1,uk_nl
+Lucanet,Berlin,DE,CFO/financial consolidation software,lucanet.com,,,,,,,,already in attempt-1,gaps
+Mambu,Berlin,DE,banking core SaaS,mambu.com,https://www.mambu.com/en/careers,other,careers-mambu,,,,,blocked,devtools
+Mastodon gGmbH,Berlin,DE,open-source social software (nonprofit),joinmastodon.org,https://joinmastodon.org/de/careers,none,,,,,,blocked,devtools
+Matrix42,Frankfurt am Main,DE,service and endpoint management software,matrix42.com,,none,,,,,,already in attempt-1,gaps
+Mendix,Rotterdam,NL,low-code application platform,mendix.com,,none,,,,,,already in attempt-1,uk_nl
+meshcloud,Stuttgart,DE,cloud platform engineering,meshcloud.io,,none,,,,,,no careers page,devtools
+metaphacts,Walldorf,DE,knowledge graph platform,metaphacts.com,https://www.metaphacts.com/karriere,none,,,,,,blocked,saas
+Mimecast,London,GB,email and cyber security SaaS,mimecast.com,,none,,,,,,no careers page,uk_nl
+mittwald,Espelkamp,DE,web hosting and developer platform,mittwald.de,,,,,,,,already in attempt-1,devtools
+Modulr,London,GB,payments API platform,modulrfinance.com,https://www.modulrfinance.com/careers-open-roles,none,,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",gaps
+Mondoo,Berlin,DE,vulnerability and compliance platform,mondoo.com,https://mondoo.com/careers,unknown,,,,,,blocked,devtools
+Moss,Berlin,DE,spend management for SMEs,getmoss.com,,,,,,,,already in attempt-1,saas
+Myra Security,Munich,DE,DDoS protection / WAF / CDN,myrasecurity.com,,none,,,,,,already in attempt-1,gaps
+n8n,Berlin,DE,workflow automation (fair-code),n8n.io,,none,,,,,,already in attempt-1,devtools
+Nebius,Amsterdam,NL,AI cloud infrastructure,nebius.com,,,,,,,,already in attempt-1,gaps
+NetBird,Berlin,DE,open-source zero-trust networking (WireGuard),netbird.io,,none,,,,,,already in attempt-1,gaps
+NETWAYS,Nuremberg,DE,open-source IT services and hosting,netways.de,,none,,,,,,already in attempt-1,devtools
+Nextcloud,Stuttgart,DE,open-source file sharing and collaboration,nextcloud.com,,none,,,,,,already in attempt-1,devtools
+noris network,Nuremberg,DE,cloud and data center services,noris.de,,,,,,,,already in attempt-1,devtools
+Northern Data,Frankfurt am Main,DE,AI cloud / HPC infrastructure,northerndata.de,https://northern-data-ag-jobs.personio.de/,personio,northern-data-ag.de,,,,,already in attempt-1,gaps
+novomind,Hamburg,DE,commerce and customer-service software,novomind.com,,,,,,,,already in attempt-1,gaps
+Nscale,London,GB,AI cloud infrastructure,nscale.com,https://www.nscale.com/careers,none,,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",gaps
+Ocado Technology,Hatfield,GB,retail automation and warehouse software,ocadotechnology.com,,,,,,,,already in attempt-1,uk_nl
+Ona,Kiel,DE,cloud dev environments / AI coding agents,ona.com,https://www.ona.com/careers,none,,,,,,blocked,gaps
+Open-Xchange (OX),Cologne,DE,"open-source email and collaboration platform (OX App Suite, Dovecot, PowerDNS)",ox.io,,none,,,,,,already in attempt-1,gaps
+OpenProject,Berlin,DE,open-source project management,openproject.org,,none,,,,,,already in attempt-1,devtools
+orderbird,Berlin,DE,POS software for restaurants,orderbird.com,,none,,,,,,blocked,devtools
+Ory,Munich,DE,open-source identity and access management,ory.sh,https://ory.sh/jobs,personio,ory.de,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",devtools
+OXID eSales,Freiburg,DE,open-source e-commerce platform,oxid-esales.com,https://oxid-esales.com/jobs,own,,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",gaps
+Paddle,London,GB,merchant of record and billing for SaaS,paddle.com,,,,,,,,already in attempt-1,uk_nl
+Parloa,Berlin,DE,AI customer service agents,parloa.com,https://jobs.ashbyhq.com/parloa,ashby,parloa,,,,,already in attempt-1,devtools
+Payone,Frankfurt,DE,payment processing and software,payone.com,https://jobs.worldline.com/payone/search/,other,payone,,,,,blocked,saas
+Payrails,Berlin,DE,payments infrastructure API,payrails.com,,,,,,,,already in attempt-1,gaps
+Personio,Munich,DE,HR software,personio.com,https://www.personio.com/about-personio/careers/,none,,,,,,blocked,devtools
+Pimcore,Koblenz,DE,open-source data and experience platform,pimcore.com,https://pimcore.com/en/careers,own,pimcore.com,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",devtools
+Plan A,Berlin,DE,carbon accounting SaaS,plana.earth,https://apply.workable.com/plana/,workable,plana,,,,,ok (workable),gaps
+Pliant,Berlin,DE,B2B credit for SMEs,pliant.io,,none,,,,,,blocked,saas
+Polar Signals,Berlin,DE,open-source continuous profiling,polarsignals.com,https://www.polarsignals.com/working-at-polar-signals,own,,,,,,no careers page,gaps
+PolyAI,London,GB,enterprise voice AI platform,poly.ai,https://poly.ai/careers,greenhouse,polyai (job-boards.eu.greenhouse.io),,,,,already in attempt-1,gaps
+Prisma,Berlin,DE,ORM and database tooling,prisma.io,,none,,,,,,already in attempt-1,devtools
+proALPHA,Weilerbach,DE,ERP software for mid-sized manufacturers,proalpha.com,,none,,,,,,already in attempt-1,saas
+Qdrant,Berlin,DE,open-source vector database,qdrant.tech,https://qdrant.to/jobs,ashby,qdrant.tech,,,,,already in attempt-1,devtools
+Quantexa,London,GB,decision intelligence SaaS,quantexa.com,,,,,,,,already in attempt-1,uk_nl
+rami.io (pretix),Berlin,DE,open-source ticketing software,pretix.eu,,none,,,,,,no careers page,devtools
+Rasa,Berlin,DE,open-source conversational AI,rasa.com,https://jobs.ashbyhq.com/Rasa,ashby,Rasa,,,,,already in attempt-1,devtools
+Ravelin,London,GB,fraud prevention SaaS,ravelin.com,https://www.ravelin.com/careers,other,ravelin,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",uk_nl
+Red Hat Germany,Grasbrunn (Munich),DE,enterprise open-source software,redhat.com,https://www.redhat.com/de/jobs,workday,redhat/wd5/jobs,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",gaps
+Rohde & Schwarz Cybersecurity,Munich,DE,cybersecurity products,rohde-schwarz.com,,,,,,,,already in attempt-1,saas
+Sage,Newcastle upon Tyne,GB,accounting and business SaaS,sage.com,https://www.sage.com/en-us/,none,,,,,,blocked,uk_nl
+SAP,Walldorf,DE,enterprise software and ERP,sap.com,https://jobs.sap.com/,other,,,,,,"held back: held back: jobs.sap.com gives only 5 of its 1,515 jobs (see the attempt-1 backlog)",devtools
+SCAYLE,Hamburg,DE,commerce platform for fashion retailers,scayle.de,,none,,,,,,site down,saas
+Sevdesk,Offenburg,DE,accounting SaaS,sevdesk.de,https://www.sevdesk.de/karriere/,own,,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",devtools
+Shopify,London,GB,commerce platform SaaS,shopify.com,https://shopify.com/careers,own,shopify.com,,,,,held back: left out: the jobs it shows are all remote in the Americas,uk_nl
+Shopware,Schoeppingen,DE,open-source commerce platform,shopware.com,,none,,,,,,already in attempt-1,devtools
+Snowflake Berlin,Berlin,DE,cloud data platform,snowflake.com,,,,,,,,already in attempt-1,gaps
+Snowplow,London,GB,open-source behavioural data platform,snowplow.io,https://snowplow.io/careers,other,snowplow,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",gaps
+Snyk,London,GB,developer security platform,snyk.io,,,,,,,,already in attempt-1,uk_nl
+Softr,Berlin,DE,no-code business app builder,softr.io,,none,,,,,,no careers page,gaps
+Software AG,Darmstadt,DE,integration and API management (webMethods),softwareag.com,https://www.softwareag.com/en/company/jobs/,other,sagann/SAGPORTAL,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",devtools
+Solaris,Berlin,DE,banking-as-a-service platform,solarisgroup.com,,,,,,,,already in attempt-1,devtools
+Sonar (SonarSource) Bochum,Bochum,DE,code quality and security tools,sonarsource.com,,,,,,,,already in attempt-1,gaps
+SoSafe,Cologne,DE,security awareness SaaS,sosafe-awareness.com,,none,,,,,,already in attempt-1,gaps
+Spryker,Berlin,DE,commerce platform (B2B and B2C),spryker.com,https://spryker.com/career/open-positions,own,spryker.com,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",devtools
+STACKIT,Neckarsulm,DE,sovereign cloud,stackit.de,https://www.stackit.de/de/warum-stackit/karriere,other,jobsearch,,,,,held back: left out: reads product pages as jobs; STACKIT is covered by the existing Schwarz Digits row,devtools
+Staffbase,Hamburg,DE,employee communications SaaS,staffbase.com,,none,,,,,,already in attempt-1,devtools
+Steadybit,Solingen,DE,chaos engineering / reliability testing,steadybit.com,,none,,,,,,no careers page,gaps
+Stripe,London,GB,payments and billing APIs,stripe.com,,,,,,,,already in attempt-1,uk_nl
+SUSE,Nuremberg,DE,enterprise Linux and Kubernetes,suse.com,https://www.suse.com/careers/,workday,suse/wd3/Jobsatsuse,,,,,blocked,devtools
+Synthesia,London,GB,AI video SaaS,synthesia.io,https://www.synthesia.io/careers,ashby,synthesia,,,,,already in attempt-1,gaps
+SysEleven,Berlin,DE,OpenStack managed cloud,syseleven.de,,,,,,,,already in attempt-1,devtools
+T-Systems,Frankfurt am Main,DE,"IT services, cloud, data centres",t-systems.com,https://www.t-systems.com/de/en/company/careers,own,,,,,,blocked,cloud
+Tacto,Berlin,DE,recruiting software,tacto.ai,,,,,,,,already in attempt-1,saas
+Taktile,Berlin,DE,decision automation platform for banks/insurers,taktile.com,,,,,,,,already in attempt-1,gaps
+Taxdoo,Berlin,DE,VAT compliance SaaS,taxdoo.com,,none,,,,,,no careers page,saas
+Telehouse,Frankfurt am Main,DE,colocation data centres,telehouse.com,https://www.telehouse.com/about-us/careers/job-openings/,own,,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",cloud
+Terramate,Berlin,DE,open-source infrastructure-as-code orchestration,terramate.io,,none,,,,,,no careers page,gaps
+The Document Foundation,Berlin,DE,LibreOffice office suite (foundation),documentfoundation.org,,none,,,,,,no careers page,devtools
+Thinkproject,Munich,DE,construction and infrastructure information SaaS,thinkproject.com,https://www.thinkproject.com/careers/,none,,,,,,blocked,saas
+Thought Machine,London,GB,cloud-native core banking platform,thoughtmachine.net,,,,,,,,already in attempt-1,uk_nl
+TomTom,Amsterdam,NL,location technology and mapping APIs,tomtom.com,https://tomtom.com/careers/joboverview,own,tomtom.com,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",uk_nl
+TOPdesk,Delft,NL,IT service management SaaS,topdesk.com,,none,,,,,,no careers page,gaps
+Transporeon,Ulm,DE,transport management SaaS,transporeon.com,https://trimblecareers.emea.trimble.com/careers,other,,,,,,blocked,saas
+Trusted Shops,Cologne,DE,e-commerce trust and review SaaS,trustedshops.de,,none,,,,,,already in attempt-1,saas
+TypeFox,Kiel,DE,"open-source dev tools (Eclipse Theia, Langium)",typefox.io,https://typefox.io/careers/,own,typefox.io,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",gaps
+Unit4,Utrecht,NL,cloud ERP / HCM,unit4.com,https://www.unit4.com/careers,,,,,,,blocked,gaps
+United Planet (Intrexx),Freiburg im Breisgau,DE,low-code application platform,united-planet.com,,none,,,,,,blocked,cloud
+Univention,Bremen,DE,open-source identity and IT management (UCS),univention.de,,none,,,,,,already in attempt-1,devtools
+Unzer,Heidelberg,DE,payment platform for merchants,unzer.com,,none,,,,,,already in attempt-1,saas
+Upvest,Berlin,DE,investment infrastructure API,upvest.co,,,,,,,,already in attempt-1,saas
+Usercentrics,Munich,DE,consent management platform,usercentrics.com,https://apply.workable.com/usercentrics/,workable,usercentrics,,,,,ok (workable),devtools
+Userlike,Cologne,DE,live chat SaaS,userlike.com,https://www.userlike.com/careers,other,,,,,,blocked,saas
+USU,Moeglingen,DE,IT service and asset management software,usu.com,,,,,,,,not looked up,gaps
+Utimaco,Aachen,DE,hardware security modules and data protection,utimaco.com,https://utimaco.com/de/clone-karriere,own,utimaco.com/careers,,,,,blocked,gaps
+Ververica,Berlin,DE,Apache Flink stream-processing platform,ververica.com,https://www.ververica.com/careers,other,ververicagmbh,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",gaps
+Wandelbots,Dresden,DE,robotics software platform,wandelbots.com,,none,,,,,,already in attempt-1,saas
+weclapp,Frankfurt am Main,DE,cloud ERP/CRM SaaS,weclapp.com,https://www.weclapp.com/de/jobs/,own,,,,,,blocked,gaps
+Xentral,Augsburg,DE,cloud ERP SaaS,xentral.com,,,,,,,,already in attempt-1,gaps
+Yoast,Wageningen,NL,SEO software for WordPress,yoast.com,https://yoast.com/jobs/,own,yoast.com,,,,,"held back: left out: the page's links to docs, products or sections are read as jobs",uk_nl
+ZenML,Munich,DE,open-source MLOps framework,zenml.io,https://www.zenml.io/careers,none,,,,,,already in attempt-1,devtools
