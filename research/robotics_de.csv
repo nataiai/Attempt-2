@@ -1,0 +1,151 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+QinetiQ,Farnborough,GB,defence technology including robotics and autonomous systems,qinetiq.com,https://careers.qinetiq.com/,other,,197,89,0,89,added,gaps
+Cariad SE,Ingolstadt,DE,automotive software platform (VW Group),cariad.technology,https://cariad.technology/de/en/jobs.html,other,cariad,151,54,20,44,added,mobility
+AVL Software and Functions GmbH,Regensburg,DE,software and validation for ADAS and automated driving,avl.com,https://jobs.avl.com,own,,90,34,8,19,added,mobility
+TEKEVER UK,Swindon,GB,surveillance drones (UAS),tekever.com,https://careers.tekever.com/,teamtailor,careers.tekever.com,100,28,0,22,added,gaps
+Schunk,Lauffen am Neckar,DE,grippers and robot components,schunk-group.com,https://www.schunk-group.com/de/karriere,own,,126,24,0,0,added,robots_de
+Waymo (UK),London,GB,robotaxi and autonomous driving,waymo.com,https://careers.withwaymo.com/jobs/search,own,,282,13,0,0,added,gaps
+FEV Europe GmbH,Aachen,DE,powertrain and automated driving engineering services,fev.com,https://career.fev.com,own,,33,12,0,6,added,mobility
+TomTom Germany (Berlin),Berlin,DE,maps and automated driving data,tomtom.com,https://jobs.eu.lever.co/tomtom,lever,tomtom,16,11,0,11,added,mobility
+Avular,Delft,NL,modular robotics platforms and robot software,avular.com,https://www.avular.com/careers,own,,12,6,0,0,added,uk_nl
+CMR Surgical,Cambridge,GB,surgical robotics (Versius),cmrsurgical.com,https://us.cmrsurgical.com/job-search,own,,11,6,0,6,added,uk_nl
+Lely,Maassluis,NL,"agricultural robots (milking, feeding, barn automation)",lely.com,https://www.lely.com/vacancies/,own,,9,6,0,4,added,uk_nl
+Monumental,Amsterdam,NL,bricklaying construction robots,monumental.co,https://www.monumental.co/jobs,own,,8,6,0,6,added,gaps
+SICK AG,Waldkirch,DE,industrial sensors and vision,sick.com,https://jobs.sick.com/germany,other,jobs.sick.com,57,6,5,4,added,robots_de
+Aurrigo,Coventry,GB,autonomous airside and baggage vehicles,aurrigo.com,https://aurrigo.com/careers/,own,,6,5,0,5,added,uk_nl
+dSPACE GmbH,Paderborn,DE,simulation and validation tools for automated driving,dspace.com,https://www.dspace.com/en/pub/home/career.cfm,own,,8,5,0,3,added,mobility
+Automata,London,GB,lab and industrial robotic arm automation,automata.tech,https://careers.automata.tech/jobs,teamtailor,careers.automata.tech,8,4,0,4,added,uk_nl
+IAV GmbH,Berlin,DE,engineering services for ADAS and automated driving,iav.com,https://www.iav.com/karriere,own,,6,4,4,0,added,mobility
+STILL GmbH,Hamburg,DE,forklifts and autonomous vehicles,still.de,https://www.still.de/beruf-karriere/stellenangebote.html,own,,100,4,4,1,added,mobility
+Fieldwork Robotics,Loughborough,GB,agricultural harvesting robotics,fieldworkrobotics.com,https://fieldworkrobotics.com/careers/,own,,3,3,0,3,added,uk_nl
+Nobleo Technology,Eindhoven,NL,autonomous robotics and mechatronics engineering,nobleo-technology.nl,https://www.nobleo-technology.nl/careers,none,,10,3,0,3,added,gaps
+Prime Vision,Delft,NL,robotic parcel sorting and computer vision,primevision.com,https://primevision.com/careers/,own,,5,3,0,3,added,gaps
+SeeByte,Edinburgh,GB,autonomous underwater vehicle software,seebyte.com,https://careers.seebyte.com/jobs,teamtailor,careers.seebyte.com,6,3,0,3,added,uk_nl
+cellumation GmbH,Bremen,DE,modular robotic conveyor (celluveyor) for warehouses,cellumation.com,https://cellumation.jobs.personio.de,personio,cellumation.de,6,2,2,0,added,gaps
+Ampelmann,Delft,NL,motion-compensated offshore access systems,ampelmann.nl,https://careers.ampelmann.nl,recruitee,ampelmann,2,1,0,1,added,uk_nl
+ExRobotics,Delft,NL,explosion-proof autonomous inspection robots,exrobotics.com,https://www.exrobotics.com/careers,none,,1,1,0,1,added,gaps
+Farming Revolution GmbH,Ludwigsburg,DE,autonomous weeding robots,farming-revolution.com,https://www.farming-revolution.com/jobs/,own,,3,1,0,1,added,gaps
+Shadow Robot Company,London,GB,dexterous robot hands,shadowrobot.com,https://shadowrobot.com/were-hiring/,own,,1,1,0,1,added,uk_nl
+AgXeed,Grubbenvorst,NL,autonomous tractors (AgBots),agxeed.com,https://www.agxeed.com/karriere/,none,,1,0,0,0,added,gaps
+Blickfeld,Munich,DE,lidar sensors for mobility and robotics,blickfeld.com,https://www.blickfeld.com/karriere/,personio,blickfeld.de,5,0,0,0,added,robots_de
+CACS Copernicus Autonomous Control Systems (Kopernikus Automotive),Ludwigsfelde,DE,infrastructure-based automated driving and valet parking,kopernikusauto.com,https://www.kopernikusauto.com/jobs,own,,0,0,0,0,added,gaps
+Dedrone (Axon),Kassel,DE,counter-drone detection,dedrone.com,https://www.axon.com/careers/all,other,,0,0,0,0,added,gaps
+Engineered Arts,Falmouth,GB,humanoid robots (Ameca),engineeredarts.com,https://www.engineeredarts.com/careers,none,,0,0,0,0,added,gaps
+Filics GmbH,Munich,DE,autonomous pallet-moving robots,filics.eu,https://filics.notion.site/careers-at-filics,other,careers-at-filics,0,0,0,0,added,gaps
+FlyNex GmbH,Leipzig,DE,drone operations and data software,flynex.io,https://flynex.io/de/karriere/,none,,0,0,0,0,added,gaps
+HOLON GmbH,Paderborn,DE,Level 4 autonomous electric shuttles,driveholon.com,https://holon-gmbh.jobs.personio.de,personio,holon-gmbh.de,1,0,0,0,added,gaps
+Linde Material Handling GmbH,Aschaffenburg,DE,forklifts and autonomous AGVs,linde-mh.de,https://www.linde-mh.de/karriere,workday,kiongroup/wd3/KIONGroup,3,0,0,0,added,mobility
+MicroVision GmbH,Hamburg,DE,automotive lidar and perception software,microvision.com,https://jobs.lever.co/microvision,lever,microvision,5,0,0,0,added,gaps
+MOIA,Hamburg,DE,autonomous ride-pooling driving software and service,moia.io,https://moia.io/career,greenhouse,moia,2,0,0,0,added,robots_de
+Roboception,Munich,DE,3D vision sensors and software for robot picking,roboception.com,https://roboception.com/careers-at-roboception/,own,,0,0,0,0,added,robots_de
+Sensodrive,Lübeck,DE,direct-drive actuators for robots and haptics,sensodrive.de,https://www.sensodrive.de/karriere.php,own,,0,0,0,0,added,robots_de
+Skyports Drone Services,London,GB,drone delivery operations and infrastructure,skyports.net,https://skyports.net/careers,rippling,skyports-limited,1,0,0,0,added,uk_nl
+Stark Defence GmbH,Berlin,DE,loitering munitions and defence drones,stark.de,https://stark.jobs.personio.de/,personio,stark.de,0,0,0,0,added,mobility
+Tharsus,Blyth,GB,robot and automation design and manufacture,tharsus.com,https://tharsus.com/careers-at-tharsus/,own,,0,0,0,0,added,gaps
+United Robotics Group,Stuhr,DE,service robots for healthcare and hospitality,unitedrobotics.group,https://jobs.unitedrobotics.group/de,own,,0,0,0,0,added,gaps
+Vay,Berlin,DE,teledriving service for cars,vay.io,https://vay.io/careers,own,,5,0,0,0,added,robots_de
+Windracers,Fareham,GB,autonomous heavy-lift cargo drones,windracers.com,https://windracers.bamboohr.com/careers,bamboohr,windracers,0,0,0,0,added,gaps
+Extend Robotics,Cambridge,GB,teleoperated robotic systems,extendrobotics.com,https://employmenthero.com/uk/jobs/organisations/extend-robotics/,other,extend-robotics,3511,975,0,31,held back: 3511 jobs listed from an own page: check it is one company,uk_nl
+Saab Seaeye,Hampshire,GB,underwater remotely operated and autonomous vehicles,saabseaeye.com,https://www.saabseaeye.com/career/job-opportunities,own,,286,140,0,69,"held back: 140 of 140 shown jobs are on other sites, e.g. https://www.saab.com/career/job-opportunities/recent-graduate-engineers---start-",uk_nl
+HERE Technologies Germany,Berlin,DE,HD maps for automated driving,here.com,https://careers-here.icims.com,other,here,4,4,0,0,"held back: 4 of 4 shown jobs are on other sites, e.g. https://www.here.com:443/",mobility
+HELLA (Forvia),Lippstadt,DE,"lighting, radar and camera sensors",forvia.com,https://www.hella.com/career,own,,17,3,0,0,"held back: 3 of 3 shown jobs are on other sites, e.g. https://hella.csod.com/ux/ats/careersite/3/home/requisition/16779?c=hella",mobility
+AB Dynamics plc,Bradford-on-Avon,GB,"vehicle test robots, ADAS testing and driving simulation",abdynamics.com,https://www.abdynamics.com/careers/vacancies/,smartrecruiters,ABDynamics,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",gaps
+Aerodata AG,Braunschweig,DE,drone mapping and photogrammetry,aerodata.de,,none,,,,,,already in attempt-1,mobility
+Agile Robots,Munich,DE,"industrial and mobile robots, AI robot software",agile-robots.com,,none,,,,,,already in attempt-1,robots_de
+Airbus Defence and Space (UAS),Manching,DE,military unmanned aircraft (Eurodrone),airbus.com,,none,,,,,,already in attempt-1,mobility
+AirRobot GmbH,Arnsberg,DE,inspection and survey drones,airrobot.com,,none,,,,,,no careers page,mobility
+Alpine Eagle GmbH,Munich,DE,counter-drone interceptors,alpine-eagle.com,,none,,,,,,already in attempt-1,mobility
+Anduril UK,London,GB,"defence autonomy, drones and sensing",anduril.com,https://www.anduril.com/careers,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",uk_nl
+Apex.AI,Munich,DE,safety-certified software framework for vehicles and robots (ROS 2 based),apex.ai,,none,,,,,,already in attempt-1,gaps
+Applied Intuition Germany,Munich,DE,simulation and autonomy software,appliedintuition.com,,,,,,,,already in attempt-1,mobility
+Aptiv Services Germany GmbH,Wuppertal,DE,ADAS and vehicle E/E architecture,aptiv.com,https://www.aptiv.com/en/jobs/working-here/global-locations/germany,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",mobility
+ARX Robotics GmbH,Munich,DE,unmanned ground vehicles for defence,arx-robotics.com,,none,,,,,,already in attempt-1,mobility
+Atlas Elektronik GmbH,Bremen,DE,naval and unmanned underwater systems,atlas-elektronik.com,https://jobs.tkmsgroup.com/de,other,jobs.tkmsgroup.com,,,,,"held back: reads TKMS's group job board, already the tkms target",mobility
+Aumovio SE,Hannover,DE,"automotive technology (ex-Continental Automotive), ADAS",aumovio.com,https://jobs.aumovio.com,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",mobility
+AVILUS GmbH,Ismaning,DE,"heavy-lift VTOL drones for medevac, logistics and ISR",avilus.com,,,,,,,,already in attempt-1,gaps
+b-plus GmbH,Deggendorf,DE,ADAS/AD sensor data logging and test systems,b-plus.com,,none,,,,,,already in attempt-1,gaps
+BAE Systems,Farnborough,GB,defence autonomous systems,baesystems.com,https://www.baesystems.com/careers,none,,,,,,blocked,uk_nl
+Beckhoff Automation,Verl,DE,PC-based control and automation software,beckhoff.com,,none,,,,,,no careers page,robots_de
+Bentic,Munich,DE,AI robots for textiles and deformable materials,bentic.ai,,none,,,,,,no careers page,gaps
+Cambridge Aerospace,Cambridge,GB,drone and missile interceptors (Skyhammer),cambridgeaerospace.com,,,,,,,,blocked,gaps
+Circus SE,Hamburg,DE,autonomous robotic kitchens,circus-group.com,,none,,,,,,no careers page,gaps
+Cyberhawk,Edinburgh,GB,drone-based asset inspection,cyberhawk.com,,none,,,,,,site down,uk_nl
+Demcon,Enschede,NL,high-tech engineering including robotics and mechatronics,demcon.com,,none,,,,,,blocked,uk_nl
+Destinus,Valkenburg,NL,"strike drones, interceptors and cruise missiles",destinus.com,https://apply.workable.com/destinusgroup/,workable,destinusgroup,,,,,ok (workable),gaps
+Dexory,London,GB,warehouse inventory-scanning robots,dexory.com,,none,,,,,,already in attempt-1,uk_nl
+Diehl Defence GmbH,Ueberlingen,DE,missiles and counter-drone systems,diehl.com,,none,,,,,,already in attempt-1,mobility
+doks. innovation GmbH,Kassel,DE,autonomous inventory drones for warehouses,doks-innovation.com,,,,,,,,blocked,gaps
+Dr. Ing. h.c. F. Porsche Engineering GmbH,Weissach,DE,engineering services incl. automated driving,porsche-engineering.com,,none,,,,,,no careers page,mobility
+Driveblocks GmbH,Karlsruhe,DE,autonomous driving software stack,driveblocks.ai,,,,,,,,already in attempt-1,mobility
+Droniq GmbH,Frankfurt am Main,DE,drone traffic management (UTM) and drone services,droniq.de,,none,,,,,,no careers page,gaps
+Dyson,Malmesbury,GB,robot vacuum and robotics engineering,dyson.com,https://careers.dyson.com/,own,,,,,,"held back: the links read are staff profiles and team pages, not jobs; the real job list loads by script",uk_nl
+Elektrobit Automotive GmbH,Erlangen,DE,automotive embedded and autonomous driving software,elektrobit.com,https://www.elektrobit.com/careers,other,elektrobit,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",mobility
+Emqopter GmbH,Berlin,DE,drones for inspection and defence,emqopter.com,https://www.emqopter.com/de/jobs,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",mobility
+Energy Robotics,Leipzig,DE,software for autonomous field and inspection robots,energy-robotics.com,https://careers.korial.com/jobs,teamtailor,careers.korial.com,,,,,already in attempt-1,robots_de
+ETAS GmbH,Stuttgart,DE,embedded software and tools for automotive,etas.com,,none,,,,,,no careers page,mobility
+EvoLogics GmbH,Berlin,DE,underwater robots and acoustic communication,evologics.com,,none,,,,,,no careers page,gaps
+Fernride,Berlin,DE,teleoperated and autonomous yard and logistics trucks,fernride.com,,none,,,,,,already in attempt-1,robots_de
+Festo,Esslingen am Neckar,DE,"pneumatic and electric automation, robot systems",festo.com,,none,,,,,,blocked,robots_de
+Fizyr,Amsterdam,NL,computer vision and deep learning for robotic picking,fizyr.com,,none,,,,,,already in attempt-1,uk_nl
+Franka Robotics,Munich,DE,collaborative robot arms (formerly Franka Emika),franka.de,,none,,,,,,already in attempt-1,robots_de
+fruitcore robotics,Horb am Neckar,DE,desktop and mobile robot arms for SMEs,fruitcore-robotics.com,,none,,,,,,already in attempt-1,robots_de
+Germandrones GmbH,Berlin,DE,VTOL fixed-wing drones (Songbird),germandrones.com,,none,,,,,,no careers page,gaps
+Helsing,Munich,DE,"defence AI, including the HX-2 strike drone",helsing.ai,,,,,,,,already in attempt-1,robots_de
+Hensoldt AG,Taufkirchen,DE,radar and sensors for drones and defence,hensoldt.net,,none,,,,,,already in attempt-1,mobility
+HORIBA MIRA,Nuneaton,GB,vehicle engineering and connected/autonomous vehicle testing,horiba-mira.com,https://careers.horiba-mira.com/join-us/search-our-jobs,other,ce0879li,,,,,blocked,gaps
+Humanoid,London,GB,general-purpose humanoid robots,humanoid.com,,none,,,,,,already in attempt-1,uk_nl
+Idealworks,Munich,DE,autonomous mobile robots and fleet software for intralogistics,idealworks.com,,none,,,,,,already in attempt-1,gaps
+igus,Köln,DE,polymer bearings and cable chains for robots (igus robolink),igus.de,,none,,,,,,no careers page,robots_de
+Intrinsic (Munich lab),Munich,DE,robot software platform and robot AI,intrinsic.ai,,none,,,,,,already in attempt-1,gaps
+IPG Automotive GmbH,Karlsruhe,DE,vehicle dynamics and driving simulation (CarMaker),ipg-automotive.com,,,,,,,,already in attempt-1,mobility
+Jungheinrich,Hamburg,DE,forklifts and warehouse automation (owns Magazino),jungheinrich.com,,,,,,,,already in attempt-1,robots_de
+Kewazo,Freiburg,DE,automated plant-growing and handling robots,kewazo.com,,none,,,,,,no careers page,robots_de
+Kinexon,Munich,DE,real-time tracking and industrial IoT for factories and robots,kinexon.com,,none,,,,,,already in attempt-1,robots_de
+KION Group (Dematic),Wiesbaden,DE,warehouse automation (Dematic brand),kiongroup.com,https://www.kiongroup.com/de/Karriere/Karriere-Startseite/,workday,kiongroup/wd3/KIONGroup,,,,,blocked,robots_de
+KUKA,Augsburg,DE,industrial robots and automation,kuka.com,,none,,,,,,already in attempt-1,robots_de
+Magazino,Munich,DE,mobile picking robots for intralogistics,magazino.eu,,none,,,,,,already in attempt-1,robots_de
+MBDA Deutschland GmbH,Schrobenhausen,DE,missiles and counter-drone systems,mbda-systems.com,https://www.mbda-systems.com/country-de/careers,none,,,,,,blocked,mobility
+Metralabs,Berlin,DE,service robots for hospitality and public spaces (scitos),metralabs.com,,none,,,,,,no careers page,robots_de
+microagi,Munich,DE,robot training data and deployment platform,microagi.ai,,,,,,,,already in attempt-1,gaps
+Microdrones GmbH,Siegen,DE,survey and mapping drones,microdrones.com,https://www.microdrones.com/en/team/career/,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",mobility
+Micropsi Industries,Berlin,DE,AI robot control with neural networks,micropsi-industries.com,,none,,,,,,blocked,robots_de
+Momenta Europe GmbH,Böblingen,DE,autonomous driving software,momenta.ai,,none,,,,,,no careers page,gaps
+Motor AI GmbH,Munich,DE,autonomous driving and mobility AI,motor.ai,,,,,,,,already in attempt-1,mobility
+NavVis,Munich,DE,mobile mapping and SLAM laser scanners,navvis.com,,,,,,,,already in attempt-1,gaps
+Neura Robotics,Metzingen,DE,"cognitive robots, cobots, 4NE1 humanoid",neura-robotics.com,,none,,,,,,already in attempt-1,robots_de
+NODE Robotics GmbH,Stuttgart,DE,navigation and fleet software for mobile robots,node-robotics.com,,none,,,,,,already in attempt-1,gaps
+NVIDIA GmbH,Munich,DE,AV compute and robotics platforms,nvidia.com,,,,,,,,already in attempt-1,mobility
+Ocado Technology,Hatfield,GB,warehouse robotics and grid automation software,ocadotechnology.com,,none,,,,,,already in attempt-1,uk_nl
+Ocean Infinity,Southampton,GB,uncrewed ships and marine robotics,oceaninfinity.com,https://apply.workable.com/ocean-infinity/,workable,ocean-infinity,,,,,ok (workable),gaps
+Olive Robotics,Munich,DE,"robotics, sensor fusion and embedded systems",olive-robotics.com,https://olive-robotics.com/jobs,none,,,,,,no careers page,robots_de
+Opteran,Sheffield,GB,insect-inspired autonomy software for robots,opteran.com,https://www.opteran.com/careers,none,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",gaps
+Oxa,Oxford,GB,autonomous vehicle software for industrial and logistics fleets,oxa.tech,https://oxa.tech/careers/,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",uk_nl
+Pilz,Ostfildern,DE,safety controllers and sensors for machines and robots,pilz.com,,none,,,,,,blocked,robots_de
+Q-Bot,London,GB,robots for insulating underfloor voids,q-bot.com,,none,,,,,,blocked,uk_nl
+Qualcomm Technologies (Arriver ADAS software) Germany,Munich,DE,ADAS and automated driving software,qualcomm.com,,none,,,,,,no careers page,mobility
+Quantum-Systems,Gilching,DE,military and civil drones (VTOL),quantum-systems.com,,none,,,,,,already in attempt-1,robots_de
+Rheinmetall AG,Duesseldorf,DE,defence incl. drones (LUNA NG),rheinmetall.com,,none,,,,,,already in attempt-1,mobility
+RobCo,Offenbach am Main,DE,robot software and modular robot cells for industry,robco.com,,none,,,,,,already in attempt-1,robots_de
+Robominds,not verified,DE,robot programming and AI for industrial tasks,robominds.com,,none,,,,,,already in attempt-1,robots_de
+Rocsys,Rijswijk,NL,robotic hands-free EV charging,rocsys.com,,,,,,,,blocked,gaps
+SE3,Munich,DE,spatial AI and GPS-free navigation for drones and ground robots,se3.ai,https://jobs.ashbyhq.com/se3,ashby,se3,,,,,already in attempt-1,gaps
+Sereact,Stuttgart,DE,AI picking robots for warehouses,sereact.ai,,none,,,,,,already in attempt-1,robots_de
+Smart Robotics,Utrecht,NL,AI-driven robotic picking and automation,smartrobotics.nl,,none,,,,,,site down,uk_nl
+Sonardyne,Yateley,GB,underwater acoustic navigation for robots and AUVs,sonardyne.com,https://www.sonardyne.com/careers,none,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",uk_nl
+Spleenlab GmbH,Berlin,DE,drone and defence technology,spleenlab.com,,none,,,,,,already in attempt-1,mobility
+SYNAOS GmbH,Hannover,DE,intralogistics and AGV fleet orchestration software,synaos.com,,none,,,,,,already in attempt-1,gaps
+Synapticon,Rosenheim,DE,drive electronics and motion control for robots,synapticon.com,,none,,,,,,already in attempt-1,robots_de
+Torc Europe GmbH,Stuttgart,DE,Level 4 autonomous truck software,torc.ai,,none,,,,,,blocked,gaps
+Tytan Technologies,Wiesbaden,DE,interceptor drones and counter-drone systems,tytan-technologies.com,,,,,,,,already in attempt-1,robots_de
+Unchained Robotics,not verified,DE,robot-based automation and sensor systems,unchained-robotics.com,,none,,,,,,already in attempt-1,robots_de
+understand.ai,Karlsruhe,DE,ADAS/AD training data and validation tooling,understand.ai,,none,,,,,,already in attempt-1,gaps
+Valeo Schalter und Sensoren GmbH,Bietigheim-Bissingen,DE,"ADAS sensors (lidar, radar, cameras)",valeo.com,https://www.valeo.com/en/bietigheim-bissingen-valeo-brain-division,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",mobility
+Vanderlande,Veghel,NL,warehouse and baggage handling automation,vanderlande.com,https://careers.vanderlande.com/all-jobs/,workday,vanderlande/wd3/careers,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",uk_nl
+Vector Informatik GmbH,Stuttgart,DE,automotive software tools and testing,vector.com,https://jobs.vector.com/global,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",mobility
+Vertical Aerospace,Bristol,GB,eVTOL aircraft,vertical-aerospace.com,https://vertical-aerospace.com/,none,,,,,,blocked,uk_nl
+Volocopter,Bruchsal,DE,eVTOL air taxis,volocopter.com,https://www.volocopter.com/en/career,other,volocopter,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",robots_de
+Wandelbots,Dresden,DE,robot programming and orchestration software (TraceMaker),wandelbots.com,,none,,,,,,already in attempt-1,robots_de
+Wayve,London,GB,autonomous driving AI software,wayve.ai,,none,,,,,,already in attempt-1,uk_nl
+Wingcopter,Weiterstadt,DE,delivery drones (VTOL),wingcopter.com,,,,,,,,already in attempt-1,robots_de
+Yaskawa Europe,Allershausen,DE,industrial robots (German subsidiary of Yaskawa),yaskawa.eu.com,https://career.yaskawa.eu.com/eng,other,career.yaskawa.eu.com,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",robots_de
+Zimmer Group,Kriftel,DE,grippers and handling systems,zimmer-group.com,https://www.zimmer-group.com/de/karriere/stellenangebote,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script",robots_de
