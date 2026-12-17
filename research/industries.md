@@ -7,8 +7,8 @@ Status: `done`, `partly` (with what is left), `next` or blank.
 | # | Industry | Why it is here | Status | Found | Careers page | IT jobs (in scope) | Added to attempt-1 | Notes |
 |---|---|---|---|---|---|---|---|---|
 | 0 | Quantum technology | deep tech, research teams work in English | done (16–17 Dec) | 59 DE + 30 other | 43 DE + 17 other added | 148 shown (52 DE, 126 Highlight) | 60 rows (attempt-1 8ff0c69) | `quantum_de.csv`; 6 more on Workable (no reader yet: Workable answered 429) |
-| 1 | Games (studios, publishers, game tech) | studios hire worldwide; English is the working language | next | | | | | Berlin, Hamburg, Munich, Cologne, Frankfurt, Karlsruhe |
-| 2 | AI and machine learning companies | global hiring, English teams | | | | | | |
+| 1 | Games (studios, publishers, game tech) | studios hire worldwide; English is the working language | in progress (17 Dec, run 1) | | | | | Berlin, Hamburg, Munich, Cologne, Frankfurt, Karlsruhe |
+| 2 | AI and machine learning companies | global hiring, English teams | in progress (17 Dec, run 1) | | | | | |
 | 3 | Developer tools, cloud and SaaS for developers | product teams in English | | | | | | |
 | 4 | Fintech, crypto and blockchain | Berlin startups hire internationally | | | | | | |
 | 5 | Space and new space | international engineering teams | | | | | | |
