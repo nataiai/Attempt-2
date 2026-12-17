@@ -1,0 +1,258 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+Humanoid,London,GB,humanoid robots and embodied AI,thehumanoid.ai,https://thehumanoid.ai/careers/,ashby,humanoid,85,24,0,24,added,gaps
+SpAItial AI,Munich,DE,spatial foundation models,spaitial.ai,https://jobs.ashbyhq.com/spaitial,ashby,spaitial,14,14,14,14,added,investors
+Hyperexponential,London,GB,AI pricing optimisation,hyperexponential.com,https://hyperexponential.com/careers/openings,own,,40,13,0,13,added,uk_nl
+CuspAI,Cambridge,GB,AI materials discovery,cusp.ai,https://jobs.ashbyhq.com/cuspai,ashby,cuspai,27,11,8,11,added,gaps
+Almato,Stuttgart,DE,semantic data and AI platform (Bardioc),almato.com,https://www.almato.com/en/company/careers-connect,own,,16,10,8,0,added,gaps
+Prolific,London,GB,research participant panels for AI data,prolific.com,https://job-boards.greenhouse.io/prolific,greenhouse,prolific,37,10,0,10,added,uk_nl
+Dataiku,Munich,DE,AI and ML platform,dataiku.com,https://job-boards.greenhouse.io/dataiku,greenhouse,dataiku,34,9,0,9,added,scaleups
+Dexory,Wallingford,GB,AI warehouse robotics and intelligence,dexory.com,https://www.dexory.com/career,greenhouse,dexory,27,9,0,9,added,gaps
+ORTEC,Zoetermeer,NL,AI and optimisation software for supply chain and workforce,ortec.com,https://ortec.com/careers/jobs,own,ortec.com,9,8,0,6,added,gaps
+Granola,London,GB,AI notepad and enterprise context app,granola.ai,https://granola.ai/jobs,ashby,granola,24,7,0,7,added,gaps
+Axelera AI,Eindhoven,NL,AI inference chips,axelera.ai,https://axelera.ai/careers,ashby,axelera,26,6,4,6,added,gaps
+Fluidstack,London,GB,AI cloud and data centres,fluidstack.io,https://jobs.ashbyhq.com/fluidstack,ashby,fluidstack,213,6,0,6,added,gaps
+PhysicsX,London,GB,AI engineering simulation,physicsx.ai,https://physicsx.ai/careers,greenhouse,physicsx,42,6,0,6,added,uk_nl
+Relation,London,GB,ML-driven drug discovery,relationrx.com,https://www.relationrx.com/careers,ashby,relationrx,9,6,0,6,added,gaps
+Lyceum,Berlin,DE,sovereign GPU cloud and AI inference,lyceum.technology,https://lyceum.technology/company/careers/,ashby,lyceum,23,5,4,5,added,gaps
+Parloa,Berlin,DE,AI agents for customer service,parloa.com,https://www.parloa.com/company/careers/,own,parloa.com,35,5,5,4,added,landscape
+Apollo Research,London,GB,AI safety research lab,apolloresearch.ai,https://apolloresearch.ai/careers,lever,apolloresearch,10,4,0,4,added,gaps
+Aveni,Edinburgh,GB,AI and LLMs for financial services,aveni.ai,https://aveni.ai/careers/,ashby,aveni,7,4,0,4,added,gaps
+Causaly,London,GB,biomedical AI research platform,causaly.com,https://jobs.ashbyhq.com/causaly,ashby,causaly,12,4,0,4,added,uk_nl
+Noxtua,Berlin,DE,legal AI,noxtua.com,https://www.noxtua.com/company/jobs,personio,noxtua.de,8,4,3,2,added,gaps
+Synthesia,London,GB,AI video generation,synthesia.io,https://www.synthesia.io/careers,ashby,synthesia,12,4,1,4,added,uk_nl
+deepset,Berlin,DE,NLP and RAG framework (Haystack),deepset.ai,https://jobs.ashbyhq.com/deepsetai,ashby,deepsetai,3,3,3,1,added,landscape
+MOTOR Ai,Berlin,DE,autonomous driving software,motor-ai.com,https://join.com/companies/motor-ai,join,motor-ai,6,3,3,2,added,gaps
+Qdrant,Berlin,DE,vector database,qdrant.tech,https://jobs.ashbyhq.com/qdrant.tech,ashby,qdrant.tech,9,3,3,3,added,landscape
+Speechmatics,Cambridge,GB,speech recognition,speechmatics.com,https://jobs.ashbyhq.com/speechmatics,ashby,speechmatics,8,3,0,3,added,uk_nl
+Weierstrass Institute for Applied Analysis and Stochastics,Berlin,DE,applied mathematics and ML research,wias-berlin.de,https://wias-berlin.softgarden.io/de/vacancies,softgarden,wias-berlin,6,3,3,3,added,scaleups
+AI Superior,Darmstadt,DE,AI and ML development consultancy,aisuperior.com,https://aisuperior.com/career/,own,,2,2,0,1,added,gaps
+Behavox,London,GB,AI compliance and surveillance,behavox.com,https://job-boards.greenhouse.io/behavox,greenhouse,behavox,30,2,0,2,added,uk_nl
+ComplyAdvantage,London,GB,AI financial crime data,complyadvantage.com,https://complyadvantage.com/careers/jobs/,greenhouse,complyadvantage,24,2,0,2,added,uk_nl
+Juna.ai,Berlin,DE,industrial AI applications,juna.ai,https://juna-ai.jobs.personio.de/?language=en,personio,juna-ai.de,4,2,2,2,added,gaps
+Korial,Darmstadt,DE,industrial AI for autonomous inspection robots,korial.com,https://careers.korial.com/,teamtailor,careers.korial.com,3,2,0,0,added,gaps
+Prewave,Berlin,DE,AI supply-chain risk intelligence,prewave.ai,https://prewave.jobs.personio.com/?language=en,personio,prewave.com,7,2,0,2,added,landscape
+Signal AI,London,GB,AI risk and news intelligence,signal-ai.com,https://jobs.ashbyhq.com/signal-ai,ashby,signal-ai,4,2,0,2,added,uk_nl
+Stability AI,London,GB,generative image and model maker,stability.ai,https://stability.ai/careers,greenhouse,stabilityai,5,2,0,2,added,uk_nl
+Telekinesis,Darmstadt (inferred from page heading),DE,visual robot programming: robots learn behaviours from video,telekinesis.ai,https://telekinesis.ai/careers/,own,,2,2,0,2,added,hubs
+Adarga,London,GB,AI for intelligence and defence,adarga.ai,https://adarga.recruitee.com/,recruitee,adarga,2,1,0,1,added,uk_nl
+Blue Yonder,Karlsruhe,DE,AI supply chain planning software,blueyonder.com,https://careers.blueyonder.com/us/en/,other,BYPBYXUS,101,1,1,1,added,investors
+Clinomic,Aachen,DE,AI clinical platform for intensive care,clinomic.ai,https://clinomic.ai/careers,other,clinomic-group-gmbh-ptelknyg,1,1,1,0,added,gaps
+Cradle,Amsterdam,NL,AI protein engineering,cradle.bio,https://cradle.bio/careers,ashby,cradlebio,5,1,0,1,added,gaps
+Cytora,London,GB,AI risk processing for insurance,cytora.com,https://www.cytora.com/company/careers,ashby,cytora.com,4,1,0,1,added,gaps
+eccenca,Leipzig,DE,knowledge graphs and data AI,eccenca.com,https://eccenca.com/about-us/jobs,own,eccenca.com,2,1,0,1,added,landscape
+Exasol,Nuremberg,DE,analytics database with ML,exasol.com,https://careers.exasol.com/jobs,teamtailor,careers.exasol.com,7,1,1,0,added,landscape
+Healx,Cambridge,GB,AI drug repurposing for rare disease,healx.io,https://jobs.lever.co/healx,lever,healx,1,1,0,1,added,uk_nl
+Lumai,Oxford,GB,optical compute for AI inference,lumai.ai,https://lumai.ai/careers,ashby,lumai,8,1,0,1,added,gaps
+Max Planck Institute for Informatics,Saarbrücken,DE,computer science and ML research,mpi-inf.mpg.de,https://www.mpi-inf.mpg.de/career/job-openings,own,mpi-inf.mpg.de,4,1,0,1,added,scaleups
+PolyAI,London,GB,conversational AI for customer service,poly.ai,https://job-boards.eu.greenhouse.io/polyai,greenhouse,polyai,6,1,0,1,added,uk_nl
+Quantilope,Hamburg,DE,AI-driven market research platform,quantilope.com,https://quantilope-gmbh.jobs.personio.de/,personio,quantilope-gmbh.de,8,1,1,0,added,investors
+Rasa,Berlin,DE,open-source conversational AI,rasa.com,https://jobs.ashbyhq.com/Rasa,ashby,Rasa,2,1,0,1,added,scaleups
+Skin Analytics,London,GB,dermatology AI medical device,skin-analytics.com,https://jobs.ashbyhq.com/skin-analytics,ashby,skin-analytics,5,1,0,1,added,gaps
+Tessl,London,GB,AI software-development platform,tessl.io,https://tessl.io/careers,ashby,tesslcareers,4,1,0,1,added,gaps
+vialytics,Stuttgart,DE,AI road condition inspection,vialytics.de,https://career.vialytics.com/,teamtailor,career.vialytics.com,3,1,1,0,added,gaps
+Zuse Institute Berlin,Berlin,DE,applied mathematics and ML research,zib.de,https://zuse-institut-berlin.jobs.personio.de/,personio,zuse-institut-berlin.de,2,1,1,1,added,scaleups
+Ada Health,Berlin,DE,AI health assessment,ada.com,https://boards.greenhouse.io/adahealth,greenhouse,adahealth,0,0,0,0,added,landscape
+Aignostics,Berlin,DE,AI for pathology,aignostics.com,https://aignostics.com/company/careers,teamtailor,aignostics,0,0,0,0,added,landscape
+Akhetonics,Berlin,DE,all-optical processor for AI,akhetonics.com,https://akhetonics-gmbh.jobs.personio.de,personio,akhetonics-gmbh.de,2,0,0,0,added,gaps
+alcemy,Berlin,DE,ML for cement and concrete production,alcemy.tech,https://alcemy.tech/inside-alcemy/career-2026,personio,alcemy.de,0,0,0,0,added,gaps
+Blockbrain,Stuttgart,DE,enterprise AI agent platform,blockbrain.ai,https://blockbrain.jobs.personio.de/,personio,blockbrain.de,5,0,0,0,added,gaps
+Buynomics,Cologne,DE,AI pricing and revenue management,buynomics.com,https://www.buynomics.com/careers,greenhouse,buynomics,20,0,0,0,added,gaps
+CausaLens,London,GB,decision AI,causalens.com,https://causalens.com/join-us,none,,0,0,0,0,added,uk_nl
+Cognigy,Düsseldorf,DE,conversational AI for contact centres,cognigy.com,https://www.cognigy.com/careers,own,cognigy.com,0,0,0,0,added,landscape
+Computomics,Tübingen,DE,AI for agriculture and genomics analysis,computomics.com,https://computomics.com/karriere/company/career.html,odoo,computomics,2,0,0,0,added,hubs
+Dexter Energy,Amsterdam,NL,ML forecasting for power markets,dexterenergy.ai,https://dexterenergy.ai/job-openings/,own,dexterenergy.ai,3,0,0,0,added,gaps
+doinstruct,Berlin,DE,AI-generated training for frontline staff,doinstruct.com,https://jobs.ashbyhq.com/doinstruct,ashby,doinstruct,3,0,0,0,added,gaps
+EVANA,Saarbrücken,DE,AI for real-estate documents,evana.ai,https://evana.ai/karriere/,own,,0,0,0,0,added,gaps
+Featurespace,Cambridge,GB,machine learning fraud detection,featurespace.com,https://featurespace.com/careers,own,,0,0,0,0,added,uk_nl
+Fernride,Berlin,DE,teleoperated and AI-assisted driving for logistics,fernride.com,https://fernride.com/jobs,greenhouse,,0,0,0,0,added,scaleups
+Fetch.ai,Cambridge,GB,AI agents and decentralised ML,fetch.ai,https://fetch.ai/careers,own,,0,0,0,0,added,uk_nl
+Fizyr,Delft,NL,deep-learning vision for robot picking,fizyr.com,https://fizyr.com/careers,own,fizyr.com,2,0,0,0,added,gaps
+Flank,Berlin,DE,legal AI agents,flank.ai,https://flank.ai/careers,own,,2,0,0,0,added,gaps
+Flawless,London,GB,generative AI for film and TV,flawlessai.com,https://flawlessai.com/careers,ashby,flawless,0,0,0,0,added,gaps
+Futurail,Munich,DE,autonomy stack for trains,futurail.com,https://futurail.factorial.com/,other,futurail,0,0,0,0,added,gaps
+Gini,Munich,DE,AI document extraction for banking and insurance,gini.net,https://gini.net/ueber-gini/,own,,4,0,0,0,added,gaps
+Google DeepMind,London,GB,AI research lab,deepmind.google,https://deepmind.google/careers/,other,company=DeepMind,0,0,0,0,added,uk_nl
+Gradient Labs,London,GB,AI agents for financial operations,gradient-labs.ai,https://gradient-labs.ai/careers,ashby,gradient-labs,1,0,0,0,added,gaps
+Heidelberg Institute for Theoretical Studies (HITS),Heidelberg,DE,computational research incl. ML,h-its.org,https://www.h-its.org/career/,own,h-its.org,1,0,0,0,added,scaleups
+Holistic AI,London,GB,AI governance and risk,holisticai.com,https://www.holisticai.com/careers,none,,0,0,0,0,added,uk_nl
+Hypatos,Berlin,DE,applied AI: agentic document and back-office automation,hypatos.ai,https://hypatos.ai/careers,personio,hypatos-gmbh.de,2,0,0,0,added,gaps
+InstaDeep,London,GB,decision-making AI and AI for biology,instadeep.com,https://instadeep.com/about-us/careers/,own,instadeep,1,0,0,0,added,gaps
+Interloom,Munich,DE,agentic AI orchestration for regulated industries,interloom.com,https://interloom.com/en/careers/,own,,1,0,0,0,added,gaps
+Isomorphic Labs,London,GB,AI drug discovery,isomorphiclabs.com,https://www.isomorphiclabs.com/careers,none,,0,0,0,0,added,uk_nl
+Kittl,Berlin,DE,AI-first design platform,kittl.com,https://www.kittl.com/careers,own,,1,0,0,0,added,gaps
+Lightly,Tübingen,DE,data curation for computer vision,lightly.ai,https://www.lightly.ai/careers,join,,0,0,0,0,added,scaleups
+Max Planck Institute for Software Systems,Saarbrücken,DE,computer science and ML research,mpi-sws.org,https://www.mpi-sws.org/research-careers/,own,mpi-sws.org,2,0,0,0,added,scaleups
+Mediaire,Berlin,DE,AI for radiology reading,mediaire.de,https://mediaire.jobs.personio.de/,personio,mediaire.de,1,0,0,0,added,scaleups
+Munich Center for Machine Learning,Munich,DE,ML research cluster,mcml.ai,https://mcml.ai/opportunities/for-job-candidates/,own,mcml.ai,0,0,0,0,added,scaleups
+neuroflash,Hamburg,DE,generative AI content platform,neuroflash.com,https://neuroflash.com/jobs,join,,0,0,0,0,added,gaps
+Nomitri,Berlin,DE,on-device vision AI for retail,nomitri.com,https://www.nomitri.com/career/,recruitee,nomitri,0,0,0,0,added,gaps
+Northern Data Group,Frankfurt am Main,DE,AI cloud and HPC infrastructure,northerndata.de,https://northerndata.wd3.myworkdayjobs.com/en-US/NorthernDataCareers,workday,northerndata/wd3/NorthernDataCareers,0,0,0,0,added,gaps
+Nyris,Berlin,DE,visual AI search for industry,nyris.io,https://nyris.io/company/careers,none,,0,0,0,0,added,investors
+Ontic Labs,Tübingen,DE,"AI startup (SPRIND Next Frontier AI Challenge winner, 2026)",,https://onticlabs.notion.site/team-careers,other,team-careers,171,0,0,0,added,hubs
+Oxford Semantic Technologies,Oxford,GB,knowledge graph reasoning (RDFox),oxfordsemantic.tech,https://oxfordsemantic.tech/careers,own,,0,0,0,0,added,uk_nl
+Pacmed,Amsterdam,NL,clinical AI for hospitals,pacmed.ai,https://pacmed.recruitee.com/,recruitee,pacmed,0,0,0,0,added,gaps
+Panocular.AI,Darmstadt (inferred from page heading),DE,software to build and deploy vision AI models on edge devices,panocular.ai,https://panocular.ai/careers,own,,0,0,0,0,added,hubs
+PLANET AI,Rostock,DE,document AI and handwriting recognition,planet-ai.de,https://planet-ai.de/unternehmen/karriere,other,,0,0,0,0,added,gaps
+Plumerai,London,GB,tiny on-device AI for cameras,plumerai.com,https://jobs.ashbyhq.com/plumerai,ashby,plumerai,3,0,0,0,added,gaps
+Retorio,Munich,DE,behavioural AI coaching platform,retorio.com,https://www.retorio.com/en/career,join,,0,0,0,0,added,gaps
+Retresco,Berlin,DE,NLG and AI content automation,retresco.de,https://www.retresco.de/karriere/,own,,0,0,0,0,added,gaps
+robominds,Munich,DE,AI for industrial robotics,robominds.de,https://www.robominds.de/robominds/karriere,join,robominds,1,0,0,0,added,gaps
+ScreenPoint Medical,Nijmegen,NL,breast imaging AI,screenpoint-medical.com,https://screenpoint-medical.com/careers/,bamboohr,screenpointmedical,0,0,0,0,added,gaps
+Sensat,London,GB,digital twins for infrastructure,sensat.co,https://careers.sensat.co/,own,,0,0,0,0,added,uk_nl
+Smart Steel Technologies,Berlin,DE,ML optimisation for steel production,smart-steel-technologies.com,https://www.smart-steel-technologies.com/careers,personio,smart-steel-technologies-gmbh.de,1,0,0,0,added,gaps
+Solsten,Berlin,DE,AI consumer insights,solsten.io,https://www.solsten.io/careers/,own,,0,0,0,0,added,gaps
+Sparxity,Dresden,DE,AI compute hardware (sparse/neuromorphic),sparxity.ai,https://sparxity.jobs.personio.com/,personio,sparxity.com,2,0,0,0,added,gaps
+summetix,Darmstadt (inferred from page heading),DE,argument mining and LLMs for customer feedback and trend analysis,summetix.com,https://summetix.com/jobs/,own,,0,0,0,0,added,hubs
+Synthesized,London,GB,synthetic and test data for AI,synthesized.io,https://synthesized.teamtailor.com/jobs,teamtailor,synthesized,1,0,0,0,added,gaps
+Synthflow AI,Berlin,DE,voice AI agents,synthflow.ai,https://jobs.deel.com/synthflow-ai,other,synthflow-ai,2,0,0,0,added,gaps
+Thirona,Nijmegen,NL,AI lung image analysis,thirona.eu,https://thirona.eu/career,own,thirona.eu,1,0,0,0,added,gaps
+Tractable,London,GB,AI for damage assessment,tractable.ai,https://jobs.ashbyhq.com/tractable,ashby,tractable,2,0,0,0,added,uk_nl
+TurinTech,London,GB,AI optimisation of models and code,turintech.ai,https://www.turintech.ai/careers,own,turintech.ai,0,0,0,0,added,gaps
+Tübingen AI Center,Tübingen,DE,ML research centre,tuebingen.ai,https://tuebingen.ai/careers,own,tuebingen.ai,0,0,0,0,added,gaps
+Ultramarin,Munich,DE,AI forecasting models for asset management,ultramarin.ai,https://ultramarin-gmbh.jobs.personio.de/,personio,ultramarin-gmbh.de,0,0,0,0,added,gaps
+Ultromics,Oxford,GB,echocardiography AI,ultromics.com,https://www.ultromics.com/about/careers,other,,0,0,0,0,added,gaps
+understand.ai,Karlsruhe,DE,AI data and validation for autonomous driving,understand.ai,https://understand.ai/career,own,,0,0,0,0,added,gaps
+UnlikelyAI,London,GB,neurosymbolic explainable AI,unlikely.ai,https://unlikely.ai/careers,own,,0,0,0,0,added,gaps
+V7,London,GB,computer vision data platform,v7labs.com,https://www.v7labs.com/careers,none,,1,0,0,0,added,uk_nl
+Vara,Berlin,DE,AI breast cancer screening,vara.ai,https://vara.jobs.personio.de/,personio,vara.de,0,0,0,0,added,landscape
+ZenML,Munich,DE,MLOps framework and platform,zenml.io,https://zenml.io/careers,none,,0,0,0,0,added,scaleups
+Zeta Alpha,Amsterdam,NL,AI enterprise search and agents,zeta-alpha.com,https://zeta-alpha.com/jobs,own,zeta-alpha.com,0,0,0,0,added,gaps
+36ZERO Vision,Munich,DE,AI visual inspection for manufacturing,36zero.com,,none,,,,,,site down,landscape
+Agile Robots,Munich,DE,AI robotics and automation,agile-robots.ai,,none,,,,,,already in attempt-1,landscape
+AI Security Institute,London,GB,government AI research institute,aisi.gov.uk,https://aisi.gov.uk/careers,other,vxsys=4&vxvac=483483,,,,,blocked,gaps
+aimpera,,DE,AI applications for intelligent energy management,,,none,,,,,,no careers page,hubs
+AIRAmed,Tübingen,DE,"AI for medicine, spin-off of University Hospital Tübingen",,,none,,,,,,no careers page,hubs
+Alan Turing Institute,London,GB,national AI and data science institute,turing.ac.uk,,none,,,,,,blocked,gaps
+Aleph Alpha,Heidelberg,DE,"foundation models (LLMs), enterprise AI",aleph-alpha.com,,none,,,,,,already in attempt-1,landscape
+Alexander Thamm,Munich,DE,AI and data science consultancy,alexanderthamm.com,,,,,,,,already in attempt-1,scaleups
+Almetra,Berlin,DE,AI video analytics for manufacturing,almetra.ai,,,,,,,,already in attempt-1,gaps
+Anthropic,Munich,DE,AI lab (German office),anthropic.com,,,,,,,,already in attempt-1,gaps
+Apheris,Berlin,DE,federated AI for drug discovery,apheris.com,,,,,,,,already in attempt-1,gaps
+appliedAI Initiative,Munich,DE,AI enablement and implementation for enterprises,appliedai.de,,,,,,,,already in attempt-1,gaps
+Audatic,Berlin,DE,AI speech denoising and audio,audatic.ai,https://audatic.ai/jobs,other,,,,,,held back: left out: now part of Sonova; its page lists all Sonova group jobs,investors
+Basecamp Research,London,GB,AI foundation models for biology,basecamp-research.com,,none,,,,,,already in attempt-1,gaps
+BenevolentAI,London,GB,AI drug discovery,benevolent.com,https://www.benevolent.com/careers,none,,,,,,no careers page,uk_nl
+BIFOLD (Berlin Institute for the Foundations of Learning and Data),Berlin,DE,ML research institute,bifold.berlin,,none,,,,,,no careers page,gaps
+Black Forest Labs,Freiburg,DE,image generation models,bfl.ai,https://bfl.ai/careers,own,bfl.ai,,,,,"held back: held back: the page only shows its robotics unit's Zurich jobs (jobs.gem.com), not the Freiburg lab's",landscape
+Bosch Center for Artificial Intelligence,Renningen,DE,AI research (Bosch group),bosch-ai.com,,other,bosch-ai.com,,,,,blocked,scaleups
+Brainial,'s-Hertogenbosch,NL,AI tender and bid software,brainial.com,https://brainial.com/jobs/,own,brainial.com,,,,,held back: left out: reads a customer page as a job,gaps
+Brighter AI,Berlin,DE,privacy-preserving video anonymisation,brighter.ai,https://www.brighter.ai/company/#careers,none,,,,,,blocked,landscape
+BRYTER,Frankfurt am Main,DE,AI productivity suite for legal teams,bryter.com,,,,,,,,already in attempt-1,gaps
+Celonis,Munich,DE,process mining and AI analytics,celonis.com,,none,,,,,,already in attempt-1,landscape
+Clickworker,Essen,DE,crowd-sourced AI training data,clickworker.com,https://clickworker.com/careers,none,,,,,,blocked,landscape
+Cognitec Systems,Dresden,DE,face recognition AI,cognitec.com,,none,,,,,,site down,gaps
+Cyber Valley,Tübingen,DE,AI research and industry cluster,cyber-valley.de,https://cyber-valley.de/career/,own,cyber-valley.de,,,,,held back: left out: reads page sections as jobs,scaleups
+Darktrace,Cambridge,GB,AI cybersecurity,darktrace.com,https://darktrace.wd3.myworkdayjobs.com/DarktaceExternal,workday,darktrace/wd3/DarktaceExternal,,,,,blocked,uk_nl
+Databricks,Munich,DE,data and AI platform,databricks.com,,,databricks,,,,,already in attempt-1,scaleups
+DataSnipper,Amsterdam,NL,AI agents for audit and finance,datasnipper.com,,none,,,,,,already in attempt-1,gaps
+deepc,Munich,DE,clinical AI platform for radiology,deepc.ai,,none,,,,,,no careers page,gaps
+DeepL,Cologne,DE,machine translation AI,deepl.com,,none,,,,,,already in attempt-1,landscape
+Deeploy,Amsterdam,NL,AI model deployment and governance,deeploy.ai,,none,,,,,,blocked,uk_nl
+Deutsche Telekom Industrial AI Cloud,Munich,DE,AI cloud for industry,telekom.com,,,telekom.com,,,,,already in attempt-1,scaleups
+DFKI (German Research Center for Artificial Intelligence),Saarbrücken,DE,AI research centre,dfki.de,,,dfki.de,,,,,already in attempt-1,scaleups
+dida Datenschmiede,Berlin,DE,data and AI consultancy,dida.de,,,,,,,,already in attempt-1,landscape
+elea,Hamburg,DE,AI workflow systems for healthcare/pathology,elea.health,,,,,,,,already in attempt-1,gaps
+ElevenLabs,London,GB,AI voice and speech models,elevenlabs.io,,,,,,,,already in attempt-1,uk_nl
+ellamind,Bremen,DE,"LLM evaluation, data and agents",ellamind.com,,,,,,,,already in attempt-1,gaps
+ELLIS Institute Tübingen,Tübingen,DE,AI research (ELLIS network),ellis.eu,,none,ellis.eu,,,,,blocked,scaleups
+Encord,London,GB,ML data platform for physical AI,encord.com,,none,,,,,,already in attempt-1,gaps
+Faculty,London,GB,applied AI platform and consultancy,faculty.ai,,,,,,,,already in attempt-1,uk_nl
+Feyer,Tübingen,DE,"AI startup (SPRIND Next Frontier AI Challenge winner, 2026)",,,none,,,,,,no careers page,hubs
+Forschungszentrum Jülich,Jülich,DE,supercomputing and AI research,fz-juelich.de,,,fz-juelich.de,,,,,already in attempt-1,scaleups
+Fractile,London,GB,AI inference chips,fractile.com,,none,,,,,,already in attempt-1,gaps
+Franka Emika,Munich,DE,robot arms,franka.de,,none,,,,,,already in attempt-1,landscape
+Fraunhofer AISEC,Garching,DE,AI security research,aisec.fraunhofer.de,https://jobs.fraunhofer.de/search/?q=aisec,other,aisec,,,,,already in attempt-1,scaleups
+Fraunhofer HHI,Berlin,DE,AI and communications research,hhi.fraunhofer.de,,other,hhi.fraunhofer.de,,,,,blocked,scaleups
+Fraunhofer IAIS,Sankt Augustin,DE,AI research,iais.fraunhofer.de,https://www.iais.fraunhofer.de/de/karriere/stellenangebote.html,own,iais.fraunhofer.de,,,,,held back: left out: covered by the existing row for all Fraunhofer institutes,scaleups
+Fraunhofer IIS,Erlangen,DE,AI and signal processing research,iis.fraunhofer.de,https://www.iis.fraunhofer.de/de/jobs/arbeiten.html,own,iis.fraunhofer.de,,,,,held back: left out: covered by the existing row for all Fraunhofer institutes,scaleups
+Fraunhofer IKS,Munich,DE,applied AI research (safe AI),iks.fraunhofer.de,https://jobs.fraunhofer.de,other,jobs.fraunhofer.de,,,,,already in attempt-1,gaps
+Fraunhofer IOSB,Karlsruhe,DE,applied research in image analysis and autonomous systems,iosb.fraunhofer.de,https://jobs.fraunhofer.de,other,jobs.fraunhofer.de,,,,,already in attempt-1,gaps
+Fraunhofer IPA,Stuttgart,DE,AI in production and robotics research,ipa.fraunhofer.de,https://jobs.fraunhofer.de/,other,ipa,,,,,already in attempt-1,scaleups
+Fraunhofer ITWM,Kaiserslautern,DE,industrial mathematics and ML research,itwm.fraunhofer.de,https://jobs.fraunhofer.de/,other,itwm,,,,,already in attempt-1,scaleups
+Fraunhofer MEVIS,Bremen,DE,medical image computing and AI research,mevis.fraunhofer.de,https://jobs.fraunhofer.de,other,jobs.fraunhofer.de,,,,,already in attempt-1,gaps
+Freemotion Systems,Darmstadt (inferred from page heading),DE,mobile robots with AI autonomy for obstacles such as steps and stairs,freemotion-systems.com,,none,,,,,,site down,hubs
+FZI Research Center for Information Technology,Karlsruhe,DE,applied AI and IT research,fzi.de,,,fzi.de,,,,,already in attempt-1,scaleups
+German Aerospace Center (DLR),Cologne,DE,aerospace research incl. AI,dlr.de,,none,,,,,,already in attempt-1,scaleups
+Graphcore,Bristol,GB,AI accelerator chips,graphcore.ai,,,,,,,,already in attempt-1,uk_nl
+Hasso Plattner Institute,Potsdam,DE,computer science and AI research and education,hpi.de,,,hpi.de,,,,,already in attempt-1,scaleups
+Hawk AI,Munich,DE,AI for financial crime detection,hawk.ai,,none,,,,,,already in attempt-1,landscape
+Helmholtz Munich,Munich,DE,AI in health research,helmholtz-munich.de,,,helmholtz-munich.de,,,,,already in attempt-1,scaleups
+Helsing,Munich,DE,"defence AI (perception, autonomy)",helsing.ai,,none,,,,,,already in attempt-1,landscape
+hessian.AI,Darmstadt,DE,AI research centre,hessian.ai,,none,,,,,,no careers page,gaps
+Inspirient,Berlin,DE,autonomous analytics platform,inspirient.com,https://www.inspirient.com/jobs.php,own,,,,,,held back: left out: reads a product page as a job,gaps
+JUPUS,Cologne,DE,legal AI for law firms,jupus.de,,,,,,,,already in attempt-1,gaps
+Karlsruhe Institute of Technology (KIT),Karlsruhe,DE,university and AI research,kit.edu,,,,,,,,already in attempt-1,scaleups
+Knowunity,Berlin,DE,AI learning app,knowunity.com,,none,,,,,,already in attempt-1,landscape
+Konfuzio,Munich,DE,document AI,konfuzio.com,https://konfuzio.com/careers,none,,,,,,blocked,landscape
+Konux,Munich,DE,IoT and ML predictive maintenance for rail,konux.com,,none,,,,,,already in attempt-1,landscape
+Lamarr Institute for Machine Learning and AI,Dortmund,DE,ML and AI research,lamarr-institute.org,https://lamarr-institute.org/lamarr/career/,own,lamarr-institute.org,,,,,"held back: left out: its jobs are Fraunhofer IML's, covered by the row for all Fraunhofer institutes",scaleups
+Langdock,Berlin,DE,enterprise LLM access platform,langdock.com,,none,,,,,,already in attempt-1,landscape
+Latent Labs,London,GB,generative protein design,latentlabs.com,https://latentlabs.com,none,,,,,,no careers page,gaps
+Leibniz Supercomputing Centre,Garching,DE,supercomputing and AI infrastructure,lrz.de,,,lrz.de,,,,,already in attempt-1,scaleups
+Limbic,London,GB,AI mental health support,limbic.ai,,none,,,,,,no careers page,uk_nl
+Luminance,London,GB,legal AI,luminance.com,https://apply.workable.com/luminance-1/,workable,luminance-1,,,,,ok (workable),uk_nl
+Magazino,Munich,DE,AI picking robots for logistics,magazino.eu,,,,,,,,already in attempt-1,scaleups
+Max Planck Institute for Intelligent Systems,Tübingen,DE,AI and robotics research,is.mpg.de,https://www.mpg.de/karriere,none,is.mpg.de,,,,,no careers page,scaleups
+Merantix,Berlin,DE,AI venture studio and AI campus,merantix.com,,,,,,,,already in attempt-1,gaps
+Merantix Momentum,Berlin,DE,applied AI consultancy and product studio,merantix-momentum.com,,none,,,,,,already in attempt-1,landscape
+Mercanis,Berlin,DE,AI procurement platform,mercanis.com,,,,,,,,already in attempt-1,gaps
+Micropsi Industries,Berlin,DE,AI robot control software,micropsi-industries.com,https://micropsi-industries.jobs.personio.de/,personio,micropsi-industries.de,,,,,blocked,scaleups
+Mind Foundry,Oxford,GB,AI platform for enterprises,mindfoundry.ai,,none,,,,,,site down,uk_nl
+Mindpeak,Hamburg,DE,AI digital pathology,mindpeak.ai,,,,,,,,already in attempt-1,gaps
+Mirelo AI,Tübingen,DE,generative audio AI for video,mirelo.ai,,,,,,,,already in attempt-1,gaps
+Mistral AI,Munich,DE,LLM developer,mistral.ai,,,mistral.ai,,,,,already in attempt-1,scaleups
+n8n,Berlin,DE,workflow automation with AI agents,n8n.io,,,,,,,,already in attempt-1,scaleups
+Nebius,Amsterdam,NL,AI cloud infrastructure,nebius.com,,none,,,,,,already in attempt-1,gaps
+Neura Robotics,Metzingen,DE,cognitive robotics,neura-robotics.com,,none,,,,,,already in attempt-1,landscape
+Nscale,London,GB,AI infrastructure and GPU cloud,nscale.com,,none,,,,,,already in attempt-1,gaps
+NVIDIA,Munich,DE,GPU and AI infrastructure,nvidia.com,,,nvidia,,,,,already in attempt-1,scaleups
+octonomy,Cologne,DE,AI agents for technical service,octonomy.ai,,,,,,,,already in attempt-1,gaps
+OpenAI,Munich,DE,AI lab,openai.com,,,openai,,,,,already in attempt-1,scaleups
+Orbem,Munich,DE,AI-powered MRI imaging,orbem.ai,,,,,,,,already in attempt-1,gaps
+Owlin,Amsterdam,NL,NLP for supply-chain risk,owlin.com,https://owlin.com/careers/,own,,,,,,closed,uk_nl
+Oxa,Oxford,GB,autonomous vehicles and industrial AI,oxa.tech,https://oxa.tech/careers/,none,,,,,,held back: left out: reads a news post as a job,uk_nl
+Palantir Technologies,Frankfurt,DE,data and AI platform,palantir.com,,,palantir.com,,,,,already in attempt-1,scaleups
+paretos,Heidelberg,DE,AI decision intelligence for planning and supply chain,paretos.com,,,,,,,,already in attempt-1,gaps
+Peak,London,GB,decision intelligence,peak.ai,https://peak.ai/company/careers/,none,,,,,,held back: left out: reads a blog post as a job,uk_nl
+Peec AI,Berlin,DE,AI search analytics for marketing,peec.ai,,,,,,,,already in attempt-1,gaps
+Peregrine Technologies,Berlin,DE,computer vision for mobility and smart cameras,peregrine.ai,,none,,,,,,no careers page,gaps
+Polarise,Paderborn,DE,AI data centres and sovereign AI cloud,polarise.eu,,,,,,,,already in attempt-1,gaps
+Pruna AI,Munich,DE,model compression and optimisation,pruna.ai,https://careers.pruna.ai/,none,,,,,,blocked,gaps
+Q.ANT,Stuttgart,DE,photonic processors for AI and HPC,qant.com,,,,,,,,already in attempt-1,gaps
+Quality Match,Heidelberg,DE,data quality for computer-vision training data,quality-match.com,,none,,,,,,no careers page,gaps
+QuantCo,Berlin,DE,ML forecasting and optimisation,quantco.ai,,none,,,,,,already in attempt-1,landscape
+Quantexa,London,GB,decision intelligence,quantexa.com,,,,,,,,already in attempt-1,uk_nl
+Quantum Gaming,Tübingen,DE,AI agents for computer games,,,none,,,,,,no careers page,hubs
+Radiant (formerly Ori),London,GB,AI cloud infrastructure,radiant.co,https://jobs.ashbyhq.com/radiant,ashby,radiant,,,,,already in attempt-1,gaps
+Ravelin,London,GB,ML fraud detection,ravelin.com,https://www.ravelin.com/careers,other,ravelin,,,,,held back: left out: reads developer docs as jobs,gaps
+SAP,Walldorf,DE,enterprise software with AI features,sap.com,https://jobs.sap.com/,successfactors,jobs.sap.com,,,,,"held back: held back: SAP is in no list yet, but this row reads only 5 of its jobs (jobs.sap.com is not read as a SuccessFactors search); needs a reader check",scaleups
+ScaDS.AI,Leipzig,DE,big data and AI competence centre,scads.ai,https://scads.ai/about-us/job-offers/,own,scads.ai,,,,,"held back: left out: site search returns research areas, no job list",scaleups
+scieneers,Karlsruhe,DE,data science and ML consultancy,scieneers.de,,none,,,,,,no careers page,gaps
+scoutbee,Dresden,DE,AI supplier discovery and procurement,scoutbee.com,https://scoutbee.com,none,,,,,,no careers page,landscape
+Secondmind,Cambridge,GB,ML for engineering design and testing,secondmind.ai,https://secondmind.ai,none,,,,,,no careers page,gaps
+Seldon,London,GB,MLOps and model deployment,seldon.io,,none,,,,,,no careers page,uk_nl
+SEMRON,Dresden,DE,AI chips,semron.com,,,,,,,,already in attempt-1,gaps
+Sereact,Stuttgart,DE,AI robotics for warehouse picking,sereact.ai,,none,,,,,,already in attempt-1,landscape
+Snowflake,Munich,DE,cloud data and AI platform,snowflake.com,,,,,,,,already in attempt-1,scaleups
+Snowplow,London,GB,data infrastructure for ML and analytics,snowplow.io,https://snowplow.io/careers,other,snowplow,,,,,held back: left out: reads department links on its HiBob page as jobs,uk_nl
+Spleenlab,Saalburg-Ebersdorf,DE,"AI software for autonomous systems (drones, automotive, defence)",spleenlab.ai,,,,,,,,already in attempt-1,gaps
+SPREAD AI,Berlin,DE,engineering intelligence (AI on product data),spread.ai,,,,,,,,already in attempt-1,gaps
+STACKIT,Neckarsulm,DE,cloud with AI model serving,stackit.de,https://stackit.com/de/warum-stackit/karriere/stellenangebote,other,stackit,,,,,held back: left out: reads product pages as jobs; STACKIT is covered by the existing Schwarz Digits row,scaleups
+Statworx,Frankfurt am Main,DE,data science and AI consultancy,statworx.com,,,,,,,,already in attempt-1,investors
+Tacto,Munich,DE,AI for industrial procurement,tacto.ai,,,,,,,,already in attempt-1,gaps
+Taktile,Berlin,DE,AI decision platform for banking and insurance,taktile.com,,,,,,,,already in attempt-1,gaps
+telli,Berlin,DE,AI voice agents for customer experience,telli.com,,,,,,,,already in attempt-1,gaps
+Tensordyne,Munich,DE,AI inference chips,tensordyne.ai,,,,,,,,already in attempt-1,gaps
+Trail ML,Munich,DE,AI Act compliance for AI applications,trail-ml.com,,none,,,,,,no careers page,landscape
+tucan.ai,Berlin,DE,speech AI for meeting transcription,tucan.ai,,none,,,,,,no careers page,gaps
+TWAICE,Munich,DE,ML-based battery analytics,twaice.com,,,,,,,,already in attempt-1,gaps
+Unitary,London,GB,AI content moderation,unitary.ai,https://apply.workable.com/unitary/,workable,unitary,,,,,ok (workable),uk_nl
+VoiceLine,Munich,DE,voice AI for field sales,voiceline.ai,,,,,,,,already in attempt-1,gaps
+voize,Berlin,DE,voice AI for care documentation,voize.ai,,,,,,,,already in attempt-1,gaps
+Vortexa,London,GB,energy and shipping analytics with ML,vortexa.com,https://vortexa.com/careers,workable,vortexa,,,,,ok (workable),uk_nl
+Wandelbots,Dresden,DE,robot programming AI platform,wandelbots.com,,none,,,,,,already in attempt-1,landscape
+Wayve,London,GB,autonomous driving AI,wayve.ai,,,,,,,,already in attempt-1,uk_nl
+Weaviate,Amsterdam,NL,vector database for AI apps,weaviate.io,https://weaviate.io/company/careers,own,,,,,,held back: left out: reads the site menu as a job; no Ashby or Greenhouse board,uk_nl
+Wordsmith,Edinburgh,GB,legal AI,wordsmith.ai,,none,,,,,,already in attempt-1,gaps
+Workist,Berlin,DE,AI agents for sales order processing,workist.com,,,,,,,,already in attempt-1,gaps
+Xomnia,Utrecht,NL,data and AI consultancy,xomnia.com,,none,,,,,,blocked,uk_nl
