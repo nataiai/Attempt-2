@@ -1,0 +1,281 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+Roche Diagnostics GmbH,Mannheim,DE,diagnostics and digital pathology (Penzberg site),roche.com,https://careers.roche.com/global/en/mannheim,other,careers.roche.com,288,107,7,93,added,biotech_de
+Eurofins Genomics Germany GmbH,Ebersberg,DE,sequencing and genomics services,eurofinsgenomics.eu,https://eurofinsgenomics.eu/en/eurofins-genomics/corporate-information/careers/,smartrecruiters,Eurofins,376,47,0,18,added,biotech_de
+GSK GmbH,Munich,DE,pharma (German affiliate),gsk.de,https://www.gsk.com/en-gb/careers/,icims,,294,36,3,35,added,biotech_de
+BioNTech SE,Mainz,DE,mRNA cancer immunotherapy and vaccines,biontech.com,https://jobs.biontech.com/go/All-Jobs/8781301/,other,jobs.biontech.com,138,26,14,22,added,biotech_de
+QIAGEN N.V.,Hilden,DE,"sample-to-insight, bioinformatics and clinical interpretation software",qiagen.com,https://qiagen.wd502.myworkdayjobs.com/QIAGEN,workday,qiagen/wd502/QIAGEN,87,22,1,18,added,biotech_de
+Thermo Fisher Scientific (Germany) GmbH,Dreieich,DE,lab instruments and reagents,thermofisher.com,https://jobs.thermofisher.com/global/en/germany,other,jobs.thermofisher.com,176,21,1,18,added,biotech_de
+dsm-firmenich (Delft biotech campus),Delft,NL,industrial biotech R&D,dsm-firmenich.com,https://jobs.dsm-firmenich.com/careers,other,dsm.com,150,18,0,14,added,gaps
+sanofi-aventis Deutschland GmbH,Frankfurt am Main,DE,pharma (German affiliate),sanofi.de,https://jobs.sanofi.com/de/germany,own,,38,16,0,16,added,biotech_de
+Bioscientia Institut fuer Medizinische Diagnostik GmbH,Ingelheim,DE,medical laboratory diagnostics with IT,bioscientia.de,https://karriere.bioscientia.de/,softgarden,bioscientia,30,8,0,0,added,bioinfo
+German Center for Neurodegenerative Diseases (DZNE),Bonn,DE,neurodegeneration research with data science,dzne.de,https://www.dzne.de/karriere/jobs/,own,dzne.de,21,8,0,0,added,biotech_de
+IDT Biologika GmbH,Dessau-Roßlau,DE,"CDMO (vaccines, viral vectors)",idt-biologika.com,https://karriere.idt-biologika.com/stellenmarkt/,other,karriere.idt-biologika.com,36,8,8,2,added,gaps
+Genomics plc,London,GB,Genomic data science and polygenic risk software,genomicsplc.com,https://jobs.ashbyhq.com/genomics,ashby,genomics,12,6,0,6,added,uk_nl
+Fresenius Kabi Deutschland GmbH,Bad Homburg,DE,pharma and clinical nutrition with digital bioprocess teams,fresenius-kabi.com,https://careers.fresenius.com/job-search,unknown,careers.fresenius.com,20,5,2,0,added,bioinfo
+Genmab,Utrecht,NL,Antibody biotech,genmab.com,https://careers.genmab.com/global/en,own,,100,5,0,5,added,uk_nl
+LGC Genomics GmbH,Berlin,DE,genomics reagents and sequencing services,lgcgroup.com,https://careers.smartrecruiters.com/LGCGroup,smartrecruiters,LGCGroup,86,5,2,3,added,biotech_de
+Wageningen University and Research,Wageningen,NL,Life-science and food research with bioinformatics,wur.nl,https://www.wur.nl/en/jobs,own,,7,5,0,5,added,uk_nl
+Max Delbrück Center for Molecular Medicine (MDC),Berlin,DE,research institute with systems biology and data science,mdc-berlin.de,https://www.mdc-berlin.de/careers/join/positions,own,,11,4,3,2,added,biotech_de
+Revvity Discovery (formerly Horizon Discovery),Cambridge,GB,gene editing tools,horizondiscovery.com,https://jobs.revvity.com/,other,revvity,28,4,0,4,added,gaps
+TRON – Translational Oncology at the University Medical Center Mainz gGmbH,Mainz,DE,"research institute (translational oncology, bioinformatics, AI)",tron-mainz.de,https://tron-mainz.de/careers,own,tron-mainz.de,9,4,0,3,added,gaps
+Brand GmbH + Co KG,Wertheim,DE,pipettes and lab dispensing,brand.de,https://www.brand.de/,own,brand.de,26,3,0,0,added,biotech_de
+Cancer Research UK Manchester Institute,Manchester,GB,research institute (cancer),cruk.manchester.ac.uk,https://www.cruk.manchester.ac.uk/careers/,own,cruk.manchester.ac.uk,4,3,0,0,added,gaps
+Deutsches Rheuma-Forschungszentrum Berlin (DRFZ),Berlin,DE,"research institute (Leibniz; immunology, systems biology)",drfz.de,https://www.drfz.de/karriere,own,drfz.de,4,3,0,1,added,gaps
+Health Data Research UK,London,GB,national health data science institute,hdruk.ac.uk,https://www.hdruk.ac.uk/jobs/,own,hdruk.ac.uk,3,3,0,3,added,gaps
+Lifebit,London,GB,Federated genomics and biomedical data platform,lifebit.ai,https://lifebit.bamboohr.com/careers/list,bamboohr,lifebit,3,3,0,1,added,uk_nl
+Pharming Group,Leiden,NL,Rare disease biotech,pharming.com,https://www.pharming.com/careers,own,,10,3,0,3,added,uk_nl
+ProBioGen AG,Berlin,DE,"biopharma CDMO (cell lines, viral vectors)",probiogen.de,https://probiogen-portal.rexx-systems.com/,rexx,probiogen-portal,8,3,3,1,added,gaps
+Tecan Software Competence Center GmbH,Mainz,DE,lab-automation software,tecan.com,https://careers.tecan.com/search/?q=&locationsearch=Mainz,other,,25,3,0,3,added,gaps
+AbbVie Deutschland GmbH & Co. KG,Ludwigshafen,DE,pharma R&D site,abbvie.de,https://careers.abbvie.com/de/jobs,own,,10,2,2,1,added,gaps
+Cambridge Crystallographic Data Centre (CCDC),Cambridge,GB,Chemistry data and software (non-profit),ccdc.cam.ac.uk,https://www.ccdc.cam.ac.uk/about-us/careers/open-vacancies/,own,ccdc.cam.ac.uk,3,2,0,2,added,uk_nl
+Congenica,Cambridge,GB,Clinical genomics interpretation software,congenica.com,https://www.congenica.com/careers,own,congenica.com,2,2,0,2,added,uk_nl
+Friedrich-Loeffler-Institut,Greifswald-Insel Riems,DE,animal health research with genomics,fli.de,https://www.fli.de/de/karriere/stellenangebote/,own,,24,2,1,1,added,bioinfo
+GenDx,Utrecht,NL,HLA and NGS-based genetic diagnostics,gendx.com,https://www.gendx.com/about-us/careers/,own,,5,2,0,2,added,uk_nl
+Health-RI,Utrecht,NL,national health and life-science data infrastructure,health-ri.nl,https://www.health-ri.nl/over-health-ri/werken-bij-health-ri,own,health-ri.nl,3,2,0,0,added,gaps
+Helmholtz Centre for Infection Research (HZI),Braunschweig,DE,infection research with computational biology,helmholtz-hzi.de,https://jobs.helmholtz-hzi.de/?locale=en_GB,successfactors,jobs.helmholtz-hzi.de,2,2,2,1,added,biotech_de
+Latent Labs,London,GB,AI protein design,latentlabs.com,https://www.latentlabs.com/?section=opportunities,own,latentlabs.com,2,2,0,2,added,gaps
+Nuvisan GmbH,Neu-Ulm,DE,preclinical CRO and data services,nuvisan.com,https://career.nuvisan.com/ (JSON feed: https://career.nuvisan.com/jobs.feed.json),softgarden,nuvisan,9,2,0,0,added,biotech_de
+Pfizer Pharma GmbH,Berlin,DE,pharma (German affiliate),pfizer.de,https://www.pfizer.de/karriere/arbeiten-bei-pfizer/pfizer-in-berlin,own,,6,2,0,0,added,biotech_de
+Rentschler Biopharma SE,Laupheim,DE,biopharma CDMO,rentschler-biopharma.com,https://rentschler-biopharma.com/karriere,workday,rentschler/wd3/rentschler_career,3,2,0,0,added,gaps
+altona Diagnostics GmbH,Hamburg,DE,molecular diagnostics (PCR),altona-diagnostics.com,https://altona-diagnostics.com/jobs/,own,,8,1,0,0,added,gaps
+biomodal,Cambridge,GB,sequencing and multiomics,biomodal.com,https://biomodal.com/careers/,greenhouse,biomodal,2,1,0,1,added,gaps
+BMG LABTECH GmbH,Ortenberg,DE,microplate readers and lab software,bmglabtech.com,https://www.bmglabtech.com/careers/,own,bmglabtech.com,1,1,0,0,added,biotech_de
+Cancer Research UK Cambridge Institute,Cambridge,GB,"research institute (cancer, bioinformatics core)",cruk.cam.ac.uk,https://www.cruk.cam.ac.uk/vacancies/,other,cruk.cam.ac.uk,1,1,0,1,added,gaps
+Cell and Gene Therapy Catapult,London,GB,national cell and gene therapy centre,ct.catapult.org.uk,https://ct.catapult.org.uk/careers,own,ct.catapult.org.uk,1,1,0,0,added,gaps
+Dotmatics (UK site),Oxford,GB,R&D scientific data and informatics software,dotmatics.com,https://www.dotmatics.com/about-careers,none,,34,1,0,0,added,uk_nl
+HiTec Zang GmbH,Herzogenrath,DE,"lab automation (software, lab reactors)",hitec-zang.de,https://www.hitec-zang.de/karriere/,own,,6,1,0,0,added,gaps
+ITM Isotope Technologies Munich SE,Garching,DE,radiopharma biotech,itm-radiopharma.com,https://itm.onlyfy.jobs,other,itm,3,1,0,0,added,gaps
+Janssen Biologics (Leiden),Leiden,NL,Biologics R&D site,janssen.com,https://careers.jnj.com/,other,,8,1,0,1,added,uk_nl
+John Innes Centre,Norwich,GB,research institute (plant and microbial genetics),jic.ac.uk,https://www.jic.ac.uk/vacancies/,own,jic.ac.uk,4,1,0,1,added,gaps
+Lead Discovery Center GmbH,Dortmund,DE,drug discovery services and screening,lead-discovery.de,https://www.lead-discovery.de/de/careers/,own,,2,1,0,1,added,biotech_de
+Leibniz Institute of Plant Genetics and Crop Plant Research (IPK),Gatersleben,DE,plant genomics and bioinformatics,ipk-gatersleben.de,https://www.ipk-gatersleben.de/karriere/stellenangebote,own,,2,1,0,0,added,bioinfo
+Max Planck Institute for Biology Tuebingen,Tuebingen,DE,research institute with computational neuroscience and genomics,tuebingen.mpg.de,https://www.tuebingen.mpg.de/88492/stellenangebote,own,tuebingen.mpg.de,1,1,0,0,added,bioinfo
+Max Planck Institute of Molecular Genetics,Berlin,DE,research institute with computational biology,molgen.mpg.de,https://www.molgen.mpg.de/career,own,molgen.mpg.de,4,1,0,0,added,bioinfo
+Optibrium,Cambridge,GB,Computational drug design and chemistry software,optibrium.com,https://optibrium.com/jobs/,own,optibrium.com,1,1,0,1,added,uk_nl
+Princess Máxima Center for Pediatric Oncology,Utrecht,NL,"research hospital (bioinformatics, omics)",prinsesmaximacentrum.nl,https://werkenbijprinsesmaximacentrum.nl/nl/vacatures/,own,werkenbijprinsesmaximacentrum.nl,2,1,0,1,added,gaps
+Quadram Institute Bioscience,Norwich,GB,Food and gut microbiome research with bioinformatics,quadram.ac.uk,https://quadram.ac.uk/vacancies-listing/,own,quadram.ac.uk,2,1,0,1,added,uk_nl
+R-Biopharm AG,Darmstadt,DE,diagnostics (clinical and food test kits),r-biopharm.com,https://jobs.r-biopharm.com/,other,,3,1,1,0,added,gaps
+"Recursion (incl. Exscientia, Oxford site)",Oxford,GB,"AI drug discovery, phenomics and ML platform",recursion.com,https://www.recursion.com/careers,greenhouse,recursionpharmaceuticals,28,1,0,1,added,uk_nl
+Rosalind Franklin Institute,Harwell (Oxfordshire),GB,Life-science technology and imaging research institute,rfi.ac.uk,https://www.rfi.ac.uk/careers-study/,own,rfi.ac.uk,3,1,0,1,added,uk_nl
+Shimadzu Europa GmbH,Duisburg,DE,analytical instruments and lab software,shimadzu.de,https://shimadzu-de.career.softgarden.de/,softgarden,shimadzu-de,4,1,0,0,added,bioinfo
+Wellcome Sanger Institute,Hinxton,GB,"Genomics research institute, sequencing and data",sanger.ac.uk,https://sanger.wd103.myworkdayjobs.com/WellcomeSangerInstitute,workday,sanger/wd103/WellcomeSangerInstitute,3,1,0,1,added,uk_nl
+Abberior Instruments GmbH,Göttingen,DE,super-resolution microscopy,abberior.rocks,https://abberior.rocks/company/career/ (vacancies: https://abberior.rocks/company/vacancies/),own,,0,0,0,0,added,biotech_de
+Agendia,Amsterdam,NL,genomic diagnostics,agendia.com,https://agendia.com/careers/,paylocity,aa7c6256-7022-4a1a-b66d-234fef6f101f/Agendia-Inc,0,0,0,0,added,gaps
+AiCuris GmbH & Co. KG,Wuppertal,DE,antiviral drug development,aicuris.com,https://aicuris.jobs.personio.de,personio,aicuris.de,4,0,0,0,added,biotech_de
+Alchemab Therapeutics,London,GB,Antibody discovery using immune repertoire data and AI,alchemab.com,https://alchemab.bamboohr.com/careers,bamboohr,alchemab,0,0,0,0,added,uk_nl
+Amsterdam UMC,Amsterdam,NL,Academic medical centre with data and genomics teams,amsterdamumc.org,https://werkenbij.amsterdamumc.org/en,own,,1,0,0,0,added,uk_nl
+Arctoris,Oxford,GB,Robotic lab automation and data for drug discovery,arctoris.com,https://arctorians.jobs.personio.com/,personio,arctorians.com,0,0,0,0,added,uk_nl
+Arcturis Data,Oxford,GB,real-world clinical data for drug development,arcturisdata.com,https://arcturisdata.bamboohr.com/careers,other,arcturisdata,0,0,0,0,added,gaps
+Artios Pharma,Cambridge,GB,clinical-stage biotech (DNA damage response),artios.com,https://www.artios.com/careers/,own,artios.com,0,0,0,0,added,gaps
+Astex Pharmaceuticals,Cambridge,GB,fragment-based drug discovery (computational chemistry),astx.com,https://astx.com/our-people-and-culture/uk-vacancies/,own,,0,0,0,0,added,gaps
+Babraham Institute,Cambridge,GB,Bioscience research institute with computational biology,babraham.ac.uk,https://babraham.current-vacancies.com/Careers/Babraham-Vacancies-3588,other,babraham,0,0,0,0,added,uk_nl
+Bernhard Nocht Institute for Tropical Medicine,Hamburg,DE,tropical medicine with genomics and data teams,bnitm.de,https://jobs.bnitm.de/stellenangebote.html,own,,3,0,0,0,added,bioinfo
+Bicycle Therapeutics,Cambridge,GB,Peptide drug discovery with computational design,bicycletx.com,https://careers.smartrecruiters.com/BicycleTherapeutics/careers-page,smartrecruiters,BicycleTherapeutics,4,0,0,0,added,uk_nl
+BioMed X Institute,Heidelberg,DE,independent pharma-funded research institute,bmedx.com,https://bmedx.com/career/job-offers/,other,career.bmedx.com,0,0,0,0,added,gaps
+Biorelate,Manchester,GB,Knowledge graphs and data platform for pharma,biorelate.com,https://biorelate.pinpointhq.com/jobs.rss,pinpoint,biorelate,0,0,0,0,added,uk_nl
+BioSolveIT GmbH,Sankt Augustin,DE,"computational drug design software (LeadIT, infiniSee)",biosolveit.de,https://www.biosolveit.de/career/,own,biosolveit.de,0,0,0,0,added,bioinfo
+Biotest AG,Dreieich,DE,"plasma-derived therapeutics, process data",biotest.com,https://karriere.biotest.com/career/de,unknown,karriere.biotest.com,4,0,0,0,added,bioinfo
+Biotype GmbH,Dresden,DE,bioanalysis and diagnostics instruments,biotype.de,https://www.biotype.de/karriere,none,,0,0,0,0,added,biotech_de
+bit.bio,Cambridge,GB,Cell programming and iPSC platform with data-driven design,bit.bio,https://www.bit.bio/careers,none,,0,0,0,0,added,uk_nl
+BRAIN Biotech AG,Zwingenberg,DE,"industrial biotech (enzymes, synthetic biology)",brain-biotech.com,https://careers.brainbio.com,own,,3,0,0,0,added,gaps
+Bruker Daltonics GmbH & Co. KG,Bremen,DE,mass spectrometry for life science,bruker.com,https://germancareers-bruker.icims.com/jobs/search,other,germancareers-bruker,0,0,0,0,added,biotech_de
+Byondis,Nijmegen,NL,biotech (ADCs),byondis.com,https://careers.byondis.com/,own,careers.byondis.com,2,0,0,0,added,gaps
+c-LEcta GmbH,Leipzig,DE,biotech (enzyme engineering),c-lecta.com,https://www.c-lecta.com/career/jobs,own,,1,0,0,0,added,gaps
+CatalYm GmbH,Planegg,DE,clinical-stage biotech,catalym.com,https://catalym.jobs.personio.de/,personio,catalym.de,1,0,0,0,added,gaps
+Cenevo,London,GB,"lab software (sample management, ELN)",cenevo.com,https://www.cenevo.com/careers,own,,1,0,0,0,added,gaps
+Centogene AG,Rostock,DE,rare disease genomics and diagnostics,centogene.com,https://centogene.jobs.personio.de,personio,centogene.de,3,0,0,0,added,biotech_de
+Compass Pathways,London,GB,clinical-stage biotech,compasspathways.com,https://www.compasspathways.com/who-we-are/join-us,greenhouse,compasspathways,26,0,0,0,added,gaps
+Constructive Bio,Cambridge,GB,synthetic biology (genome recoding),constructive.bio,https://constructivebio.bamboohr.com/careers,other,constructivebio,0,0,0,0,added,gaps
+CRUK Scotland Institute,Glasgow,GB,research institute (cancer),crukscotlandinstitute.ac.uk,https://www.crukscotlandinstitute.ac.uk/careers/current-vacancies/,own,crukscotlandinstitute.ac.uk,2,0,0,0,added,gaps
+Domainex,Cambridge,GB,drug discovery CRO,domainex.co.uk,https://www.domainex.co.uk/careers,own,domainex.co.uk,0,0,0,0,added,gaps
+DSMZ – Leibniz Institute (German Collection of Microorganisms),Braunschweig,DE,biological resource centre and genome data,dsmz.de,https://www.dsmz.de/dsmz/career,own,dsmz.de,1,0,0,0,added,biotech_de
+Earlham Institute,Norwich,GB,Genomics and bioinformatics research institute,earlham.ac.uk,https://www.earlham.ac.uk/vacancies,own,earlham.ac.uk,2,0,0,0,added,uk_nl
+Ellison Institute of Technology,Oxford,GB,"research institute (biotech, AI, genomics)",eit.org,https://eit.org/careers,own,eit.org,0,0,0,0,added,gaps
+Fritz Lipmann Institute (Leibniz-FLI),Jena,DE,aging research with genomics and data teams,leibniz-fli.de,https://www.leibniz-fli.de/career/vacancies,own,,0,0,0,0,added,bioinfo
+Heidelberg Pharma AG,Ladenburg,DE,antibody-drug conjugates (toxin-based),heidelberg-pharma.com,https://heidelbergpharma.recruitee.com/,recruitee,heidelbergpharma,3,0,0,0,added,biotech_de
+Helmholtz Institute for Pharmaceutical Research Saarland (HIPS),Saarbruecken,DE,drug discovery with computational chemistry,helmholtz-hips.de,https://www.helmholtz-hips.de/en/about/jobs/,own,,0,0,0,0,added,bioinfo
+Hubrecht Institute,Utrecht,NL,Developmental biology and organoid research institute,hubrecht.eu,https://www.hubrecht.eu/careers,own,,0,0,0,0,added,uk_nl
+ibidi GmbH,Gräfelfing,DE,cell-culture labware and imaging,ibidi.com,https://ibidi.com/content/1294-open_positions,own,,1,0,0,0,added,gaps
+Immatics N.V.,Tübingen,DE,TCR T-cell immunotherapy,immatics.com,https://immatics.com/,own,immatics.com,0,0,0,0,added,biotech_de
+Immunic AG,Gräfelfing,DE,immunology drug development,immunic.com,https://imux.com/career/,personio,immunic.de,0,0,0,0,added,biotech_de
+Indivumed GmbH (Indivumed Therapeutics),Hamburg,DE,oncology multi-omics data and AI target discovery,indivumed.com,https://indivumed.com/about-us/career/,own,,0,0,0,0,added,gaps
+Insilico Biotechnology GmbH (Yokogawa),Stuttgart,DE,bioprocess digital-twin software,insilico-biotechnology.com,https://insilico-biotechnology.com/career.html,own,,0,0,0,0,added,gaps
+Jeta Molecular,Utrecht,NL,Molecular and biotech services,jetamolecular.com,https://www.jetamolecular.com/careers,own,,0,0,0,0,added,uk_nl
+Labforward GmbH,Berlin,DE,lab data and electronic lab notebook software,labforward.com,https://labforward.io/careers,personio,labforward.com,0,0,0,0,added,biotech_de
+Leibniz Institute of Plant Biochemistry (IPB),Halle (Saale),DE,plant biochemistry and omics,ipb-halle.de,https://www.ipb-halle.de/karriere,other,ipb-halle,1,0,0,0,added,biotech_de
+Leyden Labs,Leiden,NL,biotech (intranasal antibodies),leydenlabs.com,https://leydenlabs.recruitee.com/,recruitee,leydenlabs,4,0,0,0,added,gaps
+LifeArc,London,GB,Medical research charity and translational funder,lifearc.org,https://www.lifearc.org/careers/current-vacancies/,own,lifearc.org,0,0,0,0,added,uk_nl
+Lilly Deutschland GmbH,Bad Homburg,DE,pharma (German affiliate),lilly.de,https://www.lilly.de/wir-uber-uns/jobs,own,,0,0,0,0,added,biotech_de
+Lipotype GmbH,Dresden,DE,lipidomics services and analysis,lipotype.com,https://www.lipotype.com/?p=70175,own,lipotype.com,0,0,0,0,added,biotech_de
+Lumicks,Amsterdam,NL,Single-molecule biophysics instruments and data,lumicks.com,https://www.lumicks.com/careers,own,,0,0,0,0,added,uk_nl
+Max Planck Institute for Plant Breeding Research,Cologne,DE,plant genomics and bioinformatics,mpipz.mpg.de,https://www.mpipz.mpg.de/vacancies,own,mpipz.mpg.de,5,0,0,0,added,bioinfo
+Max Planck Institute of Biochemistry,Martinsried,DE,research institute with computational structural biology,biochem.mpg.de,https://www.biochem.mpg.de/jobs,own,,5,0,0,0,added,biotech_de
+Max Planck Institute of Molecular Cell Biology and Genetics (MPI-CBG),Dresden,DE,research institute with scientific computing and imaging,mpi-cbg.de,https://careers.mpi-cbg.de/,softgarden,mpi-cbg,2,0,0,0,added,bioinfo
+Medicines Discovery Catapult,Alderley Park,GB,national drug discovery centre,md.catapult.org.uk,https://medicinesdiscoverycatapult.talosats-careers.com/vacancies,other,medicinesdiscoverycatapult,0,0,0,0,added,gaps
+Mogrify,Cambridge,GB,Cell reprogramming with computational target discovery,mogrify.co.uk,https://mogrify.co.uk/careers/,own,,0,0,0,0,added,uk_nl
+Molecular Health GmbH,Heidelberg,DE,precision oncology data and AI platform,molecularhealth.com,https://www.molecularhealth.com/?p=52,own,molecularhealth.com,0,0,0,0,added,biotech_de
+National Center for Tumor Diseases (NCT) Dresden,Dresden,DE,translational oncology with data science,nct-dresden.de,https://www.nct-dresden.de/de/das-nctucc-dresden/jobs-und-training,own,nct-dresden.de,0,0,0,0,added,biotech_de
+Ncardia,Leiden,NL,iPSC-derived cell models and screening,ncardia.com,https://www.ncardia.com/careers,own,,0,0,0,0,added,uk_nl
+NewAmsterdam Pharma,Naarden,NL,clinical-stage biotech,newamsterdampharma.com,https://newamsterdampharma.wd108.myworkdayjobs.com/New_Amsterdam_External_Career_Site,workday,newamsterdampharma/wd108/New_Amsterdam_External_Career_Site,9,0,0,0,added,gaps
+Novo Nordisk Pharma GmbH,Mainz,DE,pharma (German affiliate),novonordisk.de,https://performancemanager.successfactors.eu/sf/careers?company=novonordisk (linked from novonordisk.de/careers),successfactors,novonordisk,0,0,0,0,added,biotech_de
+numares AG,Regensburg,DE,NMR metabolomics diagnostics + software,numares.com,https://numares.jobs.personio.de/,personio,numares.de,1,0,0,0,added,gaps
+Ochre Bio,Oxford,GB,Liver disease drug discovery using human data,ochre-bio.com,https://ochrebio.bamboohr.com/careers/list,bamboohr,ochrebio,0,0,0,0,added,uk_nl
+OMass Therapeutics,Oxford,GB,biotech (native mass spectrometry drug discovery),omass.com,https://www.omass.com/working-here/,own,omass.com,0,0,0,0,added,gaps
+Owlstone Medical,Cambridge,GB,Breath-based diagnostics with data analytics,owlstonemedical.com,https://www.owlstonemedical.com/about/careers/,none,,0,0,0,0,added,uk_nl
+Oxford BioDynamics,Oxford,GB,Biomarker and AI diagnostics from genomic data,oxfordbiodynamics.com,https://obdynamics.bamboohr.com/careers/list,bamboohr,obdynamics,0,0,0,0,added,uk_nl
+Oxford Biomedica,Oxford,GB,Gene and cell therapy CDMO,oxb.com,https://careers.oxb.com/search/,other,careers.oxb.com,6,0,0,0,added,uk_nl
+Oxford Gene Technology (OGT),Begbroke (Oxford),GB,Genomics tools and cancer diagnostics,ogt.com,https://job-boards.eu.greenhouse.io/ogt,greenhouse,ogt,8,0,0,0,added,uk_nl
+Oxford Nanopore Technologies,Oxford,GB,Nanopore long-read sequencing and data,nanoporetech.com,https://nanoporetech.com/about/careers,none,,1,0,0,0,added,uk_nl
+Peptone,London,GB,AI for intrinsically disordered protein discovery,peptone.io,https://www.peptone.io/careers/,none,,0,0,0,0,added,uk_nl
+PreOmics GmbH,Planegg,DE,proteomics tools,preomics.com,https://preomics-gmbh.jobs.personio.de/,personio,preomics-gmbh.de,2,0,0,0,added,gaps
+ProQR Therapeutics,Leiden,NL,RNA editing and RNA medicines,proqr.com,https://www.proqr.com/careers,own,,2,0,0,0,added,uk_nl
+Prothya Biosolutions,Amsterdam,NL,plasma-derived biologics,prothya.com,https://careers.prothya.com/portal-over-het-bedrijf/vacancies,own,careers.prothya.com,1,0,0,0,added,gaps
+Quell Therapeutics,London,GB,cell therapy biotech,quell-tx.com,https://job-boards.greenhouse.io/quelltherapeutics,greenhouse,quelltherapeutics,0,0,0,0,added,gaps
+SARSTEDT AG & Co. KG,Nümbrecht,DE,lab and medical consumables,sarstedt.com,https://sarstedt.com/de/karriere,successfactors,sarstedt,0,0,0,0,added,gaps
+Silence Therapeutics,London,GB,RNA therapeutics biotech,silence-therapeutics.com,https://www.silence-therapeutics.com/careers/default.aspx,own,silence-therapeutics.com,1,0,0,0,added,gaps
+Synlab AG,Munich,DE,diagnostic lab network with genomics and IT,synlab.com,https://www.synlab.com/career/join-our-team,other,fa-eugp-saasfaprod1.fa.ocs.oraclecloud.com / career-synlab,0,0,0,0,added,bioinfo
+Tubulis GmbH,Munich,DE,antibody-drug conjugates,tubulis.com,https://tubulis.com/career/,personio,tubulis-gmbh.com,0,0,0,0,added,biotech_de
+UK Dementia Research Institute,London,GB,research institute,ukdri.ac.uk,https://www.ukdri.ac.uk/vacancies,own,ukdri.ac.uk,0,0,0,0,added,gaps
+ZB MED – Leibniz Information Centre for Life Sciences,Cologne,DE,life science information and data infrastructure,zbmed.de,https://www.zbmed.de/ueber-uns/karriere/stellenausschreibungen,own,zbmed.de,2,0,0,0,added,biotech_de
+Zinsser Analytic GmbH,Frankfurt am Main,DE,lab analytics and sample-prep instruments,zinsser-analytic.com,https://www.zinsser-analytic.com/,none,zinsser-analytic.com,0,0,0,0,added,biotech_de
+Fraunhofer Institute for Cell Therapy and Immunology (IZI),Leipzig,DE,cell therapy and diagnostics,izi.fraunhofer.de,https://www.izi.fraunhofer.de/de/jobs-karriere.html,other,IZI (search q=IZI on Fraunhofer portal),329,166,0,19,held back: 329 jobs listed from an own page: check it is one company,biotech_de
+Fraunhofer Institute for Molecular Biology and Applied Ecology (IME),Aachen,DE,applied life science and bioinformatics,ime.fraunhofer.de,https://www.ime.fraunhofer.de/de/Karriere/aktuelle-stellenausschreibungen.html,other,IME (search q=IME on Fraunhofer portal),329,166,0,21,held back: 329 jobs listed from an own page: check it is one company,biotech_de
+Fraunhofer ITEM,Hannover,DE,toxicology and biomedical data science,item.fraunhofer.de,https://www.item.fraunhofer.de/de/karriere.html,none,,329,166,0,22,held back: 329 jobs listed from an own page: check it is one company,bioinfo
+Leica Microsystems GmbH,Wetzlar,DE,microscopy and imaging,leica-microsystems.com,https://www.leica-microsystems.com/en/company/careers,none,,332,40,4,37,held back: 332 jobs listed from an own page: check it is one company,biotech_de
+Analytik Jena AG,Jena,DE,analytical and bioanalytical instruments,analytik-jena.com,https://www.analytik-jena.com/company/careers/,own,analytik-jena.com,190,30,22,5,"held back: 30 of 30 shown jobs are on other sites, e.g. https://careers.endress.com/Germany/job/Freiburg-Software-Engineer-Embedded-Syst",biotech_de
+National Center for Tumor Diseases (NCT) Heidelberg,Heidelberg,DE,translational oncology with research IT,nct-heidelberg.de,https://www.nct-heidelberg.de/ueber-uns/jobs-training/jobs.html,other,karriere.klinikum.uni-heidelberg.de,10,4,0,1,"held back: 3 of 4 shown jobs are on other sites, e.g. https://karriere.klinikum.uni-heidelberg.de/index.php?ac=jobad&id=30168",bioinfo
+"SciSure (Bio-ITech B.V., formerly eLabNext)",Groningen,NL,"lab software (ELN, LIMS)",scisure.com,https://www.scisure.com/careers,own,scisure.com,5,4,0,0,"held back: 2 of 4 shown jobs are on other sites, e.g. https://scisure.homerun.co/technical-support-specialist-3/en",gaps
+CeGaT GmbH,Tübingen,DE,genome diagnostics and sequencing,cegat.de,https://www.cegat.de/karriere/,own,cegat.de,10,3,1,0,"held back: 3 of 3 shown jobs are on other sites, e.g. https://www.humangenetik-tuebingen.de/web/wp-content/uploads/2026/05/ZfH_Stellen",biotech_de
+Leibniz Institute for Analytical Sciences (ISAS),Dortmund,DE,analytical proteomics and bioinformatics,isas.de,https://www.isas.de/karriere/offene-stellen,other,,4,2,2,0,"held back: 2 of 2 shown jobs are on other sites, e.g. https://bewerbermanagement.net/jobposting/69e8e3d045a5d5fe1bc19fffa25e15fa72e085",bioinfo
+Abcam,Cambridge,GB,"Research antibodies and reagents, life-science tools",abcam.com,https://www.abcam.com/,none,,,,,,site down,uk_nl
+Agilent Technologies Deutschland GmbH,Waldbronn,DE,analytical instruments and lab software,agilent.com,https://www.agilent.com/en/careers,other,agilent.com,,,,,blocked,biotech_de
+Aignostics GmbH,Berlin,DE,AI for digital pathology,aignostics.com,,none,aignostics,,,,,already in attempt-1,biotech_de
+Apheris AI GmbH,Berlin,DE,federated AI for drug discovery,apheris.com,,,,,,,,already in attempt-1,gaps
+Apollo Therapeutics,Cambridge,GB,biotech,apollotx.com,,none,,,,,,no careers page,gaps
+AstraZeneca GmbH,Wedel,DE,pharma (German affiliate),astrazeneca.de,https://www.astrazeneca.de (careers pages not reached),none,,,,,,blocked,biotech_de
+Autolus Therapeutics,London,GB,cell therapy biotech,autolus.com,,none,,,,,,blocked,gaps
+Automata,London,GB,Lab automation hardware and software,automata.tech,https://careers.automata.tech/jobs,teamtailor,careers.automata.tech,,,,,already in attempt-1,uk_nl
+Barinthus Biotherapeutics,Oxford,GB,Immunotherapy biotech,barinthus.com,,none,,,,,,site down,uk_nl
+Basecamp Research,London,GB,Biodata discovery and AI on natural sequence data,basecamp-research.com,,none,,,,,,already in attempt-1,uk_nl
+Bayer AG,Leverkusen,DE,pharma and crop science with data science units,bayer.com,https://www.bayer.com (careers pages not reached),none,,,,,,blocked,biotech_de
+BenevolentAI,London,GB,AI target discovery platform for drug discovery,benevolent.com,https://www.benevolent.com/,none,,,,,,no careers page,uk_nl
+Berlin Institute of Health at Charité (BIH),Berlin,DE,translational research with bioinformatics,bihealth.org,https://www.bihealth.org (careers pages not reached),none,,,,,,blocked,biotech_de
+"Big Data Institute, University of Oxford",Oxford,GB,"research institute (genomics, health data)",bdi.ox.ac.uk,,none,,,,,,blocked,gaps
+Bio-Rad Laboratories GmbH,Munich,DE,life science instruments and digital PCR software,bio-rad.com,https://careers.bio-rad.com,unknown,bio-rad.com,,,,,already in attempt-1,bioinfo
+Biomax Informatics AG,Planegg,DE,bioinformatics data platforms,biomax.de,https://www.biomax.de/,none,biomax.de,,,,,no careers page,biotech_de
+Boehringer Ingelheim Pharma GmbH & Co. KG,Ingelheim,DE,pharma with large data and digital units,boehringer-ingelheim.com,https://www.boehringer-ingelheim.com/careers,none,,,,,,blocked,biotech_de
+Carl Zeiss Microscopy GmbH,Jena,DE,microscopy and imaging,zeiss.com,https://www.zeiss.com/career/en/job-search.html,own,,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",biotech_de
+Centauri Therapeutics,Oxford,GB,Drug discovery with AI-enabled chemistry and biology,centauritx.com,,none,,,,,,site down,uk_nl
+Certara UK (Simcyp),Sheffield,GB,Biosimulation and modelling software,certara.com,https://careers.certara.com/,none,,,,,,site down,uk_nl
+CHARM Therapeutics,London,GB,AI-enabled drug discovery,charmtx.com,https://charmtx.com/,none,,,,,,no careers page,uk_nl
+Coriolis Pharma Research GmbH,Martinsried,DE,"CRO (biologics formulation, bioanalytics)",coriolis-pharma.com,https://coriolis.jobs.personio.com/,personio,coriolis.com,,,,,already in attempt-1,gaps
+Cradle,Amsterdam,NL,AI protein engineering software,cradle.bio,,none,,,,,,already in attempt-1,uk_nl
+Cresset,Litlington,GB,computational chemistry software and services,cresset-group.com,,none,,,,,,blocked,gaps
+CSL Behring GmbH,Marburg,DE,biotech (plasma-derived biologics),cslbehring.de,,none,,,,,,blocked,gaps
+Cytena GmbH,Freiburg im Breisgau,DE,single-cell dispensing and imaging,cytena.com,https://www.cytena.com (careers pages not reached),none,,,,,,blocked,biotech_de
+Dassault Systemes BIOVIA (Cambridge),Cambridge,GB,Scientific informatics and lab software,biovia.com,,none,,,,,,blocked,uk_nl
+"Drug Discovery Unit, University of Dundee",Dundee,GB,Academic drug discovery with computational chemistry,dundee.ac.uk,,none,,,,,,blocked,uk_nl
+Edinburgh Genomics,Edinburgh,GB,University genomics facility with sequencing and bioinformatics,genomics.ed.ac.uk,,none,,,,,,site down,uk_nl
+EMBL-EBI (European Bioinformatics Institute),Hinxton,GB,"Bioinformatics databases, data services and research",ebi.ac.uk,,workday,embl/wd103/embl,,,,,already in attempt-1,uk_nl
+Eppendorf SE,Hamburg,DE,lab instruments and lab automation,eppendorf.com,https://corporate.eppendorf.com/en/career/careers-at-eppendorf,own,eppendorf.com,,,,,blocked,biotech_de
+Erasmus MC,Rotterdam,NL,Academic medical centre with genomics and bioinformatics,erasmusmc.nl,,none,,,,,,no careers page,uk_nl
+Ethris GmbH,Planegg,DE,biotech (mRNA),ethris.com,,none,,,,,,blocked,gaps
+EUROIMMUN Medizinische Labordiagnostika AG,Lübeck,DE,"diagnostics (reagents, lab automation software)",euroimmun.com,https://jobs.revvity.com/en/EuroimmunInternational,other,EuroimmunInternational,,,,,"held back: reads Revvity's group board, kept as the revvity-discovery row",gaps
+European Molecular Biology Laboratory (EMBL),Heidelberg,DE,"research institute with bioinformatics (EMBL-EBI in Hinxton, UK)",embl.org,"embl.org (job system: workday, embl/wd103/embl in the collector)",workday,embl/wd103/embl,,,,,already in attempt-1,biotech_de
+Evotec SE,Hamburg,DE,"drug discovery services, AI-enabled discovery",evotec.com,https://evotecgroup.wd3.myworkdayjobs.com/evotec_career_site,workday,evotecgroup/wd3/evotec_career_site,,,,,already in attempt-1,biotech_de
+Formycon AG,Planegg,DE,biotech (biosimilars),formycon.com,https://jobs.formycon.com/de,other,jobs.formycon.com,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",gaps
+Fraunhofer Institute for Algorithms and Scientific Computing (SCAI),Sankt Augustin,DE,"research institute (scientific computing, bioinformatics dept.)",scai.fraunhofer.de,https://www.scai.fraunhofer.de/en/career/job-offers.html,own,scai.fraunhofer.de,,,,,blocked,gaps
+Fraunhofer Institute for Interfacial Engineering and Biotechnology (IGB),Stuttgart,DE,research institute (industrial biotech),igb.fraunhofer.de,,none,,,,,,blocked,gaps
+Fraunhofer ITMP,Potsdam,DE,translational medicine platforms with data science,itmp.fraunhofer.de,,none,,,,,,already in attempt-1,bioinfo
+GENEWIZ Germany GmbH,Leipzig,DE,sequencing and gene synthesis services,genewiz.com,https://www.azenta.com/careers/,unknown,,,,,,blocked,bioinfo
+Genomescan,Leiden,NL,Genomics and biomarker services,genomescan.nl,,none,,,,,,no careers page,uk_nl
+Genomics England,London,GB,National genomic data programme and sequencing,genomicsengland.co.uk,https://www.genomicsengland.co.uk/careers/open-positions,own,,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",uk_nl
+German Cancer Research Center (DKFZ),Heidelberg,DE,cancer research institute with computational units,dkfz.de,https://www.dkfz.de/karriere/stellenangebote,own,,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",biotech_de
+German Primate Center (DPZ) – Leibniz Institute for Primate Research,Göttingen,DE,research institute,dpz.eu,,none,,,,,,blocked,gaps
+Greiner Bio-One GmbH,Frickenhausen,DE,lab consumables,gbo.com,https://www.gbo.com/en-us/career,none,,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",biotech_de
+Hartwig Medical Foundation,Amsterdam,NL,Cancer genome data and bioinformatics (non-profit),hartwigmedicalfoundation.nl,,none,,,,,,no careers page,uk_nl
+Healx,Cambridge,GB,AI drug repurposing for rare diseases,healx.io,,none,,,,,,already in attempt-1,uk_nl
+Heidelberg Institute for Theoretical Studies (HITS),Heidelberg,DE,computational science including computational biology,h-its.org,,,,,,,,already in attempt-1,bioinfo
+Helmholtz Munich,Neuherberg,DE,research institute with computational biology and AI,helmholtz-munich.de,https://jobs.helmholtz-hzi.de (not Munich; see note),not looked up,,,,,,already in attempt-1,biotech_de
+IDBS,Woking,GB,lab informatics software (ELN/LIMS),idbs.com,https://jobs.danaher.com/global/en/idbs,other,idbs,,,,,blocked,gaps
+Illumina (Cambridge site),Great Chesterford,GB,"Sequencing instruments and genomics software, UK site",illumina.com,https://illumina.wd1.myworkdayjobs.com/illumina-careers,workday,illumina/wd1/illumina-careers,,,,,blocked,uk_nl
+Immunocore,Abingdon,GB,T-cell receptor biotech with computational design,immunocore.com,https://www.immunocore.com/careers,other,peoplecore,,,,,blocked,uk_nl
+InflaRx GmbH,Jena,DE,clinical-stage biotech,inflarx.de,https://www.inflarx.de/Home/Career.html,own,,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",gaps
+InstaDeep,London,GB,AI (biology and enterprise AI),instadeep.com,,,,,,,,already in attempt-1,gaps
+Institute of Molecular Biology (IMB),Mainz,DE,"research institute (English-speaking, bioinformatics core)",imb.de,https://www.imb.de/jobs,own,imb.de,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",gaps
+Isomorphic Labs,London,GB,AI-first drug discovery (Alphabet spin-out),isomorphiclabs.com,,none,,,,,,already in attempt-1,uk_nl
+KNAUER Wissenschaftliche Geräte GmbH,Berlin,DE,"lab instruments (HPLC, LNP systems)",knauer.net,,,,,,,,not looked up,gaps
+KNIME AG,Konstanz,DE,data analytics platform used in life sciences,knime.com,https://knime.jobs.personio.de,personio,knime.de,,,,,already in attempt-1,biotech_de
+LabGenius,London,GB,ML-driven antibody discovery,labgenius.com,https://www.labgenius.com/,none,,,,,,blocked,uk_nl
+Leibniz Institute for Natural Product Research (Leibniz-HKI),Jena,DE,infection biology and bioinformatics,leibniz-hki.de,https://www.leibniz-hki.de/de/de/stellenanzeigen.html (linked from the homepage),none,,,,,,no careers page,biotech_de
+Leibniz Institute of Virology (LIV),Hamburg,DE,research institute (virology),leibniz-liv.de,,none,,,,,,blocked,gaps
+Leibniz-Forschungsinstitut für Molekulare Pharmakologie (FMP),Berlin,DE,"research institute (molecular pharmacology, screening)",leibniz-fmp.de,,none,,,,,,blocked,gaps
+Leiden University Medical Center (LUMC),Leiden,NL,Academic medical centre with bioinformatics expertise centre,lumc.nl,,none,,,,,,no careers page,uk_nl
+Leukocare AG,Munich,DE,AI-driven biologics formulation,leukocare.com,,none,,,,,,no careers page,gaps
+Lhasa Limited,Leeds,GB,Chemistry and toxicology knowledge software (non-profit),lhasagroup.com,,none,,,,,,no careers page,uk_nl
+Lonza AG (Cologne site),Cologne,DE,biomanufacturing and digital bioprocess software,lonza.com,https://www.lonza.com/,unknown,lonza.com,,,,,already in attempt-1,bioinfo
+Maastricht UMC+,Maastricht,NL,Academic medical centre with research informatics,mumc.nl,,none,,,,,,blocked,uk_nl
+Max Planck Computing and Data Facility (MPCDF),Garching,DE,scientific computing and HPC,mpcdf.mpg.de,https://www.mpcdf.mpg.de/career (RSS: https://www.mpcdf.mpg.de/feeds/jobs.rss),own,,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",biotech_de
+Max Planck Institute for Biological Intelligence,Martinsried,DE,research institute,bi.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute for Biology of Ageing,Cologne,DE,research institute with data science,age.mpg.de,https://www.age.mpg.de/career,own,,,,,,"held back: reads the Max Planck Society's general careers page (trainees, awards), not the institute's own jobs",biotech_de
+Max Planck Institute for Brain Research,Frankfurt am Main,DE,research institute,brain.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute for Chemical Ecology,Jena,DE,research institute,ice.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute for Evolutionary Anthropology,Leipzig,DE,research institute with genomics and data science,eva.mpg.de,https://www.eva.mpg.de/career/positions-available/,own,eva.mpg.de,,,,,"held back: reads the Max Planck Society's general careers page (trainees, awards), not the institute's own jobs",bioinfo
+Max Planck Institute for Evolutionary Biology,Plön,DE,research institute,evolbio.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute for Heart and Lung Research,Bad Nauheim,DE,biomedical research with data science,mpi-bn.mpg.de,https://www.mpi-bn.mpg.de/career,unknown,mpi-bn.mpg.de,,,,,site down,bioinfo
+Max Planck Institute for Immunobiology and Epigenetics,Freiburg,DE,epigenetics research with bioinformatics,immunbio.mpg.de,https://www.ie-freiburg.mpg.de/jobs,own,ie-freiburg.mpg.de,,,,,"held back: reads the Max Planck Society's general careers page (trainees, awards), not the institute's own jobs",bioinfo
+Max Planck Institute for Infection Biology,Berlin,DE,research institute with genomics and computational biology,mpiib-berlin.mpg.de,https://www.mpiib-berlin.mpg.de/karriere/stellenboerse,own,mpiib-berlin.mpg.de,,,,,"held back: reads the Max Planck Society's general careers page (trainees, awards), not the institute's own jobs",bioinfo
+Max Planck Institute for Marine Microbiology,Bremen,DE,microbial genomics and metagenomics,mpi-bremen.de,https://www.mpi-bremen.de/,none,,,,,,site down,bioinfo
+Max Planck Institute for Medical Research,Heidelberg,DE,research institute,mr.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute for Molecular Biomedicine,Münster,DE,research institute,mpi-muenster.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute for Multidisciplinary Sciences,Göttingen,DE,research institute,mpinat.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute for Neurobiology of Behavior – caesar,Bonn,DE,research institute,mpinb.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute for Terrestrial Microbiology,Marburg,DE,"research institute (microbiology, synthetic biology)",mpi-marburg.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute of Biophysics,Frankfurt am Main,DE,"research institute (structural biology, computational biophysics)",biophys.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute of Molecular Physiology,Dortmund,DE,research institute,mpi-dortmund.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute of Molecular Plant Physiology,Potsdam,DE,"research institute (systems biology, metabolomics)",mpimp-golm.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Max Planck Institute of Psychiatry,Munich,DE,research institute,psych.mpg.de,https://www.mpg.de/stellenboerse,other,mpg.de,,,,,blocked,gaps
+Merck KGaA,Darmstadt,DE,life science and healthcare,merckgroup.com,https://www.merckgroup.com (careers pages not reached),none,,,,,,blocked,biotech_de
+Mettler-Toledo GmbH,Giessen,DE,lab weighing and process analytics with software,mt.com,https://www.mt.com/,unknown,mt.com,,,,,blocked,bioinfo
+Miltenyi Biotec GmbH,Bergisch Gladbach,DE,cell separation and cell therapy tools,miltenyibiotec.com,https://www.miltenyibiotec.com/DE-en/about-us/careers.html,own,miltenyibiotec.com,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",biotech_de
+MIMETAS,Oegstgeest,NL,organ-on-a-chip,mimetas.com,https://mimetas.easycruit.com/,other,mimetas,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",gaps
+Mindpeak GmbH,Hamburg,DE,AI image analysis for pathology,mindpeak.ai,,none,mindpeak,,,,,already in attempt-1,biotech_de
+MRC Laboratory of Molecular Biology,Cambridge,GB,Molecular biology research institute with structural computation,mrc-lmb.cam.ac.uk,,none,,,,,,blocked,uk_nl
+MSAID GmbH,Garching,DE,AI proteomics software,msaid.de,,none,,,,,,no careers page,gaps
+NanoTemper Technologies GmbH,Munich,DE,lab instruments + analysis software,nanotempertech.com,,,,,,,,already in attempt-1,gaps
+Netherlands Cancer Institute (NKI-AVL),Amsterdam,NL,Cancer research and hospital with bioinformatics,nki.nl,,none,,,,,,no careers page,uk_nl
+Netherlands eScience Center,Amsterdam,NL,Research software and computational science funder,esciencecenter.nl,https://www.esciencecenter.nl/,none,,,,,,blocked,uk_nl
+Netherlands Institute for Neuroscience (NIN),Amsterdam,NL,research institute (KNAW),nin.nl,https://nin.nl/vacancies/,own,nin.nl,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",gaps
+NMI Natural and Medical Sciences Institute,Reutlingen,DE,applied life science research and instrumentation,nmi.de,https://www.nmi.de/karriere,own,jobs.nmi.de,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",biotech_de
+Novartis Deutschland GmbH,Nuremberg,DE,pharma (German affiliate),novartis.de,novartis.com (group careers),not looked up,,,,,,already in attempt-1,biotech_de
+Nuclera,Cambridge,GB,lab instruments (benchtop protein expression),nuclera.com,https://apply.workable.com/nuclera/,workable,nuclera,,,,,ok (workable),gaps
+Oncode Institute,Utrecht,NL,Cancer research institute network with data science,oncode.nl,,none,,,,,,blocked,uk_nl
+Our Future Health,Manchester,GB,health research programme (genomics and data),ourfuturehealth.org.uk,https://apply.workable.com/our-future-health/,workable,our-future-health,,,,,ok (workable),gaps
+Oxford Immunotec,Abingdon,GB,Diagnostics and immunology assays,oxfordimmunotec.com,,none,,,,,,closed,uk_nl
+PamGene,'s-Hertogenbosch,NL,Kinase activity arrays and analytics,pamgene.com,,none,,,,,,no careers page,uk_nl
+Proteros biostructures GmbH,Planegg,DE,"drug discovery CRO (structural biology, computational chemistry)",proteros.com,,none,,,,,,blocked,gaps
+Radboudumc,Nijmegen,NL,Academic medical centre with genomics and bioinformatics,radboudumc.nl,,none,,,,,,no careers page,uk_nl
+Relation Therapeutics,London,GB,Machine learning and genetics-driven drug discovery,relationrx.com,,none,,,,,,already in attempt-1,uk_nl
+Robert Koch Institute,Berlin,DE,public health with genomic surveillance and bioinformatics,rki.de,https://www.rki.de/DE/Institut/Das-RKI/Karriere/karriere-node.html,other,jobs.rki.de,,,,,site down,bioinfo
+Rothamsted Research,Harpenden,GB,research institute (agri-bioscience),rothamsted.ac.uk,https://www.rothamsted.ac.uk/careers-rothamsted,own,rothamsted.ac.uk,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",gaps
+Sanquin,Amsterdam,NL,blood supply and research institute,sanquin.nl,,none,,,,,,no careers page,gaps
+Sartorius AG,Göttingen,DE,bioprocess technology and lab instruments,sartorius.com,https://sartorius.wd3.myworkdayjobs.com/sartoriuscareers,workday,sartorius/wd3/sartoriuscareers,,,,,already in attempt-1,biotech_de
+SCIENION AG,Berlin,DE,"single-cell and microarray dispensing, lab automation",scienion.com,https://www.scienion.com/company/careers/,workday,bico/wd103/External,,,,,blocked,bioinfo
+Senckenberg Research Institute,Frankfurt am Main,DE,biodiversity genomics and data,senckenberg.de,https://www.senckenberg.de/de/stellenanzeigen/,softgarden,,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",bioinfo
+Siemens Healthineers AG,Erlangen,DE,medical imaging and diagnostics,siemens-healthineers.com,careers.siemens-healthineers.com,not looked up,,,,,,already in attempt-1,biotech_de
+SPT Labtech,Melbourn,GB,lab automation,sptlabtech.com,https://apply.workable.com/spt-labtech/,workable,spt-labtech,,,,,ok (workable),gaps
+Stratifyer GmbH,Cologne,DE,AI-based precision oncology and data analytics,stratifyer.de,https://www.stratifyer.de/karriere,unknown,stratifyer.de,,,,,site down,bioinfo
+Sygnature Discovery,Nottingham,GB,Drug discovery CRO with informatics services,sygnature.com,,none,,,,,,site down,uk_nl
+Synthon,Nijmegen,NL,Medicinal chemistry and drug discovery services,synthon.com,,none,,,,,,blocked,uk_nl
+Takeda GmbH,Konstanz,DE,pharma (German affiliate),takeda.com,https://www.takeda.com/careers/,own,,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",biotech_de
+The Francis Crick Institute,London,GB,Biomedical research institute with computational biology teams,crick.ac.uk,https://www.crick.ac.uk/,none,,,,,,blocked,uk_nl
+The Institute of Cancer Research (ICR),London,GB,"research institute (cancer, data science)",icr.ac.uk,,none,,,,,,blocked,gaps
+The Pirbright Institute,Pirbright,GB,research institute (virology),pirbright.ac.uk,https://isw.changeworknow.co.uk/pirbright/vms/e/careers/search.html,other,pirbright,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",gaps
+The Roslin Institute,Edinburgh,GB,Animal genomics and bioinformatics research,roslin.ed.ac.uk,https://www.roslin.ed.ac.uk/roslin/work-study/opportunities/vacancies,own,roslin.ed.ac.uk,,,,,"held back: the jobs read are menu, news or team-page links; the real job list loads by script or sits elsewhere",uk_nl
+TNO (Leiden life sciences),Leiden,NL,Applied research organisation with health and data teams,tno.nl,https://www.tno.nl/en/careers/,own,,,,,,already in attempt-1,uk_nl
+TWINCORE – Centre for Experimental and Clinical Infection Research,Hannover,DE,infection research and bioinformatics,twincore.de,https://twincore.de/de/karriere,own,twincore.de,,,,,held back: reads the same board as the Helmholtz Centre for Infection Research row,biotech_de
+UK Biobank,Manchester,GB,Large biomedical and genomic data resource (charity),ukbiobank.ac.uk,,none,,,,,,blocked,uk_nl
+UMC Utrecht,Utrecht,NL,Academic medical centre with research IT and genomics,umcutrecht.nl,,none,,,,,,no careers page,uk_nl
+UMCG (University Medical Center Groningen),Groningen,NL,Academic medical centre with genomics data teams,umcg.nl,,none,,,,,,blocked,uk_nl
+uniQure,Amsterdam,NL,Gene therapy biotech,uniqure.com,,none,,,,,,no careers page,uk_nl
+Waters GmbH,Eschborn,DE,chromatography and mass spec with data software,waters.com,https://www.waters.com/careers,unknown,waters.com,,,,,site down,bioinfo
