@@ -1,0 +1,166 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+PSI Software,Berlin,DE,Grid control and energy-supply software,psi.de,https://www.psi.de/karriere/stellenangebote,own,,45,17,17,1,added,gaps
+Aurora Energy Research,Oxford,GB,energy market modelling software and consulting,auroraer.com,https://auroraer.com/careers/join-us,other,careers.auroraer.com,69,12,0,12,added,uk_nl
+Eneco,Rotterdam,NL,energy utility with digital and software teams,eneco.com,https://www.jobsateneco.com/,own,,17,9,0,9,added,uk_nl
+BOXT,Leeds,GB,"Online installer of heating, heat pumps, solar and batteries",boxt.co.uk,https://zunogroup.teamtailor.com/jobs,teamtailor,zunogroup,14,8,0,8,added,gaps
+Alfen,Almere,NL,"EV chargers, grid equipment and energy storage",alfen.com,https://www.alfen.com/de-de/karriere,own,,39,7,0,2,added,gaps
+KISTERS,Aachen,DE,Energy and environmental data software (Mittelstand),kisters.net,https://www.kisters.eu/careers/latest-openings/,own,,11,6,5,1,added,gaps
+Quatt,Amsterdam,NL,Hybrid heat pumps and home energy system,quatt.io,https://careers.quatt.io/jobs,teamtailor,careers.quatt.io,48,6,0,6,added,gaps
+EnAppSys,London,GB,energy market data and forecasting software,enappsys.com,https://montel.teamtailor.com/,teamtailor,montel,8,5,0,5,added,uk_nl
+Watershed,London,GB,carbon accounting SaaS,watershed.com,https://watershed.com/de/careers,own,,38,5,0,0,added,uk_nl
+FENECON,Iggensbach,DE,Energy storage and EMS software (OpenEMS),fenecon.de,https://www.fenecon.de/jobs,own,,12,4,4,0,added,gaps
+myenergi,Stockton-on-Tees,GB,EV chargers and home-energy devices with app,myenergi.com,https://careers.myenergi.com/,teamtailor,yCCs35Cms4A@eu,7,4,0,4,added,gaps
+The Mobility House,Munich,DE,smart charging and battery software,mobilityhouse.com,https://www.mobilityhouse.com/de_de/unser-unternehmen/karriere,personio,tmh.de,12,4,4,1,added,energy_sw
+Thermondo,Berlin,DE,heat pump installer with digital platform,thermondo.de,https://www.thermondo.de/unternehmen/jobs/,personio,thermondo.de,151,4,4,3,added,energy_sw
+Zenobe,London,GB,battery storage operator and EV fleet charging,zenobe.com,https://careers.zenobe.com,teamtailor,careers.zenobe.com,17,4,2,2,added,uk_nl
+Zonneplan,Amsterdam,NL,energy supplier and solar installer with in-house software,zonneplan.nl,https://careers.zonneplan.nl/vacatures,own,,10,4,0,0,added,uk_nl
+Tibber,Berlin,DE,dynamic tariff and smart home energy platform,tibber.com,https://jobs.tibber.com/,teamtailor,jobs.tibber.com,9,3,0,3,added,energy_sw
+ACCURE Battery Intelligence,Dresden,DE,battery analytics and diagnostics software,accure.net,https://accure.jobs.personio.de/,personio,accure.de,4,2,1,2,added,energy_sw
+e2m (Energy2market),Leipzig,DE,Virtual power plant and direct marketing of renewables,e2m.energy,https://e2m.energy/karriere/,personio,e2m.de,11,2,2,0,added,gaps
+enercast,Kassel,DE,Renewable power forecasting software,enercast.de,https://www.enercast.de/careers/,own,,3,2,0,1,added,gaps
+Kyon Energy,Munich,DE,Battery-storage developer and operator,kyon-energy.de,https://kyon-energy-gmbh.jobs.personio.com/,personio,kyon-energy-gmbh.com,6,2,2,0,added,gaps
+Last Mile Solutions,Rotterdam,NL,EV-charging and energy-transaction platform,lastmilesolutions.com,https://careers.lastmilesolutions.com/jobs,teamtailor,careers.lastmilesolutions.com,8,2,0,2,added,gaps
+Lichtblick,Hamburg,DE,energy supplier with digital platform,lichtblick.de,https://www.lichtblick.de/karriere/jobs/,own,,9,2,0,0,added,energy_sw
+Sylvera,London,GB,carbon credit ratings software,sylvera.com,https://jobs.ashbyhq.com/sylvera,ashby,sylvera,10,2,0,2,added,uk_nl
+Chargecloud,Berlin,DE,charging backend and roaming software for CPOs,chargecloud.de,https://chargecloud-gmbh.jobs.personio.de/,personio,chargecloud-gmbh.de,1,1,1,0,added,energy_sw
+Eddy Grid,Utrecht,NL,"trading algorithms for solar, wind and battery assets",eddygrid.com,https://jobs.eddygrid.com/,other,jobs.eddygrid.com,2,1,0,1,added,uk_nl
+Heat Geek,London,GB,Heat-pump installer network with AI system design,heatgeek.com,https://www.heatgeek.com/careers,own,,7,1,0,1,added,gaps
+Ineratec,Karlsruhe,DE,CO2 to e-fuels with green hydrogen,ineratec.de,https://www.ineratec.de/de/karriere,own,,9,1,1,0,added,climate
+metiundo,Berlin,DE,Smart-metering and energy-data platform,metiundo.io,https://jobs.metiundo.io/de,own,,4,1,1,0,added,gaps
+SolarWatt,Dresden,DE,solar modules and home energy management software,solarwatt.de,https://recruiting.solarwatt.online/stellenangebote.html,other,recruiting.solarwatt.online,13,1,1,0,added,energy_sw
+Sympower,Amsterdam,NL,grid balancing and flexibility platform,sympower.net,https://careers.sympower.net/,recruitee,sympower,2,1,0,1,added,uk_nl
+Tanso,Munich,DE,carbon accounting for industrial manufacturers,tanso.io,https://www.tanso.io/karriere,personio,tanso.de,5,1,1,0,added,climate
+Voltfang,Berlin,DE,battery and energy data analytics,voltfang.de,https://voltfang.de/ueber-uns/karriere/,personio,voltfang.de,15,1,1,0,added,climate
+aedifion,Cologne,DE,AI building-operation optimisation,aedifion.com,https://aedifion.recruitee.com/l/de/,recruitee,aedifion,1,0,0,0,added,gaps
+Arenko,London,GB,Battery-trading automation software,arenko.group,https://www.arenko.group/careers,unknown,,0,0,0,0,added,gaps
+Believ,London,GB,Public EV-charging operator,believ.com,https://www.believ.com/careers,none,,0,0,0,0,added,gaps
+BuildingMinds,Berlin,DE,Real-estate ESG data platform,buildingminds.com,https://buildingminds.bamboohr.com/careers,bamboohr,buildingminds,30,0,0,0,added,gaps
+Carbon Trust,London,GB,Climate consultancy with footprint software,carbontrust.com,https://thecarbontrust.livevacancies.co.uk/,other,thecarbontrust,1,0,0,0,added,gaps
+CarbonChain,London,GB,supply-chain carbon accounting software,carbonchain.com,https://job-boards.greenhouse.io/carbonchain,greenhouse,carbonchain,3,0,0,0,added,uk_nl
+CarbonFuture,Berlin,DE,carbon removal certificates and MRV data,carbonfuture.earth,https://www.carbonfuture.earth/careers,own,,0,0,0,0,added,climate
+CEEZER,Berlin,DE,carbon removal marketplace and accelerator,ceezer.earth,https://www.ceezer.earth/careers,own,,0,0,0,0,added,climate
+Char.gy,London,GB,EV charging for residential flats,char.gy,https://chargy.bamboohr.com/careers,bamboohr,chargy,0,0,0,0,added,uk_nl
+CibusCell,Berlin,DE,SaaS platform for climate-neutral energy suppliers,cibuscell.com,https://cibuscell.com/karriere,own,,0,0,0,0,added,climate
+ClimatePartner,Munich,DE,Carbon accounting and climate-action platform,climatepartner.com,https://www.climatepartner.com/karriere,own,,0,0,0,0,added,gaps
+Climatiq,Berlin,DE,carbon data API for ERP and supply chain,climatiq.io,https://www.climatiq.io/about#jobs,ashby,climatiq,1,0,0,0,added,climate
+Cornwall Insight,Norwich,GB,"Energy-market intelligence, data and forecasting",cornwall-insight.com,https://cornwallinsight.pinpointhq.com/,pinpoint,cornwallinsight,0,0,0,0,added,gaps
+Cozero,Duesseldorf,DE,Climate ERP and Scope 1-3 software,cozero.io,https://careers.cozero.io/,teamtailor,careers.cozero.io,1,0,0,0,added,climate
+Dryad Networks,Berlin,DE,wildfire detection with radio sensor networks,dryad.net,https://www.dryad.net/jobs,own,,0,0,0,0,added,climate
+Ecochain,Amsterdam (unverified),NL,life-cycle and carbon footprint software,ecochain.com,https://ecochain.recruitee.com/,recruitee,ecochain,1,0,0,0,added,uk_nl
+Ecologi,Bristol,GB,Climate-action and carbon platform for businesses,ecologi.com,https://ecologi.careers.hibob.com/,other,ecologi,0,0,0,0,added,gaps
+Electron,London,GB,Flexibility and DER software for utilities,electron.net,https://www.electron.net/careers/,unknown,,0,0,0,0,added,gaps
+Enapter,Berlin,DE,electrolyzer hardware and energy software,enapter.com,https://enapter.com/de/ueber-uns/karriere/,own,,1,0,0,0,added,energy_sw
+ENVIRIA,Frankfurt am Main,DE,"Commercial solar, storage and EMS platform",enviria.energy,https://enviria.jobs.personio.de/,personio,enviria.de,7,0,0,0,added,gaps
+Flexitricity,Edinburgh,GB,grid flexibility and demand response,flexitricity.com,https://flexitricity.com/about/careers,own,,0,0,0,0,added,uk_nl
+GreenFlux,Amsterdam,NL,EV charging management software,greenflux.com,https://www.greenflux.com/careers/,own,,0,0,0,0,added,uk_nl
+Greyparrot,London,GB,AI waste analytics (circular economy),greyparrot.ai,https://greyparrotai.recruitee.com/,recruitee,greyparrotai,2,0,0,0,added,gaps
+Grid Singularity,Berlin,DE,local energy market software,gridsingularity.com,https://gridsingularity.com/karriere,own,,0,0,0,0,added,energy_sw
+heatbeat,Berlin,DE,heat network and energy data software,heatbeat.de,https://www.heatbeat.de/de/karriere/,own,,0,0,0,0,added,energy_sw
+Indra,Malvern,GB,Smart and V2G EV chargers,indra.co.uk,https://indrarenewabletechnologies.bamboohr.com/careers,bamboohr,indrarenewabletechnologies,0,0,0,0,added,gaps
+InstaVolt,Basingstoke,GB,Rapid EV-charging network,instavolt.co.uk,https://www.instavolt.co.uk/careers,own,,0,0,0,0,added,gaps
+IntegrityNext,Munich,DE,Supply-chain sustainability software,integritynext.com,https://careers.smartrecruiters.com/IntegrityNextGmbH,smartrecruiters,IntegrityNextGmbH,0,0,0,0,added,gaps
+Isometric,London,GB,Carbon-removal registry and certification,isometric.com,https://jobs.ashbyhq.com/isometric,ashby,isometric,8,0,0,0,added,gaps
+Kraftblock,Hamburg,DE,battery storage trading,kraftblock.com,https://www.kraftblock.com/de/karriere,own,,0,0,0,0,added,climate
+KUGU,Berlin,DE,Heating-optimisation software for buildings,kugu.de,https://kugu.jobs.personio.de/,personio,kugu.de,5,0,0,0,added,gaps
+metr,Berlin,DE,Building energy-management platform,metr.systems,https://metr.jobs.personio.de/,personio,metr.de,5,0,0,0,added,gaps
+Modo Energy,London,GB,battery storage market analytics,modoenergy.com,https://modoenergy.com/careers,greenhouse,modoenergy,7,0,0,0,added,uk_nl
+node.energy,Frankfurt am Main,DE,Software for decentralised generation and PPAs,node.energy,https://node-energy.jobs.personio.de/,personio,node-energy.de,3,0,0,0,added,gaps
+osapiens,Mannheim,DE,"ESG, CSRD and supply-chain compliance software",osapiens.com,https://careers.osapiens.com/,other,osapiens,0,0,0,0,added,gaps
+Osprey Charging,London,GB,Rapid EV-charging network,ospreycharging.co.uk,https://www.ospreycharging.co.uk/careers-at-osprey-charging,own,,0,0,0,0,added,gaps
+OVO Energy,Bristol,GB,energy retailer with in-house tech team,ovoenergy.com,https://www.ovoenergy.com/careers/jobs,greenhouse,ovoenergy,2,0,0,0,added,uk_nl
+Paua,London,GB,Fleet EV-charging payment platform,paua.com,https://www.paua.com/jobs,own,,0,0,0,0,added,gaps
+Piclo,London,GB,flexibility marketplace platform,piclo.energy,https://www.piclo.energy/careers,greenhouse,piclo,0,0,0,0,added,uk_nl
+Plugsurfing,Hamburg,DE,EV charging roaming and eMobility platform,plugsurfing.com,https://plugsurfing.com/careers,own,,0,0,0,0,added,energy_sw
+Pod Point,London,GB,EV charger hardware and charging software,pod-point.com,https://careers.pod-point.com/,other,pod-point.pinpointhq.com,0,0,0,0,added,uk_nl
+reev,Munich,DE,EV-charging and energy-management software,reev.com,https://reev.com/das-sind-wir/arbeiten-bei-reev/,personio,,0,0,0,0,added,gaps
+Road,Amsterdam,NL,EV-charging management platform (E-Flux),road.io,https://careers.road.io/,recruitee,road,6,0,0,0,added,gaps
+Seven2one,Karlsruhe,DE,Energy data and process software,seven2one.de,https://www.seven2one.de/stellenuebersicht,own,,0,0,0,0,added,gaps
+Solar-Log,Aachen,DE,PV monitoring and energy data software,solar-log.com,https://www.solar-log.com/unternehmen/karriere-/-stellen,own,,0,0,0,0,added,energy_sw
+STROMDAO,Karlsruhe,DE,energy trading and peer-to-peer power software,stromdao.de,https://stromdao.de/jobs,own,,0,0,0,0,added,energy_sw
+Sunfire,Dresden,DE,electrolyzer hardware with control software,sunfire.de,https://sunfire.de/de/karriere/,own,,0,0,0,0,added,energy_sw
+Switchee,London,GB,Smart thermostats and property data for social housing,switchee.com,https://careers.switchee.com/,teamtailor,wQGoMGIbmbU@eu,0,0,0,0,added,gaps
+ubitricity,Berlin,DE,street-lamp EV charging and charging software,ubitricity.com,https://ubitricity.com/de/karriere/,own,,5,0,0,0,added,energy_sw
+VERSO,Munich,DE,Sustainability/ESG and supply-chain software,verso.de,https://verso.jobs.personio.de/,personio,verso.de,4,0,0,0,added,gaps
+Wirelane,Berlin,DE,charging infrastructure software,wirelane.com,https://www.wirelane.com/de/ueber-uns#jobs,personio,wirelane.de,2,0,0,0,added,climate
+Withthegrid,Netherlands (city unverified),NL,grid monitoring and flexibility software,withthegrid.com,https://withthegrid.com/careers/,own,,0,0,0,0,added,uk_nl
+Zapmap,Bristol,GB,EV-charging map and payment app,zapmap.com,https://zapmap.com/careers,none,,0,0,0,0,added,gaps
+1KOMMA5°,Freiburg im Breisgau,DE,"home energy platform, solar and heat pump installs",1komma5.com,https://www.1komma5.com,none,,,,,,already in attempt-1,energy_sw
+Ampeers Energy,Berlin,DE,energy trading and flexibility software,ampeers.energy,https://www.ampeers.energy/karriere,none,,,,,,blocked,energy_sw
+BeZero Carbon,London,GB,Carbon-credit ratings,bezerocarbon.com,https://b0d4125641c2.breezy.hr/,breezy,b0d4125641c2,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script or sits elsewhere",gaps
+Breathe Battery Technologies,London,GB,Battery-charging software,breathebatteries.com,https://www.breathebatteries.com/careers,unknown,,,,,,blocked,gaps
+Carbmee,Berlin,DE,carbon accounting and product carbon footprints,carbmee.com,,,,,,,,already in attempt-1,climate
+Climate X,London,GB,Climate-risk analytics,climate-x.com,https://www.climate-x.com/careers,other,c13fd56a-3062-4177-ab2c-58b8207c9956,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script or sits elsewhere",gaps
+Cloover,Berlin,DE,Financing and software platform for renewable-energy installers,cloover.com,,,,,,,,already in attempt-1,gaps
+Compleo Charging Solutions,Soest,DE,charge point hardware and charging software,compleo-cs.com,https://www.compleo-charging.com/karriere,none,,,,,,blocked,energy_sw
+Connected Kerb,London,GB,kerbside EV charging,connectedkerb.com,https://apply.workable.com/connected-kerb/,workable,connected-kerb,,,,,ok (workable),uk_nl
+Deutsche Sanierungsberatung (dsb),Berlin,DE,Digital energy-renovation advice platform,deutsche-sanierungsberatung.de,,,,,,,,not looked up,gaps
+ecoligo,Berlin,DE,Solar-as-a-service and climate investment platform,ecoligo.com,https://www.ecoligo.com/careers,unknown,,,,,,blocked,gaps
+Ecosia,Berlin,DE,Climate-focused search engine (large software team),ecosia.org,,unknown,,,,,,blocked,gaps
+Elli,Berlin,DE,EV charging network and charging software,elli.eco,https://www.elli.eco,none,,,,,,no careers page,energy_sw
+Ember,London,GB,energy data and analysis,ember-energy.org,,,,,,,,already in attempt-1,uk_nl
+energy & meteo systems,Oldenburg,DE,Wind/solar forecasting and virtual-power-plant software,energymeteo.com,https://www.emsys-renewables.com/karriere,,,,,,,no careers page,gaps
+Energy Brainpool,Berlin,DE,energy market modelling and trading software,energybrainpool.com,https://www.energybrainpool.com/karriere/,none,,,,,,blocked,energy_sw
+enmacc,Munich,DE,OTC energy-trading platform,enmacc.com,,,,,,,,already in attempt-1,gaps
+Enpal,Berlin,DE,rooftop solar and storage installer with software platform,enpal.de,https://enpal.de,none,,,,,,already in attempt-1,energy_sw
+Enter,Berlin,DE,Heat-pump and solar planning and installation platform,enter.de,https://baupal-gmbh.jobs.personio.de/,personio,baupal-gmbh.de,,,,,already in attempt-1,gaps
+Entrix,Munich,DE,Battery-storage trading and optimisation platform,entrixenergy.com,,,,,,,,already in attempt-1,gaps
+Envalor,Munich,DE,CSRD and CO2-accounting software,envalor.com,,unknown,,,,,,blocked,gaps
+Envelio,Cologne,DE,cloud smart-grid software,envelio.de,,,,,,,,already in attempt-1,climate
+Envoria,Munich,DE,ESG/CSRD reporting and carbon software,envoria.com,https://envoria.com/jobs,personio,,,,,,blocked,gaps
+Essent,Den Bosch,NL,energy supplier with digital teams,essent.nl,,none,,,,,,no careers page,uk_nl
+Fastned,Amsterdam,NL,fast-charging network with software team,fastned.nl,,none,,,,,,no careers page,uk_nl
+Field,London,GB,battery and flexibility software,field.energy,https://www.field.energy/careers,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script or sits elsewhere",uk_nl
+Focused Energy,Darmstadt,DE,Laser-fusion startup,focused-energy.co,https://jobs.ashbyhq.com/focused,ashby,focused,,,,,already in attempt-1,gaps
+Fuse Energy,London,GB,energy software and flexibility services,fuseenergy.com,https://apply.workable.com/fuseenergy/,workable,fuseenergy,,,,,ok (workable),uk_nl
+Gigaton,London,GB,AI process control for energy-intensive industry,gigaton.co,,,,,,,,already in attempt-1,gaps
+Green Fusion,Berlin,DE,AI heating and energy management for housing companies,green-fusion.de,,,,,,,,already in attempt-1,gaps
+Greenlyte Carbon Technologies,Hamburg,DE,direct air capture with hydrogen production,greenlyte.com,,none,,,,,,blocked,climate
+GRIDSERVE,London,GB,EV fast-charging network and software,gridserve.com,,none,,,,,,no careers page,uk_nl
+gridX,Aachen,DE,Energy-management and flexibility platform,gridx.ai,https://gridx-jobs.personio.de/,personio,gridx-jobs.de,,,,,blocked,gaps
+Habitat Energy,London,GB,battery trading software,habitat.energy,https://habitat.energy/careers/,workable,habitat-energy,,,,,ok (workable),uk_nl
+Hubject,Berlin,DE,EV charging roaming platform (intercharge),hubject.com,https://www.hubject.com,none,,,,,,no careers page,energy_sw
+Hypervolt,London,GB,Smart home EV chargers,hypervolt.co.uk,https://www.hypervolt.co.uk/careers,unknown,,,,,,blocked,gaps
+IES (Integrated Environmental Solutions),Glasgow,GB,Building-energy simulation software,iesve.com,https://www.iesve.com/careers/current-opportunities,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script or sits elsewhere",gaps
+inexogy,Saarlouis,DE,Smart-metering operator and platform,inexogy.com,,,,,,,,already in attempt-1,gaps
+Ionity,Munich,DE,high-power EV charging network,ionity.eu,https://www.ionity.eu/en/careers,none,,,,,,blocked,energy_sw
+iwell,Utrecht,NL,energy storage and energy management software,iwell.nl,,,,,,,,already in attempt-1,uk_nl
+Kaluza,London,GB,flexibility and energy software platform,kaluza.com,,,,,,,,already in attempt-1,uk_nl
+Kiwigrid,Lensahn,DE,energy management and home energy data platform,kiwigrid.com,https://kiwigrid.com,none,,,,,,already in attempt-1,energy_sw
+Kraken Technologies,London,GB,"energy CRM, billing and grid software (SaaS)",kraken.tech,,,,,,,,already in attempt-1,uk_nl
+Lumenaza,Munich,DE,energy marketplace and asset management software,lumenaza.de,https://lumenaza.de,none,,,,,,already in attempt-1,energy_sw
+Made of Air,Berlin,DE,carbon storage in biochar and biomass,madeofair.com,,none,,,,,,no careers page,climate
+Marvel Fusion,Munich,DE,Laser-fusion startup with simulation/software teams,marvelfusion.com,,,,,,,,already in attempt-1,gaps
+MENNEKES,Kirchhundem,DE,EV charging connectors and charge point hardware,mennekes.de,https://www.mennekes.de/karriere/jobportal/,other,5150,,,,,blocked,energy_sw
+meteocontrol,Augsburg,DE,PV monitoring and control software,meteocontrol.com,https://www.meteocontrol.com/unsere-jobs,own,,,,,,already in attempt-1,gaps
+Mondra,London,GB,Food supply-chain carbon intelligence,mondra.com,https://www.mondra.com/careers,own,,,,,,no careers page,gaps
+next kraftwerke,Cologne,DE,virtual power plant and flexibility trading software,next-kraftwerke.com,https://www.next-kraftwerke.com/jobs,none,,,,,,blocked,energy_sw
+Octopus Energy Germany,Berlin,DE,energy supplier with in-house tariff and grid software,octopusenergy.de,https://octopusenergy.de,none,,,,,,already in attempt-1,energy_sw
+OroraTech,Munich,DE,satellite wildfire and climate data,ororatech.com,https://ororatech.com/company/careers,own,,,,,,already in attempt-1,climate
+Ostrom,Berlin,DE,green electricity supplier platform,ostrom.de,,,,,,,,already in attempt-1,climate
+Pionix,Bad Schönborn,DE,EV-charging software (open-source EVerest),pionix.com,https://www.pionix.com/career,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script or sits elsewhere",gaps
+Plan A,Berlin,DE,carbon accounting and ESG SaaS,plana.earth,https://www.plana.earth/careers,workable,plana,,,,,ok (workable),climate
+Power Plus Communications (PPC),Mannheim,DE,Smart-meter gateways and grid communication,ppc-ag.de,https://www.ppc-ag.de/blog/karriere/,none,,,,,,no careers page,gaps
+Predium,Munich,DE,Real-estate ESG and decarbonisation software,predium.de,,,,,,,,already in attempt-1,gaps
+Proxima Fusion,Munich,DE,stellarator fusion power,proxima-fusion.com,,,,,,,,already in attempt-1,climate
+Rabot Energy,Hamburg,DE,energy supplier with in-house software stack,rabot-energy.com,https://www.rabot-energy.com/karriere,none,,,,,,blocked,energy_sw
+Reactive Technologies,London,GB,Grid-stability measurement and analytics,reactive-technologies.com,https://www.reactive-technologies.com/careers,unknown,,,,,,blocked,gaps
+Reonic,Augsburg,DE,Software for solar and heat-pump installers,reonic.com,,,,,,,,already in attempt-1,gaps
+right° (right. based on science),Frankfurt am Main,DE,Climate-impact (XDC) and transition-plan software,right-basedonscience.de,,none,,,,,,no careers page,gaps
+Schleupen,Moers,DE,"IT for utilities (billing, market communication)",schleupen.de,https://www.schleupen.de/jobs-karriere/stellenangebote,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script or sits elsewhere",gaps
+SENEC,Leipzig,DE,home battery storage and energy management,senec.com,https://senec.com/de/unternehmen/karriere,none,,,,,,blocked,energy_sw
+Shell Recharge (NewMotion),Amsterdam,NL,EV charging platform and software,shellrecharge.com,,none,,,,,,no careers page,uk_nl
+SolarDuck,Rotterdam,NL,floating solar design and engineering,solarduck.com,https://solarduck.tech/vacancy/we-are-hiring/,own,,,,,,blocked,uk_nl
+sonnen,Wildpoldsried,DE,home battery storage and energy software,sonnen.de,https://jobs.sonnen.de/,none,,,,,,blocked,energy_sw
+Spectral,Amsterdam,NL,Smart-energy software and system integration,spectral.energy,,none,,,,,,blocked,gaps
+suena energy,Hamburg,DE,AI trading of battery storage and renewables,suena.energy,,,,,,,,already in attempt-1,gaps
+Supercritical,London,GB,climate impact measurement software,supercritical.com,https://supercritical.com/,none,,,,,,blocked,uk_nl
+tado°,Munich,DE,smart heating and building energy control,tado.com,https://www.tado.com/careers,none,,,,,,blocked,energy_sw
+tem,London,GB,Business-energy pricing platform (RED),tem.energy,https://www.tem.energy/careers,unknown,,,,,,already in attempt-1,gaps
+Tibo Energy,Netherlands (city unverified),NL,AI energy management platform,tibo.energy,,none,,,,,,blocked,uk_nl
+TransitionZero,London,GB,energy transition analytics and data tools,transitionzero.org,,none,,,,,,blocked,uk_nl
+Treefera,London,GB,forest and agricultural data analytics,treefera.com,,none,,,,,,no careers page,uk_nl
+Twaice,Munich,DE,battery analytics software,twaice.com,https://twaice.com,none,,,,,,already in attempt-1,energy_sw
+Vandebron,Amsterdam (unverified),NL,energy cooperative supplier with in-house tech,vandebron.nl,,none,,,,,,no careers page,uk_nl
+VARTA,Ellwangen,DE,battery manufacturer,varta-ag.com,https://www.varta-ag.com/de/karriere/uebersicht,own,,,,,,"held back: the jobs read are menu, product or news links; the real job list loads by script or sits elsewhere",climate
+VEMS,Delft,NL,"energy project planning software for solar, batteries and EV charging",vems.energy,,none,,,,,,no careers page,uk_nl
+Zolar,Berlin,DE,solar installer and home energy software,zolar.de,https://www.zolar.de,none,,,,,,no careers page,energy_sw

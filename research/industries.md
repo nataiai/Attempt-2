@@ -14,7 +14,7 @@ Status: `done`, `partly` (with what is left), `next` or blank.
 | 5 | Space and new space | international engineering teams | done (17 Dec) | 55 DE + 37 UK/NL (18 already targets) | 23 DE + 14 UK/NL added | 184 shown (17 DE, 110 Highlight) | 37 rows (attempt-1, 17 Dec) | `space_de.csv`; held back: OHB (Cornerstone, no reader), AAC Clyde Space; ArianeGroup on Workday to check in the next run |
 | 6 | Robotics, drones and autonomous systems | international engineering teams | done (17 Dec) | 104 DE + 46 UK/NL (49 already targets) | 25 DE + 21 UK/NL added | 335 shown (43 DE, 240 Highlight) | 46 rows (attempt-1, 17 Dec) | `robotics_de.csv`; left out: 17 sites whose jobs load by script (Dyson, Vector, Elektrobit, Vanderlande …); held back: HELLA (Cornerstone), HERE (iCIMS), Saab Seaeye (group board) |
 | 7 | Biotech and bioinformatics | research teams in English | in progress (17 Dec, run 2) | | | | | |
-| 8 | Climate tech and energy software | startups hire internationally | in progress (17 Dec, run 2) | | | | | |
+| 8 | Climate tech and energy software | startups hire internationally | done (17 Dec) | 96 DE + 69 UK/NL (29 already targets) | 45 DE + 40 UK/NL added | 125 shown (47 DE, 67 Highlight) | 85 rows (attempt-1, 17 Dec) | `climate_de.csv`; few IT jobs this month; left out: 7 sites whose jobs load by script (Schleupen, Varta, Pionix …) |
 | 9 | E-commerce, marketplaces and travel tech | international product teams | | | | | | |
 | 10 | Music, streaming and creative tech | international teams | | | | | | |
 | 11 | Cybersecurity | mixed; startups often in English | | | | | | |
