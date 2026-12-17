@@ -12544,3 +12544,32 @@ greenhouse,spryker,,,https://job-boards.greenhouse.io/spryker,0,0,0,0,0,0,0,0,0,
 personio,pimcore.de,,,https://pimcore.jobs.personio.de/,,,,,,,,,,,,,,,blocked,robots.txt disallows https://pimcore.jobs.personio.de/xml,,
 personio,typefox.de,,,https://typefox.jobs.personio.de/,,,,,,,,,,,,,,,blocked,robots.txt disallows https://typefox.jobs.personio.de/xml,,
 personio,sevdesk.de,,,https://sevdesk.jobs.personio.de/,,,,,,,,,,,,,,,blocked,robots.txt disallows https://sevdesk.jobs.personio.de/xml,,
+ashby,artificial,,,https://jobs.ashbyhq.com/artificial,5,0,0,0,0,0,0,0,0,0,0,0,0,0,ok,feed,,
+ashby,cleo-2,Cleo,,https://jobs.ashbyhq.com/cleo-2,22,9,9,0,9,0,0,0,0,9,0,0,9,9,ok,feed,"Backend Engineers (Polyglot) | Backend Engineers (Ruby) | Frontend Engineers (React/React Native) | Machine Learning Engineering Manager, Financial Assistant | Tech Lead Machine Learning Manager - Payments","United Kingdom (Hybrid) | United Kingdom (Hybrid), United Kingdom  | United Kingdom (Remote) | United Kingdom (Remote), United Kingdom "
+ashby,freetrade,Freetrade,,https://jobs.ashbyhq.com/freetrade,3,1,1,0,1,0,0,0,0,1,0,0,1,1,ok,feed,Junior iOS Engineer,London 
+ashby,li.fi,,,https://jobs.ashbyhq.com/li.fi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,empty,feed,,
+ashby,lemfi,LemFi,,https://jobs.ashbyhq.com/lemfi,29,6,6,0,6,0,0,0,0,6,0,0,6,6,ok,feed,Senior Software Engineer - Foundations | Senior Cloud Engineer - Resilience | Senior CRM Executive | Senior CRM Manager - Automations | Senior Android Engineer - Wealth & Issuing,"London | London, Latvia"
+ashby,matter-labs,,,https://jobs.ashbyhq.com/matter-labs,3,2,0,0,0,0,0,0,2,0,0,0,0,0,ok,feed,,
+greenhouse,copperco,,,https://job-boards.greenhouse.io/copperco,2,0,0,0,0,0,0,0,0,0,0,0,0,0,ok,feed,,
+greenhouse,capitalontap,Capital on Tap,https://www.capitalontap.com/,https://job-boards.greenhouse.io/capitalontap,36,12,12,0,6,0,6,0,0,12,0,0,12,12,ok,feed,AI Specialist | Full Stack Software Engineer | Platform Engineer  | Platform Engineer  | Senior Full Stack Software Engineer,Lisbon | London | Porto
+ashby,primer.io,Primer.io,,https://jobs.ashbyhq.com/primer.io,18,6,2,0,2,0,0,0,4,2,0,0,2,2,ok,feed,Software Engineer (Data) | Senior Engineer - IT and Workplace Technology ,"United Kingdom, South Africa, Ireland"
+ashby,re-cap,,,https://jobs.ashbyhq.com/re-cap,3,0,0,0,0,0,0,0,0,0,0,0,0,0,ok,feed,,
+greenhouse,fireblocks,,,https://job-boards.greenhouse.io/fireblocks,39,2,0,0,0,0,0,0,2,0,0,0,0,0,ok,feed,,
+ashby,symbiotic,,,https://jobs.ashbyhq.com/symbiotic,1,0,0,0,0,0,0,0,0,0,0,0,0,0,ok,feed,,
+lever,centrifuge,,,https://jobs.lever.co/centrifuge,1,0,0,0,0,0,0,0,0,0,0,0,0,0,ok,feed,,
+ashby,teya,Teya,,https://jobs.ashbyhq.com/teya,102,3,3,0,3,0,0,0,0,3,0,0,3,3,ok,feed,Senior Machine Learning Engineer (ML Platform) | Data Analyst - Treasury | Data  Privacy Operations Lead,London
+greenhouse,idnow,,,https://job-boards.greenhouse.io/idnow,8,0,0,0,0,0,0,0,0,0,0,0,0,0,ok,feed,,
+personio,cashlink.de,,,https://cashlink.jobs.personio.de/,2,0,0,0,0,0,0,0,0,0,0,0,0,0,ok,feed,,
+lever,zopa,Zopa,https://www.zopa.com/,https://jobs.lever.co/zopa,29,13,13,0,13,0,0,0,0,13,0,0,13,13,ok,feed,Java/Kotlin Software Engineer - London | Java/Kotlin Software Engineer - Manchester | Lead Android Engineer | Lead iOS Engineer | Lead Product Designer - AI,London | Manchester
+greenhouse,ebury,Ebury,,https://job-boards.greenhouse.io/ebury,186,26,20,0,3,0,17,0,6,20,0,0,20,16,ok,feed,"Founding Account Executive – AI Financial Crime Platform | Head of Model Risk & Data Quality | Internal Audit Manager - IT & Information Security | Manager, Strategy & Transformation (Corporate Development) | Platform & AI DevEx Manager",London | Madrid | Málaga | Valencia
+personio,clark.de,CLARK,https://www.clark.io/,https://clark.jobs.personio.de/,7,2,2,1,0,0,0,1,0,0,0,1,0,2,ok,feed,Data Scientist (m/f/d) - Fixed-term Cover (12 Months) | Digitaler Bestandskundenbetreuer (Outbound) (m/w/d),"Berlin, Frankfurt am Main | Remote"
+personio,hepster.de,,,https://hepster.jobs.personio.de/,2,0,0,0,0,0,0,0,0,0,0,0,0,0,ok,feed,,
+personio,riskident.de,,,https://riskident.jobs.personio.de/,4,0,0,0,0,0,0,0,0,0,0,0,0,0,ok,feed,,
+greenhouse,gsrmarkets,GSR,,https://job-boards.greenhouse.io/gsrmarkets,8,2,2,0,2,0,0,0,0,2,0,0,2,2,ok,feed,Quant Developer | SRE Team Lead,London
+personio,wealthpilot.de,,,https://wealthpilot.jobs.personio.de/,0,0,0,0,0,0,0,0,0,0,0,0,0,0,empty,feed,,
+personio,pair.de,PAIR Finance,https://www.pairfinance.com/,https://pair.jobs.personio.de/,13,3,3,3,0,0,0,0,0,0,0,0,0,3,ok,feed,Data Scientist (f/m/d) | Senior Data Scientist (f/m/d) | Team Lead (f/m/d) Data Science,Berlin (Hybrid)
+greenhouse,payhawkio,Payhawk,,https://job-boards.greenhouse.io/payhawkio,88,10,9,1,1,1,6,0,1,8,1,0,9,8,ok,feed,Partnership Development Representative | Partnership Development Representative | Partnership Development Representative | Partnership Development Representative | Partnership Development Representative,Amsterdam | Berlin | London | Paris | Sofia | Stockholm
+softgarden,webid-solutions,WebID Solutions GmbH,,https://webid-solutions.softgarden.io/de/vacancies,1,1,1,0,0,0,0,1,0,0,0,0,0,0,ok,list page,Linux Systemadministrator (m/w/d),
+recruitee,multisafepay,MultiSafepay,https://careers.multisafepay.com/,https://multisafepay.recruitee.com/,12,3,3,0,0,0,3,0,0,3,0,0,3,3,ok,feed,"Partner Development Manager - Italy | Partner Development Manager - Iberia | Fullstack Developer, E-commerce","Estepona, Andalucía, Spain | Madrid, Comunidad de Madrid, Spain"
+greenhouse,wise,,,https://job-boards.greenhouse.io/wise,17,0,0,0,0,0,0,0,0,0,0,0,0,0,ok,feed,,
+greenhouse,coinbase,Coinbase,https://www.coinbase.com/,https://job-boards.greenhouse.io/coinbase,225,87,3,1,2,0,0,0,84,3,0,0,3,2,ok,feed,"IT Support Engineer | Senior Data Scientist, Product  | Senior Software Engineer","Berlin, Germany | London, UK | Remote - UK"
