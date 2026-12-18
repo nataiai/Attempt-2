@@ -28,3 +28,6 @@ Status: `done`, `partly` (with what is left), `next` or blank.
 | 19 | HR tech, edtech and legal tech | mixed; product teams often in English | done (18 Dec) | 93 DE + 110 UK/NL/other (22 already targets) | 47 DE + 50 UK/NL/other added | 148 shown (28 DE, 79 Highlight) | 97 rows (attempt-1, 18 Dec) | `hredu_de.csv`; left out: two job platforms that list other employers' jobs and 8 other sites (product or story links, a parent's or a new owner's pages) |
 | 20 | Proptech, construction tech and smart buildings | mixed | | | | | | |
 | 21 | Telecom, networking and IoT connectivity | mixed; network engineering often in English | | | | | | |
+| 22 | Mobility tech (ride and car sharing, micromobility, EV-charging software, maps and navigation, rail tech) | product teams often in English (added 18 Dec, after the second list) | | | | | | |
+| 23 | Foodtech, agritech and delivery | mixed; delivery platforms hire internationally | | | | | | |
+| 24 | Media, publishing and news tech | mixed; tech units often in English, newsrooms in the local language | | | | | | |
