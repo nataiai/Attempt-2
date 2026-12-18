@@ -1,0 +1,362 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+SUSS MicroTec SE,Garching,DE,wafer bonding and lithography equipment,suss.com,https://career.suss.com/en/jobs,other,career.suss.com,109,49,0,0,added,semi_de
+SCHOTT AG,Mainz,DE,glass and substrates,schott.com,https://join.schott.com/?currentPage=1&pageSize=9&orderBy=datePosted&isDesc=true,other,schott,109,33,22,18,added,semi_de
+Pfeiffer Vacuum GmbH,Asslar,DE,vacuum pumps and systems,pfeiffer-vacuum.com,https://careers.pfeiffer-vacuum.com,own,pfeiffer-vacuum.com,91,31,25,13,added,semi_de
+Mühlbauer Group,Roding,DE,semiconductor backend and ID production equipment,muehlbauer.de,https://muehlbauer.softgarden.io/vacancies,softgarden,muehlbauer,165,28,27,11,added,gaps
+Prodrive Technologies,Eindhoven,NL,electronics and embedded systems,prodrive-technologies.com,https://careers.prodrive-technologies.com/vacancies,own,,54,28,0,28,added,uk_nl
+TTP (The Technology Partnership),Melbourn,GB,"product and technology consultancy (electronics, photonics)",ttp.com,https://www.ttp.com/careers/vacancies,smartrecruiters,TTP1,50,26,0,26,added,gaps
+Cirrus Logic,Edinburgh,GB,audio and mixed-signal chips,cirrus.com,https://www.cirrus.com/careers/opportunities,lever,cirrus,121,25,0,25,added,uk_nl
+Heraeus Holding GmbH,Hanau,DE,materials and sensors,heraeus.com,https://jobs.heraeus.com,own,heraeus.com,149,25,22,11,added,semi_de
+AIXTRON SE,Herzogenrath,DE,MOCVD deposition equipment,aixtron.com,https://www.aixtron.com/de/karriere/stellenangebote,own,aixtron.com,104,24,16,10,added,semi_de
+SPINNER GmbH,Munich,DE,RF components,spinner-group.com,https://spinner-group.com/karriere/,own,,36,24,0,1,added,gaps
+TQ-Systems GmbH,Gmünd,DE,embedded modules and boards,tq-group.com,https://www.tq-group.com/de/unternehmen/karriere/stellenangebote/,own,,92,21,12,1,added,semi_de
+ifm electronic GmbH,Essen,DE,industrial sensors,ifm.com,https://jobs.ifm.com,other,ifm,41,19,8,1,added,semi_de
+Nedap,Groenlo,NL,RFID and electronics,nedap.com,https://www.nedap.com/en/careers/vacancies,own,,29,19,0,19,added,uk_nl
+Renesas Electronics Europe GmbH,Düsseldorf,DE,MCU and SoC design and sales,renesas.com,https://jobs.smartrecruiters.com/RenesasElectronics,smartrecruiters,RenesasElectronics,281,17,0,17,added,semi_de
+Jenoptik AG,Jena,DE,optics and photonics,jenoptik.com,https://careers.jenoptik.com/search/,other,careers.jenoptik.com,70,13,9,3,added,semi_de
+Nearfield Instruments,Duiven,NL,metrology for chip fabs,nearfieldinstruments.com,https://careers.nearfieldinstruments.com/jobs,recruitee,nearfieldinstruments1,54,13,0,13,added,uk_nl
+Riverlane,Cambridge,GB,quantum error-correction hardware and software,riverlane.com,https://www.riverlane.com/jobs/vacancies,greenhouse,riverlane,31,13,0,13,added,uk_nl
+ASM International,Almere,NL,deposition equipment for chip fabs,asm.com,https://www.asm.com/open-vacancies,own,asm.com,128,12,0,12,added,uk_nl
+Oxford Instruments,Abingdon,GB,nanotechnology and quantum tools,oxinst.com,https://jobs.oxinst.com,other,,70,12,3,9,added,uk_nl
+Imagination Technologies,Kings Langley,GB,GPU and AI processor IP (PowerVR),imgtec.com,https://careers.pageuppeople.com/774/cw/en/listing,other,774,20,10,0,10,added,uk_nl
+BE Semiconductor (Besi),Duiven,NL,chip assembly equipment,besi.com,https://www.besi.com/careers/jobs/,own,,33,8,0,3,added,uk_nl
+congatec GmbH,Deggendorf,DE,embedded computer modules,congatec.com,https://jobs.congatec.com/search/?q=,successfactors,congatecag,24,7,0,6,added,semi_de
+Plessey Semiconductors,Plymouth,GB,GaN microLED chips,plessey.com,https://plessey.com/careers/,own,plessey.com,22,7,0,5,added,uk_nl
+Precitec GmbH & Co. KG,Gaggenau,DE,laser processing heads,precitec.de,https://www.precitec.de/de/karriere/stellenangebote/,own,precitec.de,24,7,4,3,added,semi_de
+wenglor sensoric GmbH,Tettnang,DE,photoelectric and 3D sensors,wenglor.com,https://wenglorsensoric.softgarden.io/de/vacancies,softgarden,wenglorsensoric,37,7,0,1,added,photonics_de
+Zuken GmbH,Hamburg,DE,PCB and electronic design software,zuken.com,https://www.zuken.com/en/careers/,own,zuken.com,12,7,1,5,added,semi_de
+Edmund Optics GmbH,Karlsruhe,DE,optics and imaging components,edmundoptics.de,https://careers-edmundoptics.icims.com/jobs/search,other,edmundoptics,14,6,0,6,added,photonics_de
+Physik Instrumente (PI) SE & Co. KG,Karlsruhe,DE,precision motion and piezo positioning,pi.ws,https://www.physikinstrumente.com/en/about/careers/,own,,40,6,6,0,added,photonics_de
+SINGULUS TECHNOLOGIES AG,Kahl am Main,DE,coating and wet-process equipment,singulus.de,https://singulus.career.softgarden.de/,softgarden,singulus,21,6,0,0,added,photonics_de
+X-FAB Silicon Foundries SE,Erfurt,DE,specialty analog and MEMS foundry,xfab.com,https://www.xfab.com/jobs,other,,38,6,0,5,added,semi_de
+HEITEC AG,Erlangen,DE,electronics development and automation,heitec.de,https://www.heitec.de/karriere,own,,31,5,5,0,added,gaps
+IMST GmbH,Kamp-Lintfort,DE,"RF, antenna and IC design house",imst.de,https://www.imst.de/unternehmen/karriere/,own,imst.de,5,5,0,0,added,gaps
+Innosent GmbH,Donaueschingen,DE,radar and ultrasonic automotive sensors,innosent.de,https://www.innosent.de/unternehmen/karriere/stellenangebote-bei-innosent/,own,,17,5,0,0,added,photonics_de
+SCANLAB GmbH,Puchheim,DE,laser beam deflection and scan heads,scanlab.de,https://jobs.scanlab.de/jobportal/scanlab/viewAusschreibungen.html,other,scanlab,19,5,0,0,added,photonics_de
+Trenz Electronic GmbH,Hüllhorst,DE,FPGA modules and board design,trenz-electronic.de,https://www.trenz-electronic.de/Unternehmen/Karriere/,own,trenz-electronic.de,7,5,0,0,added,gaps
+videantis GmbH,Hannover,DE,vision/AI processor IP,videantis.com,https://videantis.com/company#careers,own,videantis.com,8,5,2,5,added,gaps
+Ampleon,Nijmegen,NL,RF power amplifiers,ampleon.com,https://www.ampleon.com/careers.html,own,,10,4,0,4,added,uk_nl
+Dr. Hönle AG,Gilching,DE,UV curing and UV light sources,hoenle.de,https://www.hoenle.com/de/karriere/,own,,8,4,4,0,added,photonics_de
+Dream Chip Technologies GmbH,Garbsen,DE,"ASIC/SoC design house, camera image processing",dreamchip.de,https://dreamchip.de/career,own,dreamchip.de,5,4,0,3,added,gaps
+EnOcean GmbH,Oberhaching,DE,energy-harvesting wireless chips and modules,enocean.com,https://enocean.jobs.personio.com/,personio,enocean.com,8,4,4,4,added,gaps
+Inova Semiconductors GmbH,Munich,DE,video interface chips,inova-semiconductors.de,https://inova-semiconductors.de/careers.html,own,,7,4,4,0,added,photonics_de
+Lasos Lasertechnik GmbH,Jena,DE,laser diodes and modules,lasos.de,https://karriere.lasos.com/de,own,,16,4,4,0,added,semi_de
+PHYTEC Messtechnik GmbH,Mainz,DE,embedded system-on-module design,phytec.de,https://www.phytec.de/unternehmen/karriere/,own,phytec.de,14,4,0,0,added,semi_de
+Plextek,Great Chesterford,GB,"RF, electronics and embedded design",plextek.com,https://www.plextek.com/about-us/careers/,own,plextek.com,5,4,0,4,added,uk_nl
+Salland Engineering,Zwolle,NL,semiconductor test engineering,salland.com,https://careersatsallandengineering.com/,recruitee,sallandengineering,6,4,0,4,added,gaps
+Siltronic AG,Munich,DE,silicon wafers,siltronic.com,https://siltronic.career.softgarden.de/,softgarden,siltronic,28,4,0,0,added,semi_de
+Vanguard Automation GmbH,Karlsruhe,DE,photonic wire bonding equipment,vanguard-automation.com,https://www.vanguard-automation.com/career/,none,,6,4,0,4,added,gaps
+ASPHERICON GmbH,Jena,DE,aspheric lenses and optics,asphericon.com,https://www.asphericon.com/karriere/,own,,11,3,0,0,added,photonics_de
+dresden elektronik ingenieurtechnik gmbh,Dresden,DE,wireless (Zigbee) electronics design,dresden-elektronik.de,https://www.dresden-elektronik.de/karriere.html,own,,7,3,0,0,added,gaps
+Excelitas PCO GmbH,Kelheim,DE,scientific cameras,excelitas.com,https://jobs.excelitas.com/,successfactors,excelitas,110,3,2,2,added,gaps
+FEINMETALL GmbH,Herrenberg,DE,probe cards and test contacts,feinmetall.com,https://www.feinmetall.com/de/unternehmen/karriere,own,,11,3,0,1,added,gaps
+Kappa optronics GmbH,Gleichen,DE,cameras and vision systems,kappa-optronics.com,https://jobs.kappa-optronics.com/eng,own,jobs.kappa-optronics.com,27,3,3,2,added,gaps
+LASER COMPONENTS GmbH,Olching,DE,photodetectors and laser components,lasercomponents.com,https://www.lasercomponents.com/de/unternehmen/jobs-karriere/stellenangebote/,own,lasercomponents.com,15,3,0,0,added,semi_de
+Laserline GmbH,Mülheim an der Donau,DE,high-power diode lasers,laserline.de,https://www.laserline.com/karriere,own,,11,3,3,1,added,photonics_de
+MVTec Software GmbH,Munich,DE,machine vision software,mvtec.com,https://jobs.mvtec.com/job-offers.html,own,jobs.mvtec.com,4,3,3,0,added,photonics_de
+PVA TePla AG,Wettenberg,DE,crystal growth and plasma equipment,pvatepla.com,https://www.pvatepla.com/jobs/eng/,own,pvatepla.com,8,3,3,1,added,semi_de
+RAYLASE GmbH,Wessling,DE,laser scan heads and control,raylase.de,https://www.raylase.de/de/ueber-raylase/karriere/stellenangebote.html,other,raylase,4,3,0,1,added,photonics_de
+ScioSense,Eindhoven,NL,environmental and flow sensor chips,sciosense.com,https://www.sciosense.com/careers,own,,5,3,0,3,added,gaps
+SensoPart Industriesensorik GmbH,Gottenheim,DE,optical sensors and vision sensors,sensopart.com,https://jobs.sensopart.com/en,other,jobs.sensopart.com,9,3,0,3,added,photonics_de
+Technolution,Gouda,NL,embedded control systems,technolution.nl,https://www.technolution.com/career/job/,own,,7,3,0,3,added,uk_nl
+Xaar,Cambridge,GB,inkjet printheads (MEMS),xaar.com,https://www.xaar.com/careers/current-vacancies/,own,xaar.com,8,3,0,3,added,uk_nl
+CML Microsystems plc,Maldon,GB,RF and mixed-signal semiconductors,cmlmicro.com,https://cmlmicro.com/about-us/careers/,own,,2,2,0,2,added,gaps
+Exosens (Photonis Netherlands),Roden,NL,image intensifiers and detectors,exosens.com,https://www.exosens.com/careers/job-offers,own,,2,2,0,2,added,uk_nl
+indie Semiconductor Germany GmbH,Dresden,DE,"automotive chip design (Dresden), radar ICs in Frankfurt (Oder)",indie.inc,https://www.indie.inc/careers/job-opportunities/,greenhouse,indiesemiconductor,25,2,2,2,added,gaps
+Innatera Nanosystems,Rijswijk,NL,neuromorphic microcontrollers,innatera.com,https://www.innatera.com/careers/,ashby,innatera,4,2,0,2,added,gaps
+Instrument Systems GmbH,Munich,DE,light and display measurement,instrumentsystems.com,https://www.instrumentsystems.com/en/careers,own,jobs.instrumentsystems.com,6,2,2,0,added,gaps
+Laser Zentrum Hannover e.V. (LZH),Hannover,DE,laser research,lzh.de,https://www.lzh.de/stellenangebote,own,,4,2,0,1,added,semi_de
+LAYERTEC GmbH,Mellingen,DE,optical coatings for lasers,layertec.de,https://www.layertec.de/de/career/jobs/,own,,14,2,0,0,added,gaps
+Nanoscribe GmbH,Eggenstein-Leopoldshafen,DE,3D micro-lithography systems,nanoscribe.com,https://jobs.nanoscribe.com/en,other,jobs.nanoscribe.com,7,2,0,1,added,semi_de
+SYSGO GmbH,Klein-Winternheim,DE,embedded RTOS (PikeOS),sysgo.com,https://sysgo.softgarden.io/en/vacancies,softgarden,sysgo,7,2,1,1,added,semi_de
+TOPIC Embedded Systems,Best,NL,embedded and FPGA design house,topic.nl,https://www.topic.nl/careers,own,,4,2,0,2,added,gaps
+Vincotech GmbH,Unterhaching,DE,power modules,vincotech.com,https://www.vincotech.com/career/open-positions/,own,,6,2,0,2,added,gaps
+Xsens,Enschede,NL,inertial motion sensors,xsens.com,https://careers.xsens.com/openings,recruitee,xsens,9,2,0,2,added,gaps
+Cambridge Mechatronics,Cambridge,GB,shape-memory-alloy MEMS actuators,cammech.com,https://www.cambridgemechatronics.com/en/careers/,own,cambridgemechatronics.com,4,1,0,1,added,uk_nl
+duagon Germany GmbH,Nuremberg,DE,embedded computers for rail and industry,duagon.com,https://careers.duagon.com/search/,other,careers.duagon.com,2,1,0,1,added,gaps
+emlix GmbH,Göttingen,DE,embedded Linux,emlix.com,https://www.emlix.com/de/unternehmen/career/,own,,5,1,1,0,added,gaps
+GenISys GmbH,Taufkirchen,DE,lithography and e-beam software,genisys-gmbh.com,https://genisys-gmbh.com/career.html,own,genisys-gmbh.com,1,1,0,1,added,gaps
+Hahn-Schickard,Villingen-Schwenningen,DE,MEMS and microsystems research,hahn-schickard.de,https://www.hahn-schickard.de/karriere/,other,hahn-schickard.de,8,1,1,0,added,semi_de
+Micro-Hybrid Electronic GmbH,Hermsdorf,DE,infrared sensors and electronics modules,microhybrid.com,https://www.microhybrid.com/de/karriere,own,,3,1,0,0,added,gaps
+MicroSys Electronics GmbH,Sauerlach,DE,embedded processor modules,microsys.de,https://microsys.de/career/,own,,5,1,0,1,added,gaps
+nanoplus Nanosystems and Technologies GmbH,Gerbrunn,DE,VCSEL laser chips,nanoplus.com,https://nanoplus.com/careers,own,nanoplus.com,1,1,0,0,added,semi_de
+NTS Group,Eindhoven,NL,mechatronic systems for chip equipment makers,nts-group.com,https://www.nts-group.com/en/careers/,own,,26,1,0,0,added,gaps
+Oxford Lasers,Didcot,GB,laser micromachining systems,oxfordlasers.com,https://oxfordlasers.com/careers/,own,,3,1,0,1,added,gaps
+Pragmatic Semiconductor,Cambridge,GB,flexible thin-film chips,pragmaticsemi.com,https://talent.pragmaticsemi.com/,other,,5,1,0,1,added,uk_nl
+Sacher Lasertechnik GmbH,Marburg,DE,tunable external-cavity lasers,sacher-laser.com,https://www.sacher-laser.com/jobs.html,own,,4,1,0,1,added,photonics_de
+Scantinel Photonics GmbH,Ulm,DE,FMCW lidar on photonic chips,scantinel.com,https://scantinel.com/careers/,personio,,2,1,1,1,added,gaps
+Synopsys GmbH,Munich,DE,EDA software,synopsys.com,https://careers.synopsys.com/Germany,other,Germany,13,1,0,1,added,semi_de
+TechnoTeam Bildverarbeitung GmbH,Ilmenau,DE,imaging photometers and colorimeters,technoteam.de,https://www.technoteam.de/main/career/index_eng.html,own,,4,1,0,0,added,gaps
+Vision Components GmbH,Ettlingen,DE,smart cameras and embedded vision,vision-components.com,https://www.vision-components.com/en/jobs/,own,,1,1,0,1,added,photonics_de
+Vistec Electron Beam GmbH,Jena,DE,e-beam lithography systems,vistec-semi.com,https://vistec-semi.com/jobs-career,own,vistec-semi.com,1,1,0,0,added,gaps
+VITRONIC GmbH,Wiesbaden,DE,machine vision systems,vitronic.com,https://www.vitronic.com/de-de/unternehmen/karriere/offene-stellen,own,,2,1,0,0,added,gaps
+3D-Micromac AG,Chemnitz,DE,laser micromachining for semiconductors,3d-micromac.com,https://karriere.3d-micromac.de/direkteinstieg/,other,o941d4c,0,0,0,0,added,gaps
+Active Fiber Systems GmbH,Jena,DE,ultrafast fibre lasers,afs-jena.de,https://www.afs-jena.de/careers/,personio,active-fiber-systems-gmbh.de,7,0,0,0,added,gaps
+Agile Analog,Cambridge,GB,analog IP for SoCs,agileanalog.com,https://www.agileanalog.com/careers/open-roles,teamtailor,unknown (widget key on page; subdomain not identified),1,0,0,0,added,gaps
+Allied Vision Technologies GmbH,Stadtroda,DE,industrial cameras,alliedvision.com,https://www.alliedvision.com/en/career/jobs,own,,0,0,0,0,added,photonics_de
+AMO GmbH,Aachen,DE,nanoelectronics and photonic chip research,amo.de,https://www.amo.de/de/karriere/,own,amo.de,2,0,0,0,added,semi_de
+Analog Devices GmbH,Munich,DE,analog and mixed-signal chips,analog.com,https://www.analog.com/en/about-adi/careers.html,own,,0,0,0,0,added,semi_de
+Anteryon,Eindhoven,NL,optical components and modules,anteryon.com,https://anteryon.com/career/,own,,0,0,0,0,added,gaps
+APE Angewandte Physik & Elektronik GmbH,Berlin,DE,ultrafast laser measurement,ape-berlin.de,https://www.ape-berlin.de/de/stellenangebote/,own,,0,0,0,0,added,gaps
+ASYS Group,Dornstadt,DE,electronics and semiconductor production equipment,asys-group.com,https://www.asys-group.com/en/career/job-board,own,,0,0,0,0,added,gaps
+Balluff GmbH,Neuhausen auf den Fildern,DE,industrial sensors,balluff.com,https://my.balluff.com/en-gb/careers-at-balluff/current-job-openings,own,balluff.com,0,0,0,0,added,semi_de
+Basler AG,Ahrensburg,DE,machine vision cameras,baslerweb.com,https://www.baslerweb.com/de-de/karriere,own,,0,0,0,0,added,photonics_de
+Becker & Hickl GmbH,Berlin,DE,photon-counting electronics,becker-hickl.com,https://www.becker-hickl.com/jobs/,own,,0,0,0,0,added,gaps
+Bosch Sensortec GmbH,Reutlingen,DE,MEMS sensors,bosch-sensortec.com,https://www.bosch-sensortec.com/en/careers/,other,,0,0,0,0,added,semi_de
+CELUS GmbH,Munich,DE,AI electronics/PCB design software,celus.io,https://celus.jobs.personio.de/,personio,celus.de,0,0,0,0,added,gaps
+CiS Forschungsinstitut für Mikrosensorik GmbH,Erfurt,DE,MEMS and sensor research,cismst.de,https://www.cismst.de/en/career/job-offers/,own,,5,0,0,0,added,gaps
+Clas-SiC Wafer Fab,Lochgelly,GB,SiC wafer foundry,clas-sic.com,https://clas-sic.com/careers/,none,,0,0,0,0,added,gaps
+Creonic GmbH,Kaiserslautern,DE,FEC and modem IP cores for FPGA/ASIC,creonic.com,https://creonic.com/jobs,own,creonic.com,0,0,0,0,added,gaps
+DATA MODUL AG,Munich,DE,displays and embedded systems,data-modul.com,https://career.data-modul.com/de,other,data-modul,10,0,0,0,added,gaps
+di-soric GmbH & Co. KG,Urbach,DE,industrial sensors,di-soric.com,https://www.di-soric.com/int-de/Unternehmen/karriere/stellenangebote,own,,4,0,0,0,added,gaps
+Diotec Semiconductor AG,Heitersheim,DE,discrete semiconductors,diotec.com,https://diotec.com/de/jobs.html,own,,1,0,0,0,added,gaps
+Dukosi,Edinburgh,GB,battery-monitoring chips,dukosi.com,https://www.dukosi.com/careers,bamboohr,dukosi,1,0,0,0,added,gaps
+Dynex Semiconductor,Lincoln,GB,power semiconductors,dynexsemi.com,https://careers.dynexsemi.com/,own,dynexsemi.com,2,0,0,0,added,uk_nl
+EdgeWave GmbH,Würselen,DE,solid-state lasers,edge-wave.de,https://edge-wave.de/karriere/,own,,0,0,0,0,added,gaps
+Effect Photonics,Eindhoven,NL,coherent optical transceiver chips,effectphotonics.com,https://effectphotonics.com/careers/,own,,3,0,0,0,added,uk_nl
+Element Six,Harwell,GB,synthetic diamond for semiconductors,e6.com,https://www.e6.com/en/about/careers,other,businessunit=element six,0,0,0,0,added,uk_nl
+Ferroelectric Memory Company GmbH,Dortmund,DE,ferroelectric memory chips (FeRAM),ferroelectric-memory.com,https://www.ferroelectric-memory.com/career/jobs/,own,ferroelectric-memory.com,3,0,0,0,added,semi_de
+FHR Anlagenbau GmbH,Ottendorf-Okrilla,DE,thin-film coating equipment,fhr.biz,https://fhrjobs.softgarden.io/,softgarden,fhrjobs,6,0,0,0,added,gaps
+FormFactor GmbH,Thiendorf,DE,wafer probe stations,formfactor.com,https://formfactor.wd1.myworkdayjobs.com/FFI-Careers,workday,formfactor/wd1/FFI-Careers,0,0,0,0,added,gaps
+FRAMOS GmbH,Taufkirchen,DE,"image sensor modules, embedded vision",framos.com,https://framos.jobs.personio.de/?language=en,personio,framos.de,5,0,0,0,added,gaps
+Freiberger Compound Materials GmbH,Freiberg,DE,compound semiconductor wafers,freiberger.com,https://www.freiberger.com/unternehmen/karriere/bewerbung/offene-stellen/index.html,own,freiberger.com,0,0,0,0,added,semi_de
+Hamamatsu Photonics Deutschland GmbH,Herrsching,DE,photodetectors and light sources,hamamatsu.de,https://hamamatsu-photonics-deutschland-gmbh.jobs.personio.de/,personio,hamamatsu-photonics-deutschland-gmbh.de,2,0,0,0,added,semi_de
+Hellma Materials GmbH,Mülheim an der Ruhr,DE,precision optics and optical glass,hellma.com,https://www.hellma.com/de/karriere-bei-hellma/arbeiten-bei-uns,own,,10,0,0,0,added,photonics_de
+HOLOEYE Photonics AG,Berlin,DE,spatial light modulators,holoeye.com,https://holoeye.com/about-us/careers/,own,,0,0,0,0,added,gaps
+Hübner Photonics (Hübner GmbH & Co. KG),Kassel,DE,lasers (Cobolt line) and photonics,hubner-photonics.com,https://hubner-photonics.com/about-us/careers/,own,,4,0,0,0,added,photonics_de
+IDS Imaging Development Systems GmbH,Obersulm,DE,industrial cameras,ids-imaging.com,https://www.ids-imaging.de/karriere,own,,0,0,0,0,added,photonics_de
+IMMS gGmbH,Ilmenau,DE,microelectronics and mechatronics research,imms.de,https://www.imms.de/karriere/stellenangebote-und-bewerbung.html,own,,2,0,0,0,added,semi_de
+IMS CHIPS (Institut für Mikroelektronik Stuttgart),Stuttgart,DE,microelectronics research and production,ims-chips.de,https://ims-chips.de/karriere/,other,,4,0,0,0,added,gaps
+InnoLas Laser GmbH,Krailling,DE,industrial lasers,innolas-laser.com,https://innolas-laser.com/career/,own,,0,0,0,0,added,gaps
+Laseroptik GmbH,Garbsen,DE,laser optics and coatings,laseroptik.com,https://www.laseroptik.com/en/company/career,own,,2,0,0,0,added,gaps
+LaVision GmbH,Göttingen,DE,laser imaging and flow measurement,lavision.de,https://www.lavision.de/de/careers.php,own,,2,0,0,0,added,photonics_de
+Leibniz-Institut für Kristallzüchtung (IKZ),Berlin,DE,crystal growth research for semiconductors,ikz-berlin.de,https://www.ikz-berlin.de/karriere,own,,4,0,0,0,added,gaps
+Leibniz-Institut für Photonische Technologien (Leibniz IPHT),Jena,DE,photonics research,leibniz-ipht.de,https://www.leibniz-ipht.de/karriere/stellenportal/,other,,2,0,0,0,added,gaps
+Leica Camera AG,Wetzlar,DE,cameras and optics,leica-camera.com,https://leica-camera.com/en-US/company/career,own,,2,0,0,0,added,photonics_de
+Leuze electronic GmbH + Co. KG,Owen,DE,optical sensors,leuze.com,https://www.leuze.com/en-int/career/job-offers,own,leuze.com,0,0,0,0,added,semi_de
+Lumics GmbH,Berlin,DE,laser diodes,lumics.de,https://www.lumics.de/company/careers/,softgarden,berlin-industrial-group,4,0,0,0,added,semi_de
+Micro-Epsilon Messtechnik GmbH,Ortenburg,DE,measurement sensors,micro-epsilon.com,https://micro-epsilon.com/career,own,micro-epsilon.com,0,0,0,0,added,semi_de
+Microchip Technology GmbH,Munich,DE,microcontrollers and embedded chips,microchip.com,https://www.microchip.com/en-us/about/careers/microchip-around-the-world/europe-and-the-middle-east/germany,own,,0,0,0,0,added,photonics_de
+Nanoco Group,Manchester,GB,quantum dot materials,nanocogroup.com,https://www.nanocotechnologies.com/careers/,own,nanocotechnologies.com,0,0,0,0,added,uk_nl
+Omicron-Laserage Laserprodukte GmbH,Rodgau,DE,diode and DPSS lasers,omicron-laser.de,https://www.omicron-laser.de/english/jobangebote.html,own,,0,0,0,0,added,gaps
+Optalysys,Leeds,GB,optical computing,optalysys.com,https://optalysys.com/careers/,own,,1,0,0,0,added,uk_nl
+Optris GmbH,Berlin,DE,infrared thermometers and cameras,optris.com,https://optris.com/company/careers-at-optris/,own,,0,0,0,0,added,photonics_de
+Oxford PV,Oxford,GB,"perovskite solar cells (adjacent, PV)",oxfordpv.com,https://www.oxfordpv.com/career,own,oxfordpv.com,0,0,0,0,added,uk_nl
+Pengutronix e.K.,Hildesheim,DE,embedded Linux and kernel development,pengutronix.de,https://www.pengutronix.de/de/jobs.html,own,,1,0,0,0,added,gaps
+PHIX Photonics Assembly,Enschede,NL,photonic chip packaging,phix.com,https://www.phix.com/careers/,recruitee,phix,5,0,0,0,added,gaps
+Photon Force,Manchester,GB,LED and photonics,photon-force.com,https://www.photon-force.com/careers/vacancies/,own,photon-force.com,0,0,0,0,added,uk_nl
+Picocom,Bristol,GB,5G small-cell baseband chips,picocom.com,https://picocom.com/careers/,own,,0,0,0,0,added,gaps
+PicoQuant GmbH,Berlin,DE,time-resolved photonics instruments and lasers,picoquant.com,https://www.picoquant.com/careers/,own,,0,0,0,0,added,photonics_de
+Plan Optik AG,Elsoff,DE,glass and quartz wafers for MEMS,planoptik.com,https://www.planoptik.com/de/ueber_uns/jobs/,own,,3,0,0,0,added,gaps
+pmd technologies GmbH,Siegen,DE,time-of-flight sensor chips,pmdtec.com,https://pmd-jobs.com/,other,pmd-jobs.com,0,0,0,0,added,semi_de
+Rehm Thermal Systems GmbH,Blaubeuren,DE,reflow and thermal systems for electronics production,rehm-group.com,https://www.rehm-group.com/en/career.html,own,,1,0,0,0,added,gaps
+Rohm Semiconductor GmbH,Munich,DE,power and analog chip sales and design,rohm.com,https://rohm-semiconductor.jobs.personio.de/,personio,rohm-semiconductor.de,2,0,0,0,added,semi_de
+Sagentia,Cambridge,GB,engineering and electronics design,sagentia.com,https://careers.sagentia.com/,own,sagentia.com,0,0,0,0,added,uk_nl
+Sensitec GmbH,Lüneburg,DE,magnetoresistive sensors,sensitec.com,https://www.sensitec.com/karriere/stellenangebote/,own,sensitec.com,0,0,0,0,added,semi_de
+SENTECH Instruments GmbH,Berlin,DE,"plasma etch, deposition and ellipsometry tools",sentech.com,https://sentech.com/careers/,own,sentech.com,2,0,0,0,added,gaps
+Sicoya GmbH,Mainz,DE,photonic chips,sicoya.com,https://sicoya.com/careers/,own,sicoya.com,0,0,0,0,added,semi_de
+Silicon Labs Germany GmbH,Munich,DE,wireless and MCU chip design,silabs.com,https://jobs.silabs.com/,own,,0,0,0,0,added,semi_de
+Sivers Photonics (Glasgow),Glasgow,GB,InP photonic chips,sivers-semiconductors.com,https://www.sivers-semiconductors.com/careers-passion-for-technology/,own,sivers-semiconductors.com,1,0,0,0,added,uk_nl
+Smart Photonics,Eindhoven,NL,InP photonic chips foundry,smartphotonics.nl,https://www.smartphotonics.nl/careers,own,,14,0,0,0,added,uk_nl
+Spectris (Malvern Panalytical),Malvern,GB,X-ray metrology for semiconductors,spectris.com,https://www.spectris.com/about/our-people/,workday,spectris/wd3/Malvern_Panalytical_Careers; spectris/wd3/Spectris_Careers,0,0,0,0,added,uk_nl
+STEMMER IMAGING GmbH,Puchheim,DE,machine vision distribution and integration,stemmer-imaging.com,https://www.stemmer-imaging.com/en/company/career/jobs,own,,0,0,0,0,added,photonics_de
+TDK Electronics GmbH,Munich,DE,passive components and sensors,tdk-electronics.tdk.com,https://www.tdk-electronics.tdk.com/de/189372/karriere/stellenangebote,own,tdk-electronics.tdk.com,1,0,0,0,added,semi_de
+Teledyne e2v,Chelmsford,GB,image sensors and RF devices,teledyne-e2v.com,https://www.teledyne-e2v.com/,other,,0,0,0,0,added,uk_nl
+Teraview,Cambridge,GB,terahertz imaging and test systems,teraview.com,https://teraview.com/careers/,own,teraview.com,0,0,0,0,added,uk_nl
+Texas Instruments Deutschland GmbH,Freising,DE,analog and embedded chips,ti.com,https://careers.ti.com/,own,careers.ti.com,0,0,0,0,added,semi_de
+The Imaging Source Europe GmbH,Bremen,DE,industrial cameras,theimagingsource.com,https://www.theimagingsource.com/en-us/company/career/open/,own,,0,0,0,0,added,gaps
+Ultra Electronics,Greenford,GB,defence electronics,ultra-electronics.com,https://www.cobhamultra.com/careers,own,cobhamultra.com,0,0,0,0,added,uk_nl
+United Monolithic Semiconductors GmbH,Ulm,DE,GaAs/GaN MMIC design and fab,ums-rf.com,https://www.ums-rf.com/careers/,own,,0,0,0,0,added,gaps
+XMOS,Bristol,GB,multicore processors for voice and audio,xmos.com,https://www.xmos.com/workatxmos,own,,0,0,0,0,added,uk_nl
+AIM Infrarot-Module GmbH,Heilbronn,DE,infrared detectors and modules,aim-ir.com,https://www.aim-ir.com/de/jobangebote.html,own,,566,300,0,14,"held back: 300 of 300 shown jobs are on other sites, e.g. https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/junior-bi",gaps
+First Sensor AG,Berlin,DE,photodiode and sensor chips,first-sensor.com,https://careers.te.com/,other,careers.te.com,1474,265,2,60,held back: 1474 jobs listed from an own page: check it is one company,semi_de
+Qualcomm CDMA Technologies GmbH,Munich,DE,wireless chip design,qualcomm.com,https://careers.qualcomm.com/,other,careers.qualcomm.com,2026,199,8,96,held back: 2026 jobs listed from an own page: check it is one company,semi_de
+Fraunhofer IMS,Duisburg,DE,microelectronic circuits and sensors research,ims.fraunhofer.de,https://www.ims.fraunhofer.de/de/Karriere-alt.html,other,,329,166,0,12,held back: 329 jobs listed from an own page: check it is one company,gaps
+Fraunhofer IOF,Jena,DE,optics and precision engineering research,iof.fraunhofer.de,https://www.iof.fraunhofer.de/de/jobs-karriere.html,other,,329,166,0,12,held back: 329 jobs listed from an own page: check it is one company,gaps
+Fraunhofer IZM,Berlin,DE,electronics packaging research,izm.fraunhofer.de,https://www.izm.fraunhofer.de/de/karriere.html,other,,329,166,0,12,held back: 329 jobs listed from an own page: check it is one company,gaps
+Fraunhofer ENAS,Chemnitz,DE,"research institute, microsystems",enas.fraunhofer.de,https://www.enas.fraunhofer.de/en/jobs.html,other,enas.fraunhofer.de,329,165,0,17,held back: 329 jobs listed from an own page: check it is one company,semi_de
+Fraunhofer IAF,Freiburg,DE,"research institute, III-V electronics",iaf.fraunhofer.de,https://www.iaf.fraunhofer.de/en/applicants.html,other,iaf.fraunhofer.de,329,165,0,15,held back: 329 jobs listed from an own page: check it is one company,semi_de
+Fraunhofer IISB,Erlangen,DE,power electronics and semiconductor technology research,iisb.fraunhofer.de,https://www.iisb.fraunhofer.de/de/karriere.html,other,,329,165,0,12,held back: 329 jobs listed from an own page: check it is one company,gaps
+Fraunhofer ISIT,Itzehoe,DE,"research institute, microelectronics",isit.fraunhofer.de,https://www.isit.fraunhofer.de/en/jobs.html,other,isit.fraunhofer.de,329,165,0,17,held back: 329 jobs listed from an own page: check it is one company,semi_de
+STMicroelectronics GmbH,Munich,DE,"MCU and sensor chips, sales and design",st.com,https://stmicroelectronics.eightfold.ai/careers?location=Germany&hl=en,other,stmicroelectronics,375,59,0,40,held back: 375 jobs listed from an own page: check it is one company,semi_de
+Leica Microsystems GmbH,Wetzlar,DE,microscopes and imaging,leica-microsystems.com,https://jobs.danaher.com/global/en/leica-microsystems,other,leica-microsystems,375,44,2,42,held back: 375 jobs listed from an own page: check it is one company,photonics_de
+Analytik Jena GmbH,Jena,DE,spectrometers and analytical instruments,analytik-jena.com,https://www.analytik-jena.com/company/careers/,own,,190,30,22,5,"held back: 30 of 30 shown jobs are on other sites, e.g. https://careers.endress.com/Germany/job/Freiburg-Software-Engineer-Embedded-Syst",photonics_de
+Holst Centre,Eindhoven,NL,flexible electronics and sensor research,holstcentre.com,https://www.holstcentre.com/career/,none,holstcentre,46,19,0,19,"held back: 19 of 19 shown jobs are on other sites, e.g. https://www.tno.nl/en/careers/vacancies/2026/06/senior-systems-engineer-optics-d",gaps
+TRIOPTICS GmbH,Wedel,DE,optical test and measurement systems,trioptics.com,https://www.trioptics.com/career,own,,70,13,9,3,"held back: 13 of 13 shown jobs are on other sites, e.g. https://careers.jenoptik.com/job/Jena-Data-Scientist-%28wmd%29-Th%C3%BCr/1365224",photonics_de
+Edwards Vacuum,Crawley,GB,vacuum pumps for semiconductor fabs,edwardsvacuum.com,https://www.edwardsvacuum.com/en-uk/join-us,other,edwards.jobs,10,5,0,5,"held back: 5 of 5 shown jobs are on other sites, e.g. https://www.atlascopcogroup.com/en/about-us/sweden/student-opportunities-sweden/",uk_nl
+ISRA VISION AG,Darmstadt,DE,surface inspection vision systems,isravision.com,https://www.isravision.com/en-en/careers/jobs,own,,10,5,0,5,"held back: 5 of 5 shown jobs are on other sites, e.g. https://www.atlascopcogroup.com/en/about-us/sweden/student-opportunities-sweden/",photonics_de
+Leybold GmbH,Cologne,DE,vacuum systems for fabs,leybold.com,https://www.leybold.com/en/careers/job-overview,own,leybold.com,10,5,0,5,"held back: 5 of 5 shown jobs are on other sites, e.g. https://www.atlascopcogroup.com/en/about-us/sweden/student-opportunities-sweden/",semi_de
+AMPHOS GmbH,Herzogenrath,DE,high-power ultrafast lasers,amphos.de,https://www.amphos.de/#career,none,,16,2,2,0,"held back: 2 of 2 shown jobs are on other sites, e.g. https://cdn.prod.website-files.com/646237f612bf67f15944d9c9/6ae377f67d1ba42b65e3",gaps
+NXP Semiconductors Germany GmbH,Hamburg,DE,automotive and embedded chip design,nxp.com,https://nxp.myworkdayjobs.com/careers,workday,nxp/careers,2,2,0,2,"held back: 2 of 2 shown jobs are on other sites, e.g. https://www.nxp.com:443/support/support/nxp-engineering-services:SW-SUPPORT",semi_de
+Adtran Networks SE,Munich,DE,optical networking systems,adtran.com,,,,,,,,already in attempt-1,gaps
+Advantest Europe GmbH,Munich,DE,semiconductor test equipment,advantest.com,https://www.advantest.com/careers,none,advantest.com,,,,,blocked,semi_de
+Aegiq,Sheffield,GB,quantum photonic chips,aegiq.com,https://apply.workable.com/aegiq/,workable,aegiq,,,,,ok (workable),uk_nl
+Aion Silicon,Reading,GB,ASIC/SoC design services,aionsilicon.com,,workable,"aion (Workable account found via search, not fetched)",,,,,blocked (workable),gaps
+AMD Dresden design center,Dresden,DE,chip design,amd.com,https://www.amd.com/en/corporate/careers.html,,,,,,,blocked,semi_de
+ams OSRAM Regensburg,Regensburg,DE,optoelectronics and sensors,ams-osram.com,https://careers.ams-osram.com/en,other,,,,,,blocked,semi_de
+Anritsu GmbH,Munich,DE,test and measurement instruments,anritsu.com,https://www.anritsu.com/,none,,,,,,no careers page,photonics_de
+Apple European Silicon Design Center,Munich,DE,"chip design (SoC, RF and power-management chips)",apple.com,,,,,,,,already in attempt-1,gaps
+Applied Materials Germany GmbH,Dresden,DE,semiconductor equipment,appliedmaterials.com,https://www.appliedmaterials.com/de/de/careers.html,none,appliedmaterials.com,,,,,blocked,semi_de
+Arm GmbH,Munich,DE,CPU IP design,arm.com,https://www.arm.com/company/careers,other,experienced-arm,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+ASML Deutschland GmbH (Berlin),Berlin,DE,"lithography systems, Berlin site",asml.com,https://www.asml.com/en/careers/find-your-job,own,asml.com,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+Axelera AI,Eindhoven,NL,AI inference chips,axelera.ai,,,,,,,,already in attempt-1,uk_nl
+Black Semiconductor GmbH,Aachen,DE,graphene photonic chips,black-semiconductor.com,https://jobs.ashbyhq.com/blacksemiconductor,ashby,blacksemiconductor,,,,,already in attempt-1,semi_de
+Blickfeld GmbH,Munich,DE,lidar sensors,blickfeld.com,,,,,,,,already in attempt-1,semi_de
+Blu Wireless,Bristol,GB,mmWave wireless chips and systems,bluwireless.com,,none,,,,,,blocked,gaps
+Boschman Technologies,Duiven,NL,semiconductor packaging equipment,boschman.nl,,recruitee,boschmanadvancedpackagingtechnology,,,,,ok,gaps
+Bright Photonics,Eindhoven,NL,photonic chips for datacentres,brightphotonics.eu,https://brightphotonics.eu/careers,own,,,,,,no careers page,uk_nl
+Bruker Nano GmbH,Berlin,DE,microscopy and spectroscopy instruments,bruker.com,https://www.bruker.com/about-us/careers.html,own,,,,,,already in attempt-1,photonics_de
+BTC Embedded Systems AG,Oldenburg,DE,embedded software tools and services,btc-es.de,https://btc-embedded-systems-ag.jobs.personio.de/,personio,btc-embedded-systems-ag.de,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+Cadence Design Systems GmbH,Munich,DE,EDA software,cadence.com,https://www.cadence.com/en_US/home/company/careers.html,,,,,,,blocked,semi_de
+Cambridge Consultants,Cambridge,GB,electronics and embedded design house,cambridgeconsultants.com,,n/a,,,,,,already in attempt-1,uk_nl
+Cambridge GaN Devices,Cambridge,GB,GaN power ICs,cambridgegandevices.com,https://apply.workable.com/cambridge-gan-devices,workable,cambridge-gan-devices,,,,,ok (workable),uk_nl
+CamGraPhIC,Cambridge,GB,photonic integrated circuits,camgraphic.com,,none,,,,,,no careers page,uk_nl
+Carl Zeiss SMT GmbH,Oberkochen,DE,EUV and lithography optics,zeiss.com,https://www.zeiss.com/corporate/int/careers/job-openings-and-applications.html,own,zeiss.com,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+centrotherm international AG,Blaubeuren,DE,thermal process equipment for semiconductors,centrotherm.world,,none,,,,,,blocked,gaps
+Coherent Deutschland (Rofin),Hamburg,DE,industrial and scientific lasers,coherent.com,,,coherentlasersystems,,,,,already in attempt-1,semi_de
+Delft Circuits,Delft,NL,cryogenic flex cabling for quantum,delftcircuits.com,,none,,,,,,blocked,uk_nl
+Delmic,Delft,NL,electron and light microscopy systems,delmic.com,,own,,,,,,blocked,gaps
+Demcon,Enschede,NL,high-tech systems engineering,demcon.com,,none,,,,,,blocked,uk_nl
+"Diodes Inc. (Zetex, Oldham)",Oldham,GB,discrete semiconductors,diodes.com,https://careers.diodes.com/career-opportunities,own,diodes.com,,,,,blocked,uk_nl
+Docter Optics SE,Neustadt an der Weinstraße,DE,optical lenses and components,docter.de,,none,,,,,,site down,photonics_de
+DR. EBERL MBE-Komponenten GmbH,Weiler,DE,MBE equipment components,mbe-komponenten.de,,none,mbe-komponenten.de,,,,,no careers page,semi_de
+Dr. Johannes Heidenhain GmbH,Traunreut,DE,encoders and measurement sensors,heidenhain.de,https://www.heidenhain.de/karriere/,none,heidenhain.de,,,,,blocked,semi_de
+Edinburgh Instruments,Livingston,GB,spectroscopy instruments,edinst.com,,,,,,,,not looked up,gaps
+Elmos Semiconductor SE,Dortmund,DE,automotive and sensor ASIC design,elmos.com,,,,,,,,already in attempt-1,semi_de
+Endress+Hauser Conducta GmbH,Gerlingen,DE,process sensors and analyzers,endress.com,careers.endress.com,,endresshauser,,,,,already in attempt-1,photonics_de
+EnSilica,Abingdon,GB,ASIC and chip design services,ensilica.com,https://ensilica.bamboohr.com/careers,other,ensilica,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+ESMC (European Semiconductor Manufacturing Company),Dresden,DE,300 mm wafer fab (under construction),tsmc.com,,none,,,,,,already in attempt-1,semi_de
+F&K Delvotec Bondtechnik GmbH,Ottobrunn,DE,wire bonders,fkdelvotec.com,,none,,,,,,already in attempt-1,gaps
+Fabmatics GmbH,Dresden,DE,semiconductor fab automation,fabmatics.com,,none,,,,,,blocked,gaps
+Ferdinand-Braun-Institut (FBH),Berlin,DE,"research institute, laser diodes and microwave chips",fbh-berlin.de,https://www.fbh-berlin.de/karriere,own,fbh-berlin.de,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+ficonTEC Service GmbH,Achim,DE,photonics assembly and test equipment,ficontec.com,https://www.ficontec.com/careers/,other,q6ec77d,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Filtronic,Shipley,GB,RF and microwave components,filtronic.com,https://www.filtronic.com/people/careers/latest-opportunities/,own,filtronic.com,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+FlexEnable,Cambridge,GB,"organic thin-film transistors, flexible electronics",flexenable.com,,none,,,,,,blocked,gaps
+Fractile,Bristol,GB,AI inference chips,fractile.ai,,n/a,,,,,,already in attempt-1,uk_nl
+Fraunhofer EMFT,Munich,DE,"research institute, microsystems",emft.fraunhofer.de,,none,,,,,,already in attempt-1,semi_de
+Fraunhofer HHI,Berlin,DE,"research institute, photonic components",hhi.fraunhofer.de,,none,,,,,,already in attempt-1,semi_de
+Fraunhofer IIS,Erlangen,DE,"research institute, chip and sensor systems",iis.fraunhofer.de,,none,,,,,,already in attempt-1,semi_de
+Fraunhofer ILT,Aachen,DE,"research institute, laser technology",ilt.fraunhofer.de,,none,,,,,,already in attempt-1,semi_de
+Fraunhofer IPMS,Dresden,DE,"research institute, microelectronics",ipms.fraunhofer.de,https://jobs.fraunhofer.de,other,ipms.fraunhofer.de,,,,,blocked,semi_de
+Frencken Europe,Eindhoven,NL,mechatronics for semiconductor equipment,frenckengroup.com,,other,frencken (ADP careers portal seen in search),,,,,blocked,gaps
+GIGAOPTICS GmbH,Konstanz,DE,micro-optics and lens systems,gigaoptics.com,,none,,,,,,no careers page,photonics_de
+GlobalFoundries Dresden Module One LLC & Co. KG,Dresden,DE,300 mm wafer fab,gf.com,,none,,,,,,already in attempt-1,semi_de
+Gooch & Housego,Ilminster,GB,photonics and optical components,goochandhousego.com,https://gandh.com/careers,other,Gooch-Housego-PLC,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Graphcore,Bristol,GB,AI accelerator (IPU) chips,graphcore.ai,,,,,,,,already in attempt-1,uk_nl
+GÖPEL electronic GmbH,Jena,DE,electronics test and inspection systems,goepel.com,,,,,,,,already in attempt-1,gaps
+HBM (Hottinger Brüel & Kjaer GmbH),Darmstadt,DE,measurement sensors and test systems,hbm.com,,none,,,,,,blocked,photonics_de
+Heidelberg Instruments Mikrotechnik GmbH,Heidelberg,DE,maskless lithography systems,heidelberg-instruments.com,https://heidelberg-instruments.jobs.personio.de/,personio,heidelberg-instruments.de,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+Heimann Sensor GmbH,Dresden,DE,thermopile infrared sensors,heimannsensor.com,,none,,,,,,blocked,gaps
+Helmut Fischer GmbH,Sindelfingen,DE,thin-film measurement,helmut-fischer.com,,none,helmut-fischer.com,,,,,no careers page,semi_de
+HENSOLDT AG,Taufkirchen,DE,radar and sensor systems,hensoldt.net,jobs.hensoldt.net,known,hensoldt.net,,,,,already in attempt-1,semi_de
+Hitex GmbH,Karlsruhe,DE,embedded tools and engineering,hitex.com,,,,,,,,already in attempt-1,semi_de
+iC-Haus GmbH,Bodenheim,DE,ASIC design and fab (encoder and laser-driver ICs),ichaus.de,,none,,,,,,no careers page,gaps
+IHP – Leibniz-Institut für innovative Mikroelektronik,Frankfurt (Oder),DE,"research fab (SiGe BiCMOS, photonics)",ihp-microelectronics.com,https://www.ihp-microelectronics.com/career/vacancies,own,,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Infineon Technologies AG,Neubiberg,DE,power and automotive semiconductors,infineon.com,,,,,,,,already in attempt-1,semi_de
+InfraTec GmbH,Dresden,DE,infrared cameras and detectors,infratec.de,,none,,,,,,already in attempt-1,gaps
+Intel Deutschland GmbH,Munich,DE,CPU design and sales,intel.de,https://www.intel.de/content/www/de/de/jobs/jobs-at-intel.html,,,,,,,blocked,semi_de
+IPG Photonics GmbH,Burbach,DE,fiber lasers,ipgphotonics.com,https://www.ipgphotonics.com/company/careers,other,c=2179707,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",photonics_de
+IQE,Cardiff,GB,compound semiconductor epiwafers,iqep.com,https://www.iqep.com/people/current-vacancies/uk-careers/,own,,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+ITEC,Nijmegen,NL,semiconductor assembly and test equipment,itecequipment.com,,own,,,,,,blocked,gaps
+ITK Engineering GmbH,Rietheim-Weilheim,DE,embedded and FPGA design services,itk-engineering.de,https://www.itk-engineering.de/karriere/stellenangebote/,own,itk-engineering.de,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+Keysight Technologies Deutschland GmbH,Böblingen,DE,test and measurement,keysight.com,https://www.keysight.com/careers,none,keysight.com,,,,,blocked,semi_de
+KLA (SPTS Technologies),Newport,GB,plasma etch and deposition equipment,kla.com,,workday,kla/wd1/search,,,,,already in attempt-1,gaps
+Kontron AG,Augsburg,DE,embedded and IoT hardware and software,kontron.com,,,,,,,,no careers page,semi_de
+Kromek,Sedgefield,GB,CZT radiation detector chips,kromek.com,,none,,,,,,blocked,uk_nl
+Lauterbach GmbH,Höhenkirchen-Siegertsbrunn,DE,embedded debug tools,lauterbach.com,,none,,,,,,already in attempt-1,semi_de
+LayTec AG,Berlin,DE,in-situ metrology for semiconductor processes,laytec.de,,none,,,,,,no careers page,gaps
+LIDROTEC GmbH,Bochum,DE,laser wafer dicing equipment,lidrotec.com,https://www.lidrotec.com,none,,,,,,already in attempt-1,gaps
+LightTrans GmbH,Jena,DE,ultrafast lasers and photonics,lighttrans.com,,none,,,,,,no careers page,semi_de
+LIMO GmbH,Dortmund,DE,"laser beam shaping optics, diode laser modules",limo.de,,none,,,,,,no careers page,photonics_de
+LioniX International,Enschede,NL,TriPleX photonic integrated circuits,lionixint.com,,none,,,,,,blocked,uk_nl
+LPKF Laser & Electronics AG,Garbsen,DE,laser micromachining and PCB systems,lpkf.com,https://www.lpkf.com/karriere/,other,unknown,,,,,already in attempt-1,semi_de
+Lumai,Oxford,GB,optical AI compute,lumai.ai,,,,,,,,already in attempt-1,uk_nl
+Lumileds,Eindhoven,NL,LEDs and automotive lighting chips,lumileds.com,https://lumileds.com/company/careers/,other,,,,,,blocked,uk_nl
+Mahr GmbH,Göttingen,DE,precision metrology,mahr.com,,none,,,,,,blocked,photonics_de
+Melexis GmbH,Erfurt,DE,"magnetic and IR sensor ICs, design center",melexis.com,https://join.com/companies/melexis,join,melexis,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+MENLO SYSTEMS GmbH,Martinsried,DE,ultrafast laser frequency combs,menlosystems.com,,,menlosystems,,,,,already in attempt-1,semi_de
+Merck KGaA (electronics),Darmstadt,DE,semiconductor materials,emdgroup.com,https://www.merckgroup.com/en/company/careers.html,none,emdgroup.com,,,,,blocked,semi_de
+MI-Partners,Veldhoven,NL,mechatronics design for chip equipment,mi-partners.nl,,none,,,,,,no careers page,gaps
+Micronit,Enschede,NL,microfluidic and photonic chips,micronit.com,https://www.micronit.com/careers,own,,,,,,no careers page,uk_nl
+Missing Link Electronics GmbH,Neu-Ulm,DE,FPGA design house,missinglinkelectronics.com,https://www.missinglinkelectronics.com/company/jobs/,own,missinglinkelectronics.com,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Multitest GmbH,Rosenheim,DE,chip test handlers,multitest.com,,none,multitest.com,,,,,blocked,semi_de
+MunEDA GmbH,Munich,DE,EDA for analog/custom IC design,muneda.com,,none,,,,,,blocked,gaps
+N.A.T. GmbH,Bonn,DE,MicroTCA embedded systems,nateurope.com,,none,,,,,,no careers page,gaps
+NaMLab gGmbH,Dresden,DE,nanoelectronics research,namlab.com,https://www.namlab.com/career/,own,,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+NanoFocus AG,Oberhausen,DE,optical 3D surface sensors,nanofocus.de,,none,,,,,,no careers page,photonics_de
+Newport Spectra-Physics GmbH,Darmstadt,DE,ultrafast and industrial lasers,newport.com,,none,,,,,,blocked,photonics_de
+Nexperia Germany GmbH,Hamburg,DE,discrete and logic semiconductors,nexperia.com,,,,,,,,already in attempt-1,semi_de
+Nordic Semiconductor GmbH,Munich,DE,wireless SoC design,nordicsemi.com,https://www.nordicsemi.com/About-us/Careers,,,,,,,blocked,semi_de
+Novaled GmbH,Dresden,DE,organic semiconductor (OLED) materials,novaled.com,https://novaled.com/karriere,own,novaled.com,,,,,no careers page,gaps
+Nu Quantum,London,GB,quantum networking hardware,nuquantum.com,https://apply.workable.com/nu-quantum,workable,nu-quantum,,,,,ok (workable),uk_nl
+NVIDIA UK,Bristol,GB,GPU and AI engineering and research,nvidia.com,,n/a,,,,,,already in attempt-1,uk_nl
+Optics11,Amsterdam,NL,fibre-optic sensing,optics11.com,https://optics11.com/career/,own,,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",gaps
+OQmented GmbH,Itzehoe,DE,MEMS laser-scanning mirrors,oqmented.com,,none,,,,,,no careers page,gaps
+Orange Quantum Systems,Delft,NL,quantum systems and components,orangeqs.com,,none,,,,,,blocked,uk_nl
+Oxford Ionics,Oxford,GB,trapped-ion quantum computing,oxionics.com,https://apply.workable.com/oxford-ionics,workable,oxford-ionics,,,,,ok (workable),uk_nl
+Oxford Quantum Circuits,London,GB,superconducting quantum computing,oxfordquantumcircuits.com,https://apply.workable.com/oxford-quantum-circuits-8/,workable,oxford-quantum-circuits-8,,,,,ok (workable),uk_nl
+Paragraf,Cambridge,GB,graphene electronics and sensors,paragraf.com,https://www.paragraf.com/,none,,,,,,no careers page,uk_nl
+Pepperl+Fuchs SE,Mannheim,DE,industrial sensors,pepperl-fuchs.com,https://www.pepperl-fuchs.com/global/en/career-gp25551,own,pepperl-fuchs.com,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+Pickering Interfaces,Clacton-on-Sea,GB,electronic test switching and simulation,pickeringtest.com,https://info.pickeringtest.com/careers/,own,,,,,,blocked,gaps
+planqc GmbH,Garching,DE,neutral-atom quantum computing with lasers,planqc.de,,,planqc,,,,,already in attempt-1,photonics_de
+POLYTEC GmbH,Waldbronn,DE,"laser vibrometry, optical measurement",polytec.com,,none,,,,,,already in attempt-1,photonics_de
+Porotech,Cambridge,GB,GaN microLED displays,porotech.com,,none,,,,,,blocked,gaps
+PRO DESIGN Electronic GmbH,Bruckmühl,DE,FPGA prototyping systems and electronics design,prodesign-europe.com,,none,,,,,,blocked,gaps
+Qblox,Delft,NL,quantum control electronics,qblox.com,,,,,,,,already in attempt-1,uk_nl
+Qioptiq Photonics GmbH & Co. KG,Göttingen,DE,optics and laser optics,qioptiq.com,https://www.excelitas.com/join-our-team,own,,,,,,held back: the same Excelitas job board as excelitas-pco,photonics_de
+Quantum Motion,London,GB,silicon spin-qubit chips,quantummotion.tech,,n/a,,,,,,already in attempt-1,uk_nl
+QuantWare,Leiden,NL,superconducting quantum processor chips,quantware.tech,,,,,,,,already in attempt-1,uk_nl
+QuiX Quantum,Enschede,NL,photonic quantum computing,quixquantum.com,,,,,,,,already in attempt-1,uk_nl
+qutools GmbH,Munich,DE,quantum photonics components,qutools.com,,none,,,,,,already in attempt-1,semi_de
+Racyics GmbH,Dresden,DE,ultra-low-power IP and ASIC design,racyics.com,,none,,,,,,blocked,semi_de
+Radiant Dyes Laser & Accessories GmbH,Wermelskirchen,DE,dye lasers and accessories,radiantdyes.com,,none,,,,,,blocked,photonics_de
+Raith GmbH,Dortmund,DE,e-beam lithography and nanofabrication systems,raith.com,,,,,,,,already in attempt-1,gaps
+Raspberry Pi Holdings plc,Cambridge,GB,single-board computers and RP2 microcontroller chips,raspberrypi.com,https://www.raspberrypi.com/jobs/,workable,raspberrypi,,,,,ok (workable),gaps
+Renishaw,Wotton-under-Edge,GB,metrology and precision measurement,renishaw.com,https://www.renishaw.com/,own,,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Robert Bosch GmbH (semiconductor),Reutlingen,DE,MEMS and chip fab,bosch.com,,,,,,,,already in attempt-1,semi_de
+Rockley Photonics,Oxford,GB,silicon photonics sensors,rockleyphotonics.com,,none,,,,,,closed,uk_nl
+Rohde & Schwarz GmbH & Co. KG,Munich,DE,RF test and measurement,rohde-schwarz.com,rohde-schwarz.com,known,rohde-schwarz.com,,,,,already in attempt-1,semi_de
+Rosenberger Hochfrequenztechnik GmbH,Fridolfing,DE,RF connectors and modules,rosenberger.com,rosenberger.com,known,rosenberger.com,,,,,already in attempt-1,semi_de
+Salience Labs,Oxford,GB,photonic computing,salience-labs.com,https://www.salience-labs.com/,none,,,,,,no careers page,uk_nl
+Schneider Kreuznach (Schneider Optics),Bad Kreuznach,DE,lenses for industry and cameras,schneideroptics.com,,none,,,,,,site down,photonics_de
+Semiconductor Catapult,Newport,GB,compound semiconductor applications centre,csa.catapult.org.uk,https://sc.catapult.org.uk/careers/vacancies/,other,job-listing.occupop.com (embedded listing),,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Semikron Danfoss GmbH,Nuremberg,DE,power semiconductor modules,semikron-danfoss.com,https://jobs.danfoss.com/Semikron-Danfoss,other,Semikron-Danfoss,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+SEMRON GmbH,Dresden,DE,analog in-memory AI chips,semron.com,https://semron.jobs.personio.de/,personio,semron.de,,,,,already in attempt-1,semi_de
+Sensor Instruments GmbH,Schwerin,DE,optical and mechanical sensor systems,sensor-instruments.de,,none,,,,,,no careers page,photonics_de
+Sensry GmbH,Dresden,DE,chip-based multi-sensor platforms,sensry.net,,none,,,,,,no careers page,gaps
+SICK AG,Waldkirch,DE,sensors and vision,sick.com,jobs.sick.com,known,sick.com,,,,,already in attempt-1,semi_de
+SiCrystal GmbH,Nuremberg,DE,SiC substrates,sicrystal.de,https://sicrystal.dvinci-easy.com/de/jobs,dvinci,sicrystal,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Siemens EDA GmbH (Mentor),Munich,DE,EDA software,sw.siemens.com,https://sw.siemens.com/en-US/careers/,own,jobs.sw.siemens.com,,,,,already in attempt-1,semi_de
+SILL Optics GmbH & Co. KG,Wendelstein,DE,lenses and optical components,sill-optics.com,,none,,,,,,site down,photonics_de
+Sioux Technologies,Eindhoven,NL,high-tech engineering for semiconductor equipment,sioux.eu,https://vacancy.sioux.eu/,own,,,,,,blocked,uk_nl
+SmarAct GmbH,Oldenburg,DE,nanopositioning and metrology,smaract.com,https://www.smaract.com,none,,,,,,already in attempt-1,gaps
+smartmicro (s.m.s smart microwave sensors GmbH),Braunschweig,DE,radar sensors,smartmicro.com,,none,,,,,,already in attempt-1,gaps
+SmartRay GmbH,Wangen im Allgäu,DE,3D optical inspection systems,smartray.com,https://www.smartray.com/careers/,none,,,,,,blocked,photonics_de
+Socionext Europe GmbH,Langen,DE,"custom SoC design (automotive), design centre in Munich",socionext.com,,none,,,,,,blocked,gaps
+Sparxity,Dresden,DE,sparse/neuromorphic AI compute hardware,sparxity.ai,,,,,,,,already in attempt-1,gaps
+Spectro Analytical Instruments GmbH,Kleve,DE,optical emission spectrometers,spectro.com,,none,,,,,,blocked,photonics_de
+Swissbit Germany AG,Berlin,DE,"flash storage, memory controllers and security chips",swissbit.com,,,,,,,,already in attempt-1,gaps
+TASKING Germany GmbH,Munich,DE,embedded compilers and debug tools,tasking.com,,none,,,,,,blocked,gaps
+TDK-Micronas GmbH,Freiburg,DE,Hall-effect sensor ICs,micronas.com,,none,,,,,,blocked,semi_de
+Teledyne DALSA,Eindhoven,NL,image sensors,teledynedalsa.com,https://www.teledynedalsa.com/en/company/dalsa-careers/,workday,flir/wd1/flircareers,,,,,already in attempt-1,uk_nl
+Telit Cinterion Deutschland GmbH,Munich,DE,cellular IoT modules,telit.com,https://www.telit.com/about/careers/,other,TELIT-IOT-PLATFORMS-LLC,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Tensordyne,Munich,DE,AI inference chips,tensordyne.ai,,,,,,,,already in attempt-1,gaps
+Thermo Fisher Scientific Eindhoven (ex-FEI),Eindhoven,NL,electron microscopes for semiconductor failure analysis,thermofisher.com,https://jobs.thermofisher.com/global/en,other,thermofisher,,,,,already in attempt-1,uk_nl
+Thorlabs GmbH,Dachau,DE,photonics components,thorlabs.com,,none,,,,,,blocked,semi_de
+Tokyo Electron Europe (Dresden),Dresden,DE,semiconductor equipment engineering and service,tel.com,,none,,,,,,already in attempt-1,gaps
+TOPTICA Photonics AG,Gräfelfing,DE,laser systems,toptica.com,,,topticaphotonics,,,,,already in attempt-1,semi_de
+Toshiba Electronics Europe GmbH,Düsseldorf,DE,discrete and power semiconductors,toshiba-electronics.com,https://toshiba.semicon-storage.com/eu/company/tee,none,,,,,,no careers page,semi_de
+TRUMPF SE + Co. KG,Ditzingen,DE,industrial lasers,trumpf.com,https://trumpf.wd3.myworkdayjobs.com/de-DE/TRUMPF_Graduates_and_Professionals,workday,trumpf/wd3/TRUMPF_Graduates_and_Professionals,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+TT Electronics plc,Woking,GB,"sensors, power and electronic components",ttelectronics.com,https://www.ttelectronics.com/careers/,other,"global-portal-ttelectronics (iCIMS, unconfirmed account)",,,,,blocked,gaps
+TURCK Holding GmbH,Mülheim an der Ruhr,DE,industrial sensors and I/O,turck.de,,none,,,,,,blocked,photonics_de
+Ubitium GmbH,Düsseldorf,DE,RISC-V universal processor,ubitium.com,https://www.ubitium.com,none,,,,,,already in attempt-1,gaps
+Universal Quantum,Guildford,GB,quantum computing hardware,universalquantum.com,,none,,,,,,blocked,uk_nl
+VDL ETG,Eindhoven,NL,electronics and mechatronics manufacturing,vdletg.com,https://www.vdletg.com/en/careers,other,,,,,,blocked,uk_nl
+Vertilas GmbH,Garching,DE,ultrafast laser and photonic components,vertilas.com,,none,,,,,,no careers page,semi_de
+Viscom SE,Hannover,DE,optical and X-ray inspection for electronics,viscom.com,,,,,,,,already in attempt-1,gaps
+Vishay Semiconductor GmbH,Heilbronn,DE,discrete semiconductors and optoelectronics,vishay.com,https://jobs.vishay.com/,other,,,,,,blocked,semi_de
+VON ARDENNE GmbH,Dresden,DE,vacuum coating equipment,vonardenne.com,,,,,,,,already in attempt-1,gaps
+Wacker Chemie AG,Munich,DE,polysilicon and specialty chemicals,wacker.com,https://career5.successfactors.eu/career?career_company=wackerchem,successfactors,wackerchem,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",semi_de
+WIKA Alexander Wiegand SE & Co. KG,Klingenberg,DE,pressure and temperature sensors,wika.de,https://www.wika.com/de-de/karriere.WIKA,own,,,,,,blocked,photonics_de
+Würth Elektronik eiSos GmbH,Waldenburg,DE,electronic components,we-online.com,jobs.we-online.com,known,we-online.com,,,,,already in attempt-1,semi_de
+XIMEA GmbH,Münster,DE,industrial and scientific cameras,ximea.com,,none,,,,,,ok,gaps
