@@ -36,7 +36,6 @@ BBC,London,GB,"public broadcaster and streaming (iPlayer, Sounds)",bbc.co.uk,htt
 castLabs,Berlin,DE,video DRM and delivery for streaming,castlabs.com,https://jobs.castlabs.com/,teamtailor,jobs.castlabs.com,2,1,0,1,added,media_streaming
 Cinesite,London,GB,VFX and post-production,cinesite.com,https://cinesite.com/careers/,own,cinesite.com,3,1,0,1,added,uk_nl
 Cornelsen,Berlin,DE,educational publisher and digital learning,cornelsen.de,https://cornelsen-portal.rexx-systems.com/de,other,cornelsen-portal,10,1,1,0,added,media_streaming
-Dice,London,GB,ticketing app for live music,dice.fm,https://boards-api.greenhouse.io/v1/boards/dicefm-careers/jobs,greenhouse,v1,10,1,0,1,added,uk_nl
 Disguise,London,GB,media servers and virtual-production software,disguise.one,https://job-boards.eu.greenhouse.io/disguisetechnologiesltd,greenhouse,disguisetechnologiesltd,5,1,0,1,added,gaps
 DNEG,London,GB,VFX and animation,dneg.com,https://jobs.jobvite.com/double-negative-visual-effects/jobs,other,double-negative-visual-effects,33,1,0,1,added,uk_nl
 DuMont Mediengruppe,Cologne,DE,"media group (Kölner Stadt-Anzeiger, Bundesanzeiger Verlag, MARMIND)",dumont.de,https://dumont.de/careers/,other,reguvis,10,1,1,0,added,gaps
@@ -160,6 +159,7 @@ DC Thomson,Dundee,GB,media and publishing group with digital and tech teams,dcth
 De Gruyter,Berlin,DE,academic publishing and digital platform,degruyter.com,,,,,,,,not looked up,media_streaming
 DER SPIEGEL,Hamburg,DE,news publisher,spiegel.de,,none,,,,,,no careers page,media_streaming
 Deutsche Welle,Bonn,DE,international public broadcaster and streaming,dw.com,https://www.dw.com/,none,,,,,,no careers page,media_streaming
+Dice,London,GB,ticketing app for live music,dice.fm,https://boards-api.greenhouse.io/v1/boards/dicefm-careers/jobs,greenhouse,v1,,,,,held back: already added with the e-commerce search (the dice row),uk_nl
 Ditto Music,Liverpool,GB,music distribution for artists,dittomusic.com,,none,,,,,,no careers page,uk_nl
 dpa Deutsche Presse-Agentur,Hamburg,DE,news agency with in-house product and IT units,dpa.com,,none,,,,,,already in attempt-1,gaps
 DPG Media,Amsterdam,NL,"media group (publishing, broadcasting, ad-tech)",dpgmedia.com,https://www.dpgmedia.nl/werkenbij,greenhouse,,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
