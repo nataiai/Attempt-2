@@ -1,0 +1,115 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+Plath,Hamburg,DE,naval navigation and marine instruments,plath.de,https://career.plathgroup.com/freie-stellen,softgarden,careerplathgroup,75,24,24,1,added,def_de
+blackned,Berlin,DE,cyber and defence software,blackned.de,https://jobs.blackned.de/de,other,blackned,32,20,13,3,added,def_de
+WORK Microwave,Holzkirchen,DE,"RF/microwave modules, signal processing and satcom for defence",work-microwave.com,https://work-microwave.com/karriere/,own,work-microwave.com,24,15,13,7,added,gaps
+Smiths Detection,Watford,GB,threat detection and security screening,smithsdetection.com,https://www.smithsdetection.com/careers/job-search-results/,own,smithsdetection.com,99,14,1,11,added,uk_nl
+L3Harris UK,Basingstoke,GB,communications and sensing systems,l3harris.com,https://careers.l3harris.com/en/location/united-kingdom-jobs/4832/2635167/2,own,,19,13,0,13,added,uk_nl
+General Dynamics UK,Bristol,GB,"defence vehicles, munitions, IT services",gd.com,https://careers.smartrecruiters.com/GDMSI/career-page-uk,smartrecruiters,GDMSI,64,12,0,12,added,uk_nl
+BMT Defence Services,London,GB,defence naval engineering and software,bmt.org,https://www.bmt.org/careers/vacancies/,own,bmt.org,24,9,0,9,added,uk_nl
+INLEAP Photonics,Hannover,DE,laser counter-drone systems,inleap-photonics.com,https://inleap-photonics.com/career/,own,inleap-photonics.com,21,7,7,3,added,gaps
+Securiton Deutschland,Berlin,DE,intrusion detection and fire alarm systems,securiton.de,https://karriere.securiton.de/stellenmarkt.html,own,,44,7,0,0,added,def_de
+Dallmeier electronic,Regensburg,DE,"video security systems for cities, airports and critical infrastructure (own R&D)",dallmeier.com,https://www.dallmeier.com/de/ueber-uns/karriere,own,dallmeier.com,18,6,0,2,added,gaps
+Reiser Simulation and Training,Berg (near Munich),DE,military and civil helicopter flight simulators and training devices,reiser-st.com,https://reiser-st.com/de/karriere/,own,reiser-st.com,12,6,4,1,added,gaps
+Hadean,London,GB,simulation and digital twin platform for defence,hadean.com,https://hadean.teamtailor.com/jobs,teamtailor,hadean,6,4,0,4,added,uk_nl
+Skyral,London,GB,simulation and synthetic-environment software for defence,skyral.com,https://www.skyral.com/join-us/,lever,skyralio,5,4,0,4,added,gaps
+Twentyfour Industries,Munich,DE,mass-produced military quadcopter drones,twentyfour.industries,https://twentyfour-industries.jobs.personio.com,personio,twentyfour-industries.com,13,4,4,1,added,gaps
+Sepura,Cambridge,GB,TETRA radios for public safety and defence,sepura.com,https://clientapps.jobadder.com/76722/sepura,other,76722/sepura,4,3,0,3,added,uk_nl
+BAE Systems,London,GB,"defence prime: air, land, maritime, electronics",baesystems.com,https://jobsearch.baesystems.com/,own,,10,2,0,2,added,uk_nl
+F24,Munich,DE,alerting and crisis-management SaaS (FACT24) for organisations and authorities,f24.com,https://f24.com/en/career/f24-vacancies/,personio,f24.de,4,2,1,2,added,gaps
+Germandrones,Berlin,DE,VTOL reconnaissance drones (Songbird),germandrones.com,https://germandrones.com/de/,own,germandrones.com,1,1,0,0,added,gaps
+Nedinsco,Venlo,NL,optical and precision systems for defence,nedinsco.nl,https://www.nedinsco.nl/werken-bij/,own,nedinsco.nl,5,1,0,0,added,uk_nl
+Blighter Surveillance Systems,Chelmsford,GB,radar for perimeter and airspace surveillance,blighter.com,https://blighter.com/current-vacancies/,own,blighter.com,1,0,0,0,added,uk_nl
+Chemring Group,Farnborough,GB,"countermeasures, energetics, sensors",chemring.com,https://www.chemring.com/careers/chemring-group,own,,0,0,0,0,added,uk_nl
+ELAC SONAR,Kiel,DE,naval sonar and hydroacoustic systems,elac-sonar.de,https://elac-sonar.de/career/alle-stellen,own,elac-sonar.de,0,0,0,0,added,gaps
+MOBOTIX,Langmeil,DE,video security cameras and analytics software,mobotix.com,https://www.mobotix.com/de/unternehmen/jobs-karriere/jobs,own,mobotix.com,6,0,0,0,added,gaps
+Roke,Romsey,GB,electronic warfare and sensing research and engineering,roke.co.uk,https://www.roke.co.uk/careers/current-roles/,own,,0,0,0,0,added,uk_nl
+Szenaris,Munich,DE,defence simulation and training software,szenaris.com,https://www.szenaris.com/karriere/,own,,0,0,0,0,added,def_de
+Thruvision,Guildford,GB,passive terahertz security screening,thruvision.com,https://www.thruvision.com/careers,own,thruvision.com,0,0,0,0,added,uk_nl
+Adarga,London,GB,defence and intelligence AI software,adarga.ai,,,,,,,,already in attempt-1,uk_nl
+AIM Infrarot-Module,Heilbronn,DE,infrared detectors and thermal imaging modules for defence,aim-ir.com,https://www.aim-ir.com/de/jobangebote.html,own,diehl.com (stellenboerse),,,,,"held back: reads Diehl's board, already read as diehl",gaps
+Airbus Defence and Space,Ottobrunn,DE,"military aircraft, satellites, defence electronics",airbus.com,,,,,,,,already in attempt-1,def_de
+Alpine Eagle,Munich,DE,counter-drone systems,alpine-eagle.com,,,,,,,,already in attempt-1,def_de
+Anduril UK,London,GB,autonomous systems and defence software,anduril.com,https://job-boards.greenhouse.io/andurilindustries,greenhouse,andurilindustries,2639,13,,,added,uk_nl
+Anschütz,Kiel,DE,"naval navigation, integrated bridge and combat-system integration",anschuetz.com,,,,,,,,already in attempt-1,gaps
+Arqit,London,GB,quantum-safe encryption software,arqit.uk,,,,,,,,already in attempt-1,uk_nl
+ARX Robotics,Munich,DE,unmanned ground vehicles (GEREON),arx-robotics.com,,,,,,,,already in attempt-1,def_de
+ATIS systems,Bad Homburg,DE,"lawful interception, forensics and investigation analytics for police and security agencies",atis-systems.com,,none,atis-systems.com,,,,,already in attempt-1,gaps
+Auterion,Munich,DE,drone autonomy OS and strike/interceptor drone kits,auterion.com,,none,auterion.com,,,,,already in attempt-1,gaps
+Avilus,Ismaning,DE,"heavy-lift evacuation, logistics and reconnaissance drones",avilus.com,,none,avilus.com,,,,,already in attempt-1,gaps
+Avular,Delft,NL,robotics platforms for defence and industry,avular.com,,,,,,,,already in attempt-1,uk_nl
+AWE Nuclear Security Technologies,Aldermaston,GB,"nuclear security science with large HPC, software and electronics teams",awe.co.uk,https://www.awe.co.uk/careers/,workday,awepeople/wd3/External_Careers,,,,,blocked,gaps
+Babcock International,London,GB,"naval engineering, defence support, nuclear",babcockinternational.com,,,,,,,,already in attempt-1,uk_nl
+Boeing Defence UK,Farnborough,GB,defence aircraft and systems,boeing.com,https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS,workday,boeing/wd1/EXTERNAL_CAREERS,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",uk_nl
+Bundesdruckerei,Berlin,DE,"secure ID, cyber security and government digital services",bundesdruckerei.de,,,,,,,,already in attempt-1,def_de
+BWI,Munich,DE,IT provider for the Bundeswehr,bwi.de,,,,,,,,already in attempt-1,def_de
+CAE UK,Crawley,GB,simulation and training systems,cae.com,,own,,,,,,blocked,uk_nl
+Cambridge Aerospace,Cambridge,GB,radar-guided low-cost interceptors (Skyhammer),cambridgeaerospace.com,https://www.cambridgeaerospace.com/careers,own,cambridgeaerospace.com,,,,,blocked,gaps
+Cohort plc,Wimborne,GB,defence electronics and communications,cohortplc.com,https://www.cohortplc.com/careers,own,,,,,,blocked,uk_nl
+Cubic Defence UK,Farnborough,GB,"training, simulation and defence systems",cubic.com,https://cubic.com/careers,own,,,,,,blocked,uk_nl
+Damen Naval,Den Helder,NL,naval ship design and build,damen.com,https://damen.wd3.myworkdayjobs.com/Damen_Careers,workday,damen/wd3/Damen_Careers,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",uk_nl
+Dedrone,Munich,DE,counter-drone detection,dedrone.com,,,,,,,,already in attempt-1,def_de
+Delft Dynamics,Delft,NL,counter-drone and defence systems,delftdynamics.com,https://www.delftdynamics.com/careers,,,,,,,blocked,uk_nl
+Dermalog,Hamburg,DE,biometric identification and public-safety systems,dermalog.com,,,,,,,,already in attempt-1,def_de
+Destinus,Valkenburg,NL,"long-range strike drones, cruise missiles and propulsion",destinus.com,https://www.destinus.com/careers,workable,destinusgroup,,,,,blocked (workable),gaps
+Diehl Defence,Überlingen,DE,"missiles, munitions, air defence",diehl.com,,,,,,,,already in attempt-1,def_de
+Dräger,Lübeck,DE,breathing apparatus and safety technology for emergency services,draeger.com,https://www.draeger.com/de_de/career,own,,,,,,blocked,def_de
+Elbit Systems Deutschland,Ulm,DE,"military radios, C4I, EW and cyber systems",elbitsystems-de.com,https://www.elbitsystems-de.com/karriere/,,,,,,,blocked,gaps
+Elbit Systems UK,Bristol,GB,defence electronics and UAV systems,elbitsystems.com,https://www.elbitsystems.com/careers,,,,,,,blocked,uk_nl
+ESG Elektroniksystem- und Logistik,Munich,DE,defence IT and electronics engineering services,esg.de,https://jobs.hensoldt.net/,own,jobs.hensoldt.net,,,,,"held back: reads HENSOLDT's board, already read as hensoldt",def_de
+Fox-IT,Delft,NL,cyber security and forensics,fox-it.com,,,,,,,,already in attempt-1,uk_nl
+Frazer-Nash Consultancy,Bristol,GB,defence engineering and consultancy,fnc.co.uk,https://apply.workable.com/frazer-nash/,workable,frazer-nash,,,,,ok (workable),uk_nl
+Frequentis Deutschland,Berlin,DE,air traffic and public-safety communication systems,frequentis.com,https://jobs.frequentis.com/karriere,own,,36,22,,,added,def_de
+GDELS (General Dynamics European Land Systems),Munich,DE,armoured vehicles,gdels.com,,none,,,,,,blocked,def_de
+General Atomics AeroTec Systems,Oberpfaffenhofen (Weßling),DE,"special-mission aircraft and UAS integration, avionics",ga-ats.com,,,,,,,,already in attempt-1,gaps
+genua,Kirchheim bei München,DE,network security and defence-grade cyber security,genua.de,https://jobs.genua.de/,own,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",def_de
+GKN Aerospace,Bristol,GB,aerostructures and defence engineering,gknaerospace.com,https://www.gknaerospace.com/careers/,,,,,,,blocked,uk_nl
+Helsing,Munich,DE,"AI defence software, autonomous drones, underwater systems",helsing.ai,,,,,,,,already in attempt-1,def_de
+Hensoldt,Taufkirchen,DE,"radar, sensors, electronic warfare, optronics",hensoldt.net,,,,,,,,already in attempt-1,def_de
+HMF Smart Solutions,Bad Münder,DE,mission-critical radio (TETRA/DMR) for public-safety agencies,hmf-smart-solutions.de,https://hmf-smart-solutions.de/jobs-2/,personio,hmf.com,,,,,already in attempt-1,gaps
+Hypersonica,Weßling,DE,"hypersonic strike systems (avionics, GNC, flight software)",hypersonica.com,,none,hypersonica.com,,,,,already in attempt-1,gaps
+IABG,Ottobrunn,DE,"test, simulation and defence engineering services",iabg.de,https://www.iabg.de/karriere,other,jobboerse.iabg.de,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",def_de
+Kappa optronics,Gleichen,DE,rugged camera and vision systems for military vehicles and aircraft,kappa-optronics.com,,none,kappa-optronics.com,,,,,already in attempt-1,gaps
+KEENFINITY Group,Munich,DE,"video, access, intrusion and public-address security products",keenfinity-group.com,,,,,,,,already in attempt-1,gaps
+KNDS Deutschland,Munich,DE,armoured vehicles and defence systems,knds.com,,,,,,,,already in attempt-1,def_de
+Kromek,Sedgefield,GB,radiation detection for security,kromek.com,https://www.kromek.com/careers,,,,,,,blocked,uk_nl
+Leidos UK,London,GB,defence and security IT services,leidos.com,,,,,,,,already in attempt-1,uk_nl
+Leonardo Germany,Neuherbrg (Oberpfaffenhofen area near Munich),DE,"helicopters, electronics, cyber and defence systems",leonardo.com,,,,,,,,already in attempt-1,def_de
+Leonardo UK,Yeovil,GB,"defence electronics (radar, EW), helicopters, secure comms",uk.leonardo.com,https://uk.leonardo.com,workday,leonardocompany/wd3/leonardocareersite,,,,,already in attempt-1,gaps
+Lockheed Martin UK,Ampthill,GB,"defence systems, missiles, software",lockheedmartin.com,https://www.lockheedmartin.com/en-gb/careers.html,own,,,,,,blocked,uk_nl
+Marshall Aerospace,Cambridge,GB,"military aircraft engineering, modification and support",marshallgroup.com,https://marshalladg.com/en/careers,workday,marshall/wd103/Marshall_Group,,,,,blocked,gaps
+MBDA Deutschland,Schrobenhausen,DE,missiles and missile systems,mbda-systems.com,https://www.mbda-careers.de/,workday,mbda/wd3/MBDA-DE,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",def_de
+Motorola Solutions Germany,Hamburg,DE,public-safety radio and communications,motorolasolutions.com,https://motorolasolutions.wd5.myworkdayjobs.com/Careers,workday,motorolasolutions/wd5/Careers,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",def_de
+MTU Aero Engines,Munich,DE,"aero engines, including military",mtu.de,,,,,,,,already in attempt-1,def_de
+Mynaric,Gilching,DE,laser communication terminals for satellites,mynaric.com,,,,,,,,already in attempt-1,def_de
+Northrop Grumman LITEF,Freiburg im Breisgau,DE,inertial navigation systems (fibre-optic and MEMS gyros) for defence and aerospace,litef.de,https://www.litef.de/karriere/stellenmarkt/,umantis,5555,,,,,blocked,gaps
+Northrop Grumman UK,London,GB,defence electronics and mission systems,northropgrumman.com,https://northropgrumman.com/careers/job-search-united-kingdom,own,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",uk_nl
+OHB,Bremen,DE,"satellites and space systems, defence-related",ohb.de,https://www.ohb.de/karriere,other,career-ohb,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",def_de
+Palantir Technologies UK,London,GB,defence and government data software,palantir.com,,,,,,,,already in attempt-1,uk_nl
+Plextek,Great Chesterford,GB,"defence electronics, RF and sensor engineering",plextek.com,,,,,,,,already in attempt-1,uk_nl
+Project Q,Munich,DE,defence integration and command-and-control software (HYDRIS),project-q.ai,,none,project-q.ai,,,,,already in attempt-1,gaps
+QinetiQ,Farnborough,GB,"defence test, evaluation and engineering services",qinetiq.com,,,,,,,,already in attempt-1,uk_nl
+Quantum Systems,Gilching,DE,reconnaissance and military drones,quantum-systems.com,,,,,,,,already in attempt-1,def_de
+Rafael UK,London,GB,UK subsidiary of Israeli defence developer,rafael.co.il,,none,,,,,,no careers page,uk_nl
+Raytheon UK,Harlow,GB,"missiles, radars, defence systems",rtx.com,,,,,,,,already in attempt-1,uk_nl
+"Rheinmetall (Electronics, Technical Publications, Mission Master)",Düsseldorf,DE,"defence electronics, vehicles, munitions, technical documentation",rheinmetall.com,,,,,,,,already in attempt-1,def_de
+Rheinmetall BAE Systems Land (RBSL),Telford,GB,armoured vehicles incl. vehicle electronics and systems integration,rbsl.com,https://www.rbsl.com/careers/vacancies,own,rbsl.com,,,,,blocked,gaps
+Robin Radar Systems,Bleiswijk,NL,radar for drone detection,robinradar.com,,,,,,,,already in attempt-1,uk_nl
+Rohde & Schwarz,Munich,DE,"radio, communications, test and measurement, EW",rohde-schwarz.com,,,,,,,,already in attempt-1,def_de
+Saab Germany,Berlin,DE,defence electronics and sensors (German presence),saab.com,https://www.saab.com/career/job-opportunities,own,,285,139,,,added,def_de
+secunet,Essen,DE,cyber security for government and defence,secunet.com,,,,,,,,already in attempt-1,def_de
+SeeByte,Edinburgh,GB,autonomous underwater software,seebyte.com,,,,,,,,already in attempt-1,uk_nl
+Sonardyne,Yateley,GB,underwater acoustics and navigation,sonardyne.com,https://www.sonardyne.com/careers/,,,,,,,no careers page,uk_nl
+Spleenlab,Saalburg-Ebersdorf,DE,AI autonomy and GPS-denied navigation software for drones,spleenlab.ai,,none,spleenlab.ai,,,,,already in attempt-1,gaps
+STARK Defence,Berlin,DE,loitering munitions and unmanned systems,stark.de,,,,,,,,already in attempt-1,def_de
+steep,Bonn,DE,IT and C4 systems integration and technical services for the Bundeswehr,steep.de,,,,,,,,already in attempt-1,gaps
+Systematic UK,Bristol,GB,defence and government software,systematic.com,,none,,,,,,no careers page,uk_nl
+Tekever UK,Bristol,GB,uncrewed aircraft and surveillance systems,tekever.com,,,,,,,,already in attempt-1,uk_nl
+Tesat-Spacecom,Backnang,DE,satellite communication and laser terminals,tesat.de,https://www.tesat.de/karriere,workday,ag/wd3/Airbus,,,,,already in attempt-1,def_de
+Thales Deutschland,Ditzingen,DE,"defence electronics, radar, secure communications",thalesgroup.com,,none,,,,,,blocked,def_de
+TKMS (thyssenkrupp Marine Systems),Kiel,DE,submarines and naval systems,tkmsgroup.com,,,,,,,,already in attempt-1,def_de
+TYTAN Technologies,Berlin,DE,interceptor drones for counter-drone defence,tytan-technologies.com,,,,,,,,already in attempt-1,def_de
+Ultra Electronics,Greenford,GB,"sensing, maritime, and communications electronics",ultra-electronics.com,,,,,,,,already in attempt-1,uk_nl
+VDL Defence,Eindhoven,NL,defence vehicles and systems,vdl.nl,https://www.werkenbijvdl.nl/vacatures,own,werkenbijvdl.nl,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",uk_nl
+Veridos,Munich,DE,identity documents and secure ID systems,veridos.com,,,,,,,,already in attempt-1,def_de
+VINCORION,Wedel,DE,"power electronics and mechatronic systems for military vehicles, air defence and aircraft",vincorion.com,https://www.vincorion.com/karriere-2/,own,vincorion.com,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Wingcopter,Weiterstadt,DE,VTOL drones for logistics and defence,wingcopter.com,,,,,,,,already in attempt-1,def_de
