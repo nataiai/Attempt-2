@@ -1,0 +1,382 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+Atos UK,Bracknell,GB,public-sector IT services,atos.net,https://www.atos.net/en/careers,successfactors,career5.successfactors.eu company=Atos,310,185,6,68,added,uk_nl
+Amprion,Dortmund,DE,"transmission system operator, IT unit",amprion.net,https://jobs.amprion.net/,other,,142,45,44,8,added,util_de
+EnBW Energie Baden-Württemberg AG,Karlsruhe,DE,"energy utility and grid, state-owned majority",enbw.com,https://careers.enbw.com/de/de,other,,116,39,20,21,added,pub_de
+50Hertz Transmission GmbH,Berlin,DE,transmission grid operator,50hertz.com,https://karriere.50hertz.com/,other,elia,109,31,31,0,added,pub_de
+Severn Trent,Coventry,GB,water utility IT and data,severntrent.com,https://www.severntrent.com/careers/,own,severntrent.com,46,28,0,28,added,uk_nl
+Wales & West Utilities,Cardiff,GB,gas distribution IT,wwutilities.co.uk,https://www.wwutilities.co.uk/about-us/careers/current-vacancies/,own,wwutilities.co.uk,25,22,0,22,added,uk_nl
+SSE plc,Perth,GB,energy networks and generation IT,sse.com,https://careers.sse.com/homepage,own,careers.sse.com,42,21,0,21,added,uk_nl
+AKDB (Anstalt für Kommunale Datenverarbeitung in Bayern),München,DE,"municipal IT provider, Bavaria",akdb.de,https://karriere.akdb.de/stellenangebote,other,karriere.akdb.de,25,20,20,0,added,pub_de
+Politie (Dutch national police),Den Haag,NL,police ICT and data,politie.nl,https://kombijde.politie.nl/vacatures,own,kombijde,24,17,0,0,added,uk_nl
+NEC Software Solutions,Newcastle upon Tyne,GB,public-sector software vendor,necsws.com,https://www.necsws.com/careers/job-search/,smartrecruiters,NECSWS,83,16,0,16,added,uk_nl
+Belastingdienst (ICT),Apeldoorn,NL,tax authority ICT,belastingdienst.nl,https://werken.belastingdienst.nl/vacatures,own,,23,14,0,0,added,uk_nl
+MVV Energie,Mannheim,DE,"municipal utility, IT unit",mvv.de,https://www.mvv.de/karriere/jobportal,own,,79,14,12,1,added,util_de
+Robotron Datenbank-Software,Dresden,DE,utility and energy software vendor,robotron.de,https://karriere.robotron.de/stellenangebote,own,robotron.de,17,14,13,0,added,util_de
+Civil Aviation Authority,Crawley,GB,aviation regulator with IT and digital,caa.co.uk,https://careers.caa.co.uk/go/Careers-at-CAA/3745101/,own,careers.caa.co.uk,25,13,0,13,added,gaps
+Deutsche Rentenversicherung Bund,Berlin,DE,pension insurance IT,deutsche-rentenversicherung.de,https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Karriere,own,,26,13,10,0,added,pub_de
+Vitens,Zwolle,NL,drinking water utility IT,vitens.nl,https://werkenbijvitens.nl/,successfactors,,17,9,0,0,added,uk_nl
+Berliner Wasserbetriebe,Berlin,DE,municipal water utility,bwb.de,https://jobs.bwb.de/search/,other,,11,8,8,0,added,pub_de
+Dataport AöR,Altenholz,DE,"state IT service provider (HH, SH, HB and others)",dataport.de,https://karriere.dataport.de/stellenangebote.html,other,karriere.dataport.de,13,8,8,0,added,pub_de
+National Gas,Solihull,GB,gas transmission IT,nationalgas.com,https://jobs.nationalgas.com/,other,nationalgrid,20,8,0,8,added,uk_nl
+badenova,Freiburg im Breisgau,DE,"regional utility, IT unit",badenova.de,https://www.badenova.de/karriere/stellenangebote,own,badenova.de,47,7,7,0,added,util_de
+Bayerisches Landesamt für Statistik,Fürth,DE,"state statistics office, data and IT",statistik.bayern.de,https://www.statistik.bayern.de/ueber_uns/stellenangebote/index.html,own,statistik.bayern.de,11,7,0,0,added,pub_de
+Network Rail,London,GB,rail infrastructure digital and data,networkrail.co.uk,https://www.networkrail.co.uk/careers/,own,networkrail.co.uk,7,7,0,7,added,uk_nl
+IT.NRW (Landesbetrieb),Düsseldorf,DE,NRW state IT and statistics service,it.nrw,https://www.it.nrw/karriere/jobs,own,it.nrw,20,6,6,0,added,pub_de
+RET,Rotterdam,NL,public transport digital and data,ret.nl,https://www.werkenbijderet.nl/vacatures-zoeken,other,,7,6,0,0,added,uk_nl
+Soptim,Hamburg,DE,utility software and consulting vendor,soptim.de,https://www.soptim.de/de/karriere/aktuelle-jobs/,own,soptim.de,10,6,6,0,added,util_de
+Stadtwerke Düsseldorf,Düsseldorf,DE,"municipal utility, energy and water",swd-ag.de,https://jobs.swd-ag.de/,own,,10,6,6,0,added,pub_de
+Yorkshire Water,Bradford,GB,water utility IT and data,yorkshirewater.com,https://www.yorkshirewater.com/careers/vacancies/,own,yorkshirewater.com,29,6,0,6,added,uk_nl
+AFM,Amsterdam,NL,financial markets regulator IT,afm.nl,https://werkenbijdeafm.nl/,recruitee,werkenbijdeafm,12,5,0,0,added,uk_nl
+citeq,Münster,DE,IT service provider of the city of Münster,citeq.de,https://www.citeq.de/karriere,own,,6,5,0,0,added,gaps
+KVK (Chamber of Commerce),Den Haag,NL,company register and digital services,kvk.nl,https://werkenbij.kvk.nl/,own,,6,5,0,0,added,uk_nl
+Sovereign Tech Agency,Berlin,DE,federal open source security agency,sovereign.tech,https://www.sovereign.tech/jobs/project-manager,own,sovereign.tech,13,5,0,0,added,pub_de
+Stadtwerke Karlsruhe,Karlsruhe,DE,municipal utility,stadtwerke-karlsruhe.de,https://www.stadtwerke-karlsruhe.de/karriere/stellen/,other,jobs.stadtwerke-karlsruhe.de,16,5,0,0,added,gaps
+Gemeente Eindhoven ICT,Eindhoven,NL,municipal digital services,eindhoven.nl,https://www.werkenvooreindhoven.nl/vacatures,none,,14,4,0,0,added,uk_nl
+RheinEnergie AG,Köln,DE,municipal energy utility,rheinenergie.com,https://www.rheinenergie.com/karriere/jobs/stellenangebote/,own,,25,4,4,0,added,pub_de
+ZDF (Zweites Deutsches Fernsehen),Mainz,DE,"public broadcaster, digital and IT units",zdf.de,https://www.zdf.de/unternehmen/karriere,successfactors,jobs.zdf.de,12,4,0,0,added,pub_de
+BVG Berliner Verkehrsbetriebe,Berlin,DE,"public transport operator, digital units",bvg.de,https://www.bvg.de/de/karriere,own,,4,3,0,0,added,pub_de
+Deutscher Bundestag (Verwaltung),Berlin,DE,parliament administration with IT unit,bundestag.de,https://www.bundestag.de/services/karriere/stellenausschreibungen,own,,13,3,0,1,added,gaps
+EDF Energy (UK),London,GB,"French-state-owned energy utility, large IT",edfenergy.com,https://careers.edfenergy.com/jobs,own,careers.edfenergy.com,17,3,0,3,added,gaps
+Gelsenwasser,Gelsenkirchen,DE,"water utility, IT unit",gelsenwasser.de,https://www.gelsenwasser.de/unternehmen/arbeiten-bei-gelsenwasser/stellenangebote,own,gelsenwasser.de,15,3,3,0,added,util_de
+HTM,Den Haag,NL,public transport digital and data,htm.nl,https://www.werkenbijhtm.nl/vacatures,recruitee,,5,3,0,0,added,uk_nl
+HZD (Hessische Zentrale für Datenverarbeitung),Wiesbaden,DE,Hesse state IT service,hzd.hessen.de,https://hzd.hessen.de/karriere/aktuelle-stellenangebote,own,hzd.hessen.de,5,3,0,1,added,pub_de
+IT.Niedersachsen,Hannover,DE,Lower Saxony state IT service,it.niedersachsen.de,https://it.niedersachsen.de/startseite/karriere/wachstum-personal-gewinnen-167652.html,own,it.niedersachsen.de,6,3,3,0,added,pub_de
+Mainova AG,Frankfurt am Main,DE,municipal energy utility,mainova.de,https://mainova-karriere.de/search/,other,,7,3,0,0,added,pub_de
+NATS,Whiteley (Fareham),GB,"air traffic control, part-government-owned; large software engineering",nats.aero,https://www.nats.aero/careers/vacancies/,own,,8,3,0,3,added,gaps
+Netze BW GmbH,Stuttgart,DE,distribution grid operator,netze-bw.de,https://careers.netze-bw.de/de/de,other,,20,3,3,0,added,pub_de
+Nictiz,Den Haag,NL,national competence centre for health information standards,nictiz.nl,https://nictiz.recruitee.com/,recruitee,nictiz,3,3,0,0,added,gaps
+Open Grid Europe,Essen,DE,"gas transmission operator, IT unit",oge.net,https://oge.net/de/karriere/stellenangebote,smartrecruiters,,12,3,2,0,added,util_de
+Ruhrbahn GmbH,Essen,DE,"municipal public transport operator (Essen, Mülheim)",ruhrbahn.de,https://jobs.ruhrbahn.de/,softgarden,jobsruhrbahn,11,3,0,0,added,gaps
+South West Water,Exeter,GB,water utility IT and data,southwestwater.co.uk,https://careers.southwestwater.co.uk/jobs,teamtailor,careers.southwestwater.co.uk,23,3,0,3,added,uk_nl
+Statistisches Amt für Hamburg und Schleswig-Holstein (Statistik Nord),Hamburg,DE,"joint statistics office, data and IT",statistik-nord.de,https://karriere.statistik-nord.de/,other,karriere.statistik-nord.de,3,3,0,0,added,pub_de
+Bundeskriminalamt (BKA),Wiesbaden,DE,"federal police office, IT units",bka.de,https://www.karriere.bka.de/SiteGlobals/Forms/Suche/Karriereportal/Stellenangebote_Formular.html,own,karriere.bka.de,2,2,2,1,added,pub_de
+Crown Prosecution Service,London,GB,prosecution case systems,cps.gov.uk,https://www.cps.gov.uk/careers-crown-prosecution-service,civilservicejobs,,9,2,0,2,added,uk_nl
+De Nederlandsche Bank (DNB),Amsterdam,NL,central bank technology and data,dnb.nl,https://www.werkenbijdnb.nl/nl,own,,2,2,0,0,added,uk_nl
+Hamburg Port Authority (HPA),Hamburg,DE,public port authority with IT and digital units (smartPORT),hamburg-port-authority.de,https://www.hamburg-port-authority.de/de/karriere/stellenangebote,own,,15,2,2,0,added,gaps
+KRZN (Kommunales Rechenzentrum Niederrhein),Moers,DE,"municipal IT provider, NRW",krzn.de,https://www.krzn.de/karriere/stellenausschreibungen,own,,3,2,0,0,added,pub_de
+NIE Networks,Belfast,GB,electricity network operator,nienetworks.co.uk,https://www.nienetworks.co.uk/careers,other,nienetworks-career,3,2,0,2,added,gaps
+NS (Nederlandse Spoorwegen),Utrecht,NL,rail operator digital and data,ns.nl,https://werkenbijns.nl/vacatures,own,,2,2,0,0,added,uk_nl
+PROSOZ Herten GmbH,Herten,DE,municipal administration software,prosoz.de,https://www.prosoz.de/karriere/,own,,15,2,2,0,added,gaps
+Smart DCC (DCC2 Ltd),Manchester,GB,regulated smart-meter data and communications network,smartdcc.co.uk,https://www.smartdcc.co.uk/careers/,own,,3,2,0,0,added,gaps
+SPRIND GmbH,Leipzig,DE,federal agency for disruptive innovation,sprind.org,https://www.sprind.org/wir/jobs,own,,2,2,2,0,added,pub_de
+Stadtwerke Solingen,Solingen,DE,"municipal utility, IT unit",stadtwerke-solingen.de,https://www.stadtwerke-solingen.de/ueber-uns/karriere/unsere-stellenangebote/,own,stadtwerke-solingen.de,8,2,0,0,added,util_de
+Stedin,Rotterdam,NL,electricity and gas grid operator IT,stedin.net,https://werkenbij.stedin.net/,own,,5,2,0,0,added,uk_nl
+Thyssengas,Dortmund,DE,"gas transmission operator, IT unit",thyssengas.com,https://karriere.thyssengas.com/,softgarden,thyssengas,9,2,2,0,added,util_de
+Wupperverband,Wuppertal,DE,public water association,wupperverband.de,https://www.wupperverband.de/ueber-uns/karriere/stellenangebote,own,,10,2,2,0,added,pub_de
+Brabant Water,'s-Hertogenbosch,NL,drinking water utility IT,brabantwater.nl,https://www.werkenbijbrabantwater.nl/,own,,1,1,0,0,added,uk_nl
+Bundesamt für Migration und Flüchtlinge (BAMF),Nürnberg,DE,"federal migration office, IT",bamf.de,https://www.bamf.de/DE/Karriere/Stellenausschreibungen/stellenausschreibungen-node.html,own,bamf.de,8,1,0,0,added,pub_de
+Bundesanstalt für Arbeitsschutz und Arbeitsmedizin (BAuA),Dortmund,DE,"occupational safety research, IT",baua.de,https://www.baua.de/DE/Die-BAuA/Karriere/Stellenangebote,other,,2,1,1,0,added,pub_de
+Cadent Gas,Solihull,GB,gas distribution IT,cadentgas.com,https://careers.cadentgas.com/?org=all,successfactors,cadentgaslP2,3,1,0,1,added,uk_nl
+Centrica,Windsor,GB,energy supply (British Gas) digital teams,centrica.com,https://www.lifeatcentrica.com/jobs/,own,lifeatcentrica.com,2,1,0,0,added,uk_nl
+Deutsches Patent- und Markenamt (DPMA),München,DE,federal agency with large in-house IT department,dpma.de,https://www.dpma.de/das-dpma/ihre-karriere-im-dpma/aktuelle-stellenanzeigen,own,,2,1,0,0,added,gaps
+DICTU (Dienst ICT Uitvoering),Den Haag,NL,shared ICT service for central government,dictu.nl,https://www.dictu.nl/vacatures,own,,6,1,0,0,added,uk_nl
+Elexon,London,GB,"electricity market settlement body, tech-heavy",elexon.co.uk,https://www.elexon.co.uk/careers/,teamtailor,elexon,2,1,0,1,added,gaps
+Environment Agency,Bristol,GB,environmental data and flood systems,environment-agency.gov.uk,https://environmentagencyjobs.tal.net/vx/appcentre-1/candidate/,other,environmentagencyjobs (appcentre-1),2,1,0,1,added,uk_nl
+Essent,'s-Hertogenbosch,NL,energy supply digital teams,essent.nl,https://www.werkenbijessent.nl/,own,,6,1,0,0,added,uk_nl
+FITKO (Föderale IT-Kooperation),Frankfurt am Main,DE,"federal-state IT cooperation, OZG platforms",fitko.de,https://www.fitko.de/karriere,own,,8,1,0,0,added,pub_de
+Het Waterschapshuis,Amersfoort,NL,IT and data cooperative of the Dutch water boards,hetwaterschapshuis.nl,https://www.hetwaterschapshuis.nl/vacatures,other,emp,2,1,0,0,added,gaps
+IT-Referat der Landeshauptstadt München,München,DE,city IT department,muenchen.de,https://stadt.muenchen.de/rathaus/karriere/stellen.html,own,,2,1,0,0,added,pub_de
+ITDZ Berlin (IT-Dienstleistungszentrum Berlin),Berlin,DE,Berlin state IT service centre,itdz-berlin.de,https://www.itdz-berlin.de/karriere/stellenangebote/,other,jobs.itdz-berlin.de,3,1,1,0,added,pub_de
+ITZBund (Informationstechnikzentrum Bund),Bonn,DE,federal IT service centre,itzbund.de,https://www.itzbund.de/DE/karriere/karriere_node.html,other,,1,1,0,0,added,pub_de
+IVU Traffic Technologies AG,Berlin,DE,public transport software,ivu.com,https://www.ivu.com/en/jobs/open-positions,own,,5,1,0,1,added,gaps
+Komm.ONE AöR,Wiesbaden,DE,"municipal IT provider, Hesse",komm.one,https://www.komm.one/karriere/stellenangebote,own,komm.one,4,1,1,0,added,pub_de
+kv.digital GmbH,Berlin,DE,digital health unit of the Kassenärztliche Bundesvereinigung,kv.digital,https://www.kv.digital/karriere.html,own,,1,1,1,0,added,gaps
+MENTZ GmbH,München,DE,public transport software (journey planning),mentz.net,https://mentz-gmbh.jobs.personio.com/,personio,mentz-gmbh.com,4,1,1,0,added,gaps
+N-ERGIE,Nürnberg,DE,"municipal utility, IT unit",n-ergie.de,https://karriere.n-ergie.de/,other,,3,1,1,0,added,util_de
+Pension Protection Fund,Croydon,GB,public body with technology and data teams,ppf.co.uk,https://www.ppf.co.uk/about-us/careers/Current-vacancies,other,ppf,6,1,0,1,added,gaps
+Police Digital Service,London,GB,national policing technology body,pds.police.uk,https://careers.pds.police.uk/jobs,teamtailor,careers.pds.police.uk,5,1,0,1,added,gaps
+Stadtwerke München (SWM),München,DE,"municipal utility, energy and digital units",swm.de,https://www.swm.de/karriere/jobboerse,own,,9,1,1,0,added,pub_de
+Stadtwerke Tübingen,Tübingen,DE,municipal utility,swtue.de,https://www.swtue.de/unternehmen/karriere/offene-stellen.html,own,,2,1,0,0,added,pub_de
+Städtische Werke Magdeburg,Magdeburg,DE,"municipal utility, IT unit",sw-magdeburg.de,https://www.sw-magdeburg.de/jobs/,own,sw-magdeburg.de,12,1,0,0,added,util_de
+Südwestrundfunk (SWR),Stuttgart,DE,"public broadcaster, IT and digital units",swr.de,https://www.swr.de/unternehmen/karriere/stellenangebote-110.html,own,,2,1,0,0,added,pub_de
+Thames Water,Reading,GB,water utility IT and data,thameswater.co.uk,https://careers.thameswater.co.uk/,own,careers.thameswater.co.uk,3,1,0,1,added,uk_nl
+VAG Verkehrs-Aktiengesellschaft Nürnberg,Nürnberg,DE,municipal public transport operator,vag.de,https://www.vag.de/karriere/,other,,14,1,1,0,added,gaps
+VGN Verkehrsverbund Großraum Nürnberg,Nürnberg,DE,"transport association, digital units",vgn.de,https://www.vgn.de/stellenangebote,own,,2,1,0,0,added,pub_de
+ACM (Authority for Consumers and Markets),Den Haag,NL,competition and consumer regulator IT,acm.nl,https://www.acm.nl/nl/werken-bij-de-acm,own,,0,0,0,0,added,uk_nl
+Amt für Statistik Berlin-Brandenburg,Potsdam,DE,"joint statistics office, data and IT",statistik-berlin-brandenburg.de,https://www.statistik-berlin-brandenburg.de/aktuelle-stellenausschreibungen/,own,statistik-berlin-brandenburg.de,2,0,0,0,added,pub_de
+ARD ZDF Deutschlandradio Beitragsservice,Köln,DE,"public broadcasting fee service, IT",rundfunkbeitrag.de,https://karriere.rundfunkbeitrag.de/,own,,2,0,0,0,added,pub_de
+Auswärtiges Amt,Berlin,DE,"foreign ministry, IT units",auswaertiges-amt.de,https://www.auswaertiges-amt.de/de/karriere/stellenanzeigen,own,auswaertiges-amt.de,1,0,0,0,added,pub_de
+Autoriteit Persoonsgegevens,Den Haag,NL,data protection regulator IT,autoriteitpersoonsgegevens.nl,https://www.autoriteitpersoonsgegevens.nl/werken-bij-de-ap/vacatures,own,,0,0,0,0,added,uk_nl
+BITBW (IT Baden-Württemberg),Stuttgart,DE,Baden-Württemberg state IT service,bitbw.de,https://jobs.bitbw.de/,other,jobs.bitbw.de,0,0,0,0,added,pub_de
+BOGESTRA,Bochum,DE,"public transport operator, digital units",bogestra.de,https://karriere.bogestra.de,recruitee,,2,0,0,0,added,pub_de
+BSAG Bremer Straßenbahn,Bremen,DE,"municipal transport operator, digital unit",bsag.de,https://jobs.bsag.de/job/listing/external,other,bsag.de,5,0,0,0,added,util_de
+Bundesagentur für Arbeit IT (BA-IT),Nürnberg,DE,employment agency IT unit,arbeitsagentur.de,https://www.arbeitsagentur.de/bakarriere,own,,0,0,0,0,added,pub_de
+Bundesamt für Sicherheit in der Informationstechnik (BSI),Bonn,DE,federal cyber security authority,bsi.bund.de,https://www.bsi.bund.de/DE/Karriere/Stellenangebote/stellenangebot_node.html,other,,0,0,0,0,added,pub_de
+Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin),Bonn,DE,"financial regulator, IT units",bafin.de,https://www.bafin.de/DE/die-bafin/arbeiten-bei-der-bafin/jobportal/jobportal_node.html,own,bafin.de,0,0,0,0,added,pub_de
+Bundesnetzagentur,Bonn,DE,"federal regulator for networks, IT units",bundesnetzagentur.de,https://www.bundesnetzagentur.de/DE/Home/DE/Allgemeines/DieBundesnetzagentur/Karriere/start.html,other,,2,0,0,0,added,pub_de
+Bundespolizei,Potsdam,DE,"federal police, IT units",bundespolizei.de,https://www.bundespolizei.de/Web/DE/06Karriere/03Stellenausschreibungen/stellenausschreibungen_node.html,own,bundespolizei.de,0,0,0,0,added,pub_de
+Bundesrepublik Deutschland – Finanzagentur GmbH,Frankfurt am Main,DE,federal debt management agency,deutsche-finanzagentur.de,https://www.deutsche-finanzagentur.de/ueber-uns/karriere/stellenangebote/,own,,0,0,0,0,added,gaps
+Bundeszentralamt für Steuern (BZSt),Bonn,DE,"federal tax office, IT",bzst.de,https://karriere.bzst.de/DE/DasBZSt/Karriere/Stellenangebote/stellenangebote_node.html,own,karriere.bzst.de,4,0,0,0,added,pub_de
+byte – Bayerische Agentur für Digitales,München,DE,Bavarian state digital agency,byte.bayern,https://www.byte.bayern/karriere,own,,0,0,0,0,added,gaps
+d-NRW AöR,Dortmund,DE,NRW public-law digital agency for state and municipal administration,d-nrw.de,https://www.d-nrw.de/karriere/stellenuebersicht,own,,0,0,0,0,added,gaps
+Deutsche Digitale Bibliothek,Berlin,DE,public cultural data platform,deutsche-digitale-bibliothek.de,https://pro.deutsche-digitale-bibliothek.de/ueber-uns/stellenangebote,own,deutsche-digitale-bibliothek.de,0,0,0,0,added,pub_de
+Deutsche Gesetzliche Unfallversicherung (DGUV),Sankt Augustin,DE,"statutory accident insurance, IT",dguv.de,https://www.dguv.de/karriere/dguv/index.jsp,own,,4,0,0,0,added,pub_de
+Digital Health and Care Wales,Cardiff,GB,national health digital and data services,dhcw.nhs.wales,https://dhcw.nhs.wales/join-our-team/job-vacancies/,own,dhcw.nhs.wales,0,0,0,0,added,uk_nl
+Dunea,Zoetermeer,NL,drinking water utility IT,dunea.nl,https://www.werkbijdunea.nl/vacatures,own,,0,0,0,0,added,uk_nl
+DUO (Dienst Uitvoering Onderwijs),Groningen,NL,education finance and student systems,duo.nl,https://www.duo.nl/organisatie/werken-bij-duo/vacatures/,own,,0,0,0,0,added,uk_nl
+DVB Dresdner Verkehrsbetriebe,Dresden,DE,"public transport operator, digital units",dvb.de,https://karriere.dvb.de/,other,dvb-094953,3,0,0,0,added,pub_de
+ekom21 KGRZ Hessen,Gießen,DE,"municipal IT provider, Hesse",ekom21.de,https://www.ekom21.de/karriere/stellenangebote/,own,,1,0,0,0,added,pub_de
+Emschergenossenschaft,Essen,DE,public water association,eglv.de,https://www.eglv.de/karriere/,own,,0,0,0,0,added,pub_de
+Evides,Rotterdam,NL,water utility IT,evides.nl,https://www.werkenbijevides.nl/,own,,0,0,0,0,added,uk_nl
+Financial Conduct Authority,London,GB,financial regulator technology and data,fca.org.uk,https://fca.wd3.myworkdayjobs.com/FCA_Careers,workday,fca/wd3/FCA_Careers,1,0,0,0,added,uk_nl
+GCHQ,Cheltenham,GB,intelligence and cyber agency with large software and data teams,gchq.gov.uk,https://recruitmentservices.applicationtrack.com/vx/lang-en-GB/mobile-0/appcentre-a36/brand-7/candidate/jobboard/vacancy/3,other,appcentre-a36/brand-7,1,0,0,0,added,gaps
+GKD Recklinghausen,Recklinghausen,DE,municipal IT service provider,gkd-re.de,https://www.gkd-re.de/karriere/stellenboerse,other,lhr03-portal.owl-it.de/bewerber-web,2,0,0,0,added,gaps
+govdigital eG,,DE,cooperative of municipal digital providers,govdigital.de,https://govdigital.de/jobs/,own,,0,0,0,0,added,pub_de
+Hamburg Wasser,Hamburg,DE,municipal water and wastewater utility,hamburgwasser.de,https://www.hamburgwasser.de/karriere/offene-stellen,own,,1,0,0,0,added,pub_de
+Hamburger Energienetze,Hamburg,DE,"gas and heat grid operator, IT unit",hamburger-energienetze.de,https://www.hamburger-energienetze.de/karriere/arbeiten-bei-uns/stellenangebote,own,hamburger-energienetze.de,0,0,0,0,added,util_de
+HS2 Ltd,Birmingham,GB,government-owned rail company with digital teams,hs2.org.uk,https://www.hs2.org.uk/careers/,own,,0,0,0,0,added,gaps
+ICTU,Den Haag,NL,government IT foundation,ictu.nl,https://www.ictu.nl/vacatures,own,,0,0,0,0,added,gaps
+IND (Immigratie- en Naturalisatiedienst),Den Haag,NL,immigration service IT,ind.nl,https://ind.nl/nl/werken-bij-de-ind,other,,0,0,0,0,added,uk_nl
+ITK Rheinland,Bonn,DE,"municipal IT provider, Rhineland",itk-rheinland.de,https://www.itk-rheinland.de/karriere,other,jobs.itk-rheinland.de,0,0,0,0,added,pub_de
+ITSG GmbH,Rodgau,DE,IT for statutory health insurance data exchange,itsg.de,https://itsg.infoniqa.io/hcm/jobexchange/showJobOfferList.do?j=myjobexchange&organizationUnitId=,other,itsg,0,0,0,0,added,gaps
+ITV.SH (IT-Verbund Schleswig-Holstein AöR),Kiel,DE,municipal digitalisation body,itvsh.de,https://itvsh.de/itvsh/karriere,own,,0,0,0,0,added,gaps
+KNMI,De Bilt,NL,weather and climate data,knmi.nl,https://www.knmi.nl/over-het-knmi/vacatures,other,,0,0,0,0,added,uk_nl
+KVV Karlsruher Verkehrsverbund,Karlsruhe,DE,"regional transport association, IT unit",kvv.de,https://www.kvv.de/unternehmen/karriere.html,own,kvv.de,4,0,0,0,added,util_de
+Lippeverband,Essen,DE,public water association,lippeverband.de,https://www.eglv.de/karriere/,own,,0,0,0,0,added,pub_de
+Logius,Den Haag,NL,government digital standards and DigiD,logius.nl,https://www.logius.nl/werken-bij-logius/vacatures,own,,0,0,0,0,added,uk_nl
+Ministry of Justice Digital,London,GB,justice and courts systems,justice.gov.uk,https://jobs.justice.gov.uk/,other,,0,0,0,0,added,uk_nl
+MVV Verkehr München,München,DE,"regional transport association, IT unit",mvv-muenchen.de,https://www.mvv-muenchen.de/mvv-im-ueberblick/die-gesellschaft/karriere/,own,mvv-muenchen.de,0,0,0,0,added,util_de
+National Energy System Operator (NESO),Warwick,GB,electricity system operator digital teams,neso.energy,https://www.neso.energy/careers,workday,neso/wd103/Careers,0,0,0,0,added,uk_nl
+Northern Gas Networks,Leeds,GB,gas distribution IT,northerngasnetworks.co.uk,https://www.northerngasnetworks.co.uk/careers/jobs/,own,northerngasnetworks.co.uk,0,0,0,0,added,uk_nl
+Northumbrian Water,Newcastle upon Tyne,GB,water utility IT and data,nwl.co.uk,https://www.nwg.co.uk/careers/,own,nwg.co.uk,0,0,0,0,added,uk_nl
+NOS,Hilversum,NL,public news broadcaster technology,nos.nl,https://www.werkenbijdenos.nl/,other,nos,0,0,0,0,added,uk_nl
+Office for Budget Responsibility,London,GB,fiscal forecasting and data,obr.uk,https://obr.uk/about-the-obr/vacancies/,own,,0,0,0,0,added,uk_nl
+Office for National Statistics,Newport,GB,national statistics and data platforms,ons.gov.uk,https://careers.ons.gov.uk/find-your-role/,own,,0,0,0,0,added,uk_nl
+Ordnance Survey,Southampton,GB,national mapping and geospatial data,ordnancesurvey.co.uk,https://ordnancesurvey.wd3.myworkdayjobs.com/OS_Careers,workday,ordnancesurvey/wd3/OS_Careers,0,0,0,0,added,uk_nl
+Polyas GmbH,Berlin,DE,election and voting software for public bodies,polyas.de,https://www.polyas.de/karriere,own,,1,0,0,0,added,pub_de
+Polyteia GmbH,Berlin,DE,GovTech data platform for public administration,polyteia.de,https://polyteia.jobs.personio.de/,personio,polyteia.de,0,0,0,0,added,pub_de
+Port of Rotterdam Authority,Rotterdam,NL,port authority digital and data,portofrotterdam.com,https://www.portofrotterdam.com/nl/over-het-havenbedrijf/werken-bij-het-havenbedrijf/vacatures,own,,0,0,0,0,added,uk_nl
+publicplan GmbH,Düsseldorf,DE,GovTech / public administration digitalisation,publicplan.de,https://publicplan.jobs.personio.de/,personio,publicplan.de,1,0,0,0,added,gaps
+PWN,Velsen,NL,drinking water utility IT,pwn.nl,https://werkenbij.pwn.nl/,own,,0,0,0,0,added,uk_nl
+RDW,Veghel,NL,vehicle licensing and approval systems,rdw.nl,https://www.werkenbijderdw.nl/vacatures/,own,,0,0,0,0,added,uk_nl
+regio iT,Aachen,DE,"municipal IT provider, NRW",regioit.de,https://www.regioit.de/karriere/aktuelle-stellenangebote,own,,1,0,0,0,added,pub_de
+Registers of Scotland,Edinburgh,GB,"land registry with in-house digital, data and technology team",ros.gov.uk,https://www.ros.gov.uk/about/careers/vacancies-and-application,own,,0,0,0,0,added,gaps
+RVO (Rijksdienst voor Ondernemend Nederland),Den Haag,NL,executive agency with large IT,rvo.nl,https://www.rvo.nl/onderwerpen/over-ons/werken-bij-rvo,none,,0,0,0,0,added,gaps
+SGN (Scotia Gas Networks),Edinburgh,GB,gas distribution IT,sgn.co.uk,https://www.sgn.co.uk/about-us/careers-hub,own,sgn.co.uk,0,0,0,0,added,uk_nl
+SID Sachsen (Staatsbetrieb Sächsische Informatik Dienste),Dresden,DE,Saxony state IT service,sid.sachsen.de,https://www.sid.sachsen.de/karriere.html,own,sid.sachsen.de,0,0,0,0,added,pub_de
+SSC-ICT,Den Haag,NL,shared ICT service centre for central government,ssc-ict.nl,https://www.ssc-ict.nl/werken-bij-ssc-ict,other,werkgever=01064,0,0,0,0,added,uk_nl
+Stadtwerke Heidelberg,Heidelberg,DE,municipal utility,swhd.de,https://sowillicharbeiten.de/,own,,1,0,0,0,added,pub_de
+Stadtwerke Leipzig (SWL),Leipzig,DE,"municipal utility, IT unit",swl.de,https://persis.swl.de/persis/main?fn=bm.ausschreibungsuebersicht&cfg_kbez=Internet,other,swl.de,0,0,0,0,added,util_de
+Stadtwerke Lübeck,Lübeck,DE,"municipal utility, IT unit",stadtwerke-luebeck.de,http://www.stadtwerke-luebeck.de/,own,stadtwerke-luebeck.de,0,0,0,0,added,util_de
+Statistisches Landesamt Baden-Württemberg,Stuttgart,DE,"state statistics office, data and IT",statistik-bw.de,https://www.statistik-bw.de/karriere/stellenliste/,own,statistik-bw.de,4,0,0,0,added,pub_de
+Städtische Werke Kassel,Kassel,DE,"municipal utility, IT unit",sw-kassel.de,https://www.sw-kassel.de/privatkunden/unternehmen/karriere,own,sw-kassel.de,3,0,0,0,added,util_de
+traffiQ (VGF Frankfurt),Frankfurt am Main,DE,"municipal transport operator, digital unit",traffiq.de,https://www.traffiq.de/home/karriere/stellenangebote.html,own,traffiq.de,1,0,0,0,added,util_de
+Translink (Northern Ireland),Belfast,GB,public transport operator,translink.co.uk,https://www.translink.co.uk/careers,none,,0,0,0,0,added,gaps
+Trianel,Aachen,DE,"municipal energy purchasing and trading, IT unit",trianel.com,https://www.trianel.com/karriere/jobs,other,jobs.trianel.com/jobportal/trianel,0,0,0,0,added,util_de
+UK Research and Innovation (UKRI),Swindon,GB,public research funder with a digital unit,ukri.org,https://www.ukri.org/who-we-are/work-for-us/find-and-apply-for-a-job/,workday,innovateuk/wd3/innovateukcareers,1,0,0,0,added,gaps
+VBB Verkehrsverbund Berlin-Brandenburg,Berlin,DE,"transport association, digital units",vbb.de,https://unternehmen.vbb.de/karriere/,own,,1,0,0,0,added,pub_de
+VDV eTicket Service,Köln,DE,public transport eTicket standard and operations body,eticket-deutschland.de,https://www.eticket-deutschland.de/wir/jobs,own,,0,0,0,0,added,gaps
+VRN Verkehrsverbund Rhein-Neckar,Mannheim,DE,"transport association, digital units",vrn.de,https://www.vrn.de/verbund/karriere/index.html,own,,1,0,0,0,added,pub_de
+VVS Verkehrs- und Tarifverbund Stuttgart,Stuttgart,DE,"transport association, digital units",vvs.de,https://www.vvs.de/karriere,softgarden,vvsjobs,0,0,0,0,added,pub_de
+Waternet,Amsterdam,NL,water cycle utility IT,waternet.nl,https://www.waternet.nl/werken-bij/vacatures/,own,,0,0,0,0,added,uk_nl
+Welsh Government digital,Cardiff,GB,devolved government digital services,gov.wales,https://www.gov.wales/welsh-government-careers,civilservicejobs,owner=5070000,4,0,0,0,added,uk_nl
+ZenDiS (Zentrum für Digitale Souveränität der Öffentlichen Verwaltung),Berlin,DE,open source GovTech centre,zendis.de,https://www.zendis.de/en/career,own,zendis.de,0,0,0,0,added,pub_de
+ZIT-BB Zentraler IT-Dienstleister Brandenburg,Potsdam,DE,"state IT service centre, Brandenburg",zit-bb.brandenburg.de,https://zit-bb.brandenburg.de/zit-bb/de/karriere/fachkraefte/stellenausschreibungen/,own,zit-bb.brandenburg.de,3,0,0,0,added,util_de
+Great British Energy,Aberdeen,GB,publicly owned energy company,gbe.gov.uk,https://www.gbe.gov.uk/index.php/careers,other,amspsr/joinGBE,94,44,0,44,"held back: 44 of 44 shown jobs are on other sites, e.g. https://careers.publicsectorresourcing.co.uk/en_GB/careersmarketplace/Applicatio",gaps
+"LDBV (Landesamt für Digitalisierung, Breitband und Vermessung)",München,DE,Bavarian state digital and geodata agency,ldbv.bayern.de,https://www.ldbv.bayern.de/job/stellenangebote/,own,ldbv.bayern.de,62,32,0,0,"held back: 32 of 32 shown jobs are on other sites, e.g. https://sei-dabay.de/berufe-entdecken/wirtschaftswissenschaftler-bwl-vwl-m/w/d",pub_de
+Hessischer Rundfunk (HR),Frankfurt am Main,DE,"public broadcaster, IT and digital units",hr.de,https://www.hr.de/karriere/alle-angebote/index.html,own,,9,8,0,0,"held back: 7 of 8 shown jobs are on other sites, e.g. https://www.hessenschau.de/kultur/deutscher-computerspielpreis-wiesbadener-spiel",pub_de
+Physikalisch-Technische Bundesanstalt (PTB),Braunschweig,DE,"national metrology institute, IT",ptb.de,https://www.ptb.de/karriere/einstieg-in-die-ptb/stellenangebote,softgarden,ptbjobs,15,5,5,2,"held back: 5 of 5 shown jobs are on other sites, e.g. https://short.sg/j/69464948",pub_de
+DB InfraGO,Berlin,DE,"rail infrastructure, digital unit",deutschebahn.com,https://karriere.deutschebahn.com/service/search/karriere-de/2653760,own,deutschebahn.com,24,4,2,0,"held back: 4 of 4 shown jobs are on other sites, e.g. https://db.jobs/de-de/Suche/-Junior-Bezirksleiter-in-Konstruktiver-Ingenieurbau-",util_de
+Entega,Darmstadt,DE,"regional utility, IT unit",entega.de,https://entega.de/karriere,own,entega.de,16,4,4,0,"held back: 4 of 4 shown jobs are on other sites, e.g. https://www.entega.ag/karriere/jobs/stellenanzeige/17074-spezialist-wmd-clientse",util_de
+Bundesrechnungshof,Bonn,DE,"federal audit office, IT audit",bundesrechnungshof.de,https://www.bundesrechnungshof.de/de/ueber-uns/arbeitgeber-bundesrechnungshof/stellenangebote,own,bundesrechnungshof.de,5,3,0,0,"held back: 3 of 3 shown jobs are on other sites, e.g. https://www.erecruiting.itzbund.de/erec/ext_ui/?jobId=1000004333801FD1B7D5540B49",pub_de
+NRM Netzdienste Rhein-Main,Frankfurt am Main,DE,"grid operator, IT unit",nrm-netzdienste.de,https://www.nrm-netzdienste.de/de/karriere,own,nrm-netzdienste.de,7,3,0,0,"held back: 3 of 3 shown jobs are on other sites, e.g. https://mainova-karriere.de/job/Gutleutstra%C3%9Fe-231%2C-60327-FFM-Systemadmini",util_de
+Netze Duisburg,Duisburg,DE,"grid operator, IT unit",netze-duisburg.de,https://netze-duisburg.de/ueber-uns/karriere,own,netze-duisburg.de,20,2,0,0,"held back: 2 of 2 shown jobs are on other sites, e.g. https://netze-karriere.dvv.de",util_de
+Alliander,Arnhem,NL,grid operator IT and data,alliander.com,https://werkenbij.alliander.com/,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Anglian Water,Huntingdon,GB,water utility IT and data,anglianwater.co.uk,https://www.anglianwater.co.uk/,none,,,,,,blocked,uk_nl
+AOK Systems GmbH,Bonn,DE,IT service provider for the AOK statutory health insurers,aok-systems.de,https://karriere.aok-systems.de/de/jobs,own,,,,,,already in attempt-1,gaps
+Avacon,Helmstedt,DE,"energy and grid operator, IT unit",avacon.de,,,,,,,,blocked,util_de
+Bank of England,London,GB,central bank technology and data,bankofengland.co.uk,https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001,other,CX_1001,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+BARMER,Wuppertal,DE,statutory health insurer (public-law body) with in-house IT,barmer.de,https://jobs.barmer.de/,other,,,,,,already in attempt-1,gaps
+Bayerischer Rundfunk,München,DE,"public broadcaster, IT and digital units",br.de,https://www.br.de/extra/karriere/index.html,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+Bayernwerk,Regensburg,DE,"grid operator, IT unit",bayernwerk.de,,,,,,,,blocked,util_de
+BBC Technology,London,GB,public broadcaster technology and product teams,bbc.co.uk,,,,,,,,already in attempt-1,uk_nl
+BEW Berliner Energie und Wärme AG,Berlin,DE,state-owned heat utility,bew.berlin,,,,,,,,already in attempt-1,gaps
+BITMARCK,Essen,DE,"IT service provider for statutory health insurers (BKK, DAK, IKK)",bitmarck.de,,,,,,,,already in attempt-1,gaps
+British Business Bank,London,GB,state-owned development bank with digital platforms,british-business-bank.co.uk,https://www.british-business-bank.co.uk/,none,,,,,,blocked,uk_nl
+BTC Business Technology Consulting AG,Oldenburg,DE,IT services for utilities and municipalities (SAP for Kommunen and Utilities),btc-ag.com,,,,,,,,already in attempt-1,gaps
+"Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr (BAAINBw)",Koblenz,DE,Bundeswehr procurement and IT,baainbw.de,,,,,,,,site down,pub_de
+Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK),Bonn,DE,"civil protection authority, IT",bbk.bund.de,https://www.bbk.bund.de/DE/Das-BBK/Karriere-beim-BBK/Stellenanzeigen/stellenangebote_node.html,own,,,,,,already in attempt-1,pub_de
+Bundesamt für Kartographie und Geodäsie (BKG),Frankfurt am Main,DE,federal geodata and mapping,bkg.bund.de,,,,,,,,blocked,pub_de
+Bundesamt für Naturschutz (BfN),Bonn,DE,"federal nature protection agency, IT",bfn.de,https://www.bfn.de/aktuelle-stellenangebote,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+Bundesamt für Seeschifffahrt und Hydrographie (BSH),Hamburg,DE,"maritime authority, data and IT",bsh.de,https://www.bsh.de/DE/Home/DE/Das_BSH/BSH_als_Arbeitgeber/Stellenangebote/stellenangebote_node.html,own,,,,,,already in attempt-1,pub_de
+Bundesamt für Verfassungsschutz,Köln,DE,"domestic intelligence, IT units",verfassungsschutz.de,https://www.verfassungsschutz.de/DE/karriere/karriere_node.html,own,verfassungsschutz.de,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA),Eschborn,DE,"federal economic office, IT",bafa.de,https://karriere.bafa.de/anonymous/jobs/overview.do,own,karriere.bafa.de,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+Bundesanstalt für den Digitalfunk der Behörden und Organisationen mit Sicherheitsaufgaben (BDBOS),Berlin,DE,federal agency running the BOS digital radio and Netze des Bundes,bdbos.bund.de,,,,,,,,not looked up,gaps
+Bundesdruckerei GmbH,Berlin,DE,secure ID and digital government services,bundesdruckerei.de,,,,,,,,already in attempt-1,pub_de
+Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM),Bonn,DE,federal agency; health data and IT (Forschungsdatenzentrum Gesundheit),bfarm.de,,,,,,,,already in attempt-1,gaps
+Bundesverwaltungsamt,Köln,DE,federal shared services and IT,bva.bund.de,https://www.karriere.bva.bund.de,own,,,,,,blocked,pub_de
+BWI GmbH,Köln,DE,Bundeswehr IT service provider,bwi.de,,,,,,,,already in attempt-1,pub_de
+Capita,London,GB,public-sector IT and outsourcing,capita.com,https://www.capita.com/careers,none,,,,,,blocked,uk_nl
+CBS (Statistics Netherlands),Den Haag,NL,national statistics and data,cbs.nl,https://werkenbijhetcbs.nl/,recruitee,centraalbureauvoordestatistiek,,,,,already in attempt-1,uk_nl
+Channel 4,London,GB,publicly owned broadcaster technology,channel4.com,,,,,,,,already in attempt-1,uk_nl
+Civica,London,GB,public-sector software vendor,civica.com,,none,,,,,,blocked,uk_nl
+CJIB (Centraal Justitieel Incassobureau),Leeuwarden,NL,fines and collection systems,cjib.nl,https://werkenbijhetcjib.nl/,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Companies House,Cardiff,GB,company register and digital filing,companieshouse.gov.uk,https://www.civilservicejobs.service.gov.uk/csr/index.cgi,other,,,,,,held back: its jobs sit on a central government job portal that lists every agency's jobs,uk_nl
+Cyberagentur (Agentur für Innovation in der Cybersicherheit),Halle (Saale),DE,federal cyber security innovation agency,cyberagentur.de,https://www.cyberagentur.de/karriere/stellenangebote/,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+Cybersicherheitsagentur Baden-Württemberg (CSBW),Stuttgart,DE,state cyber security agency,cybersicherheit-bw.de,https://www.cybersicherheit-bw.de/stellenausschreibungen,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",gaps
+d.velop AG,Gescher,DE,"document management software, public sector customers",d-velop.de,,,,,,,,already in attempt-1,pub_de
+DB Systel GmbH,Frankfurt am Main,DE,Deutsche Bahn digital and IT unit,dbsystel.de,https://db.jobs/de-de,other,,,,,,already in attempt-1,pub_de
+Defensie (Ministry of Defence),Den Haag,NL,defence ICT,defensie.nl,https://werkenbijdefensie.nl/,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Defra digital,London,GB,environment and food data services,defra.gov.uk,,none,,,,,,site down,uk_nl
+Department for Education digital,Sheffield,GB,education data and digital services,education.gov.uk,,none,,,,,,no careers page,uk_nl
+Department for Transport digital,London,GB,transport data and digital services,dft.gov.uk,https://www.civilservicejobs.service.gov.uk/csr/index.cgi?pageclass=Jobs&pageaction=searchbyquick&storesearchcontext=1&nghr_dept=183880,civilservicejobs,nghr_dept=183880,,,,,held back: its jobs sit on a central government job portal that lists every agency's jobs,uk_nl
+Deutsche Bundesbank,Frankfurt am Main,DE,"central bank, IT and data units",bundesbank.de,https://www.bundesbank.de/de/karriere,other,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+Deutsche Welle,Bonn,DE,"public international broadcaster, IT units",dw.com,,none,,,,,,no careers page,pub_de
+Deutscher Wetterdienst (DWD),Offenbach am Main,DE,"national weather service, IT and data",dwd.de,,,,,,,,blocked,pub_de
+Deutsches Zentrum für Luft- und Raumfahrt (DLR),Köln,DE,"aerospace research centre, IT units",dlr.de,,,,,,,,already in attempt-1,pub_de
+Deutschlandradio,Köln,DE,"public radio broadcaster, IT units",deutschlandradio.de,,,,,,,,already in attempt-1,pub_de
+DFS Deutsche Flugsicherung GmbH,Langen (Hessen),DE,federal air navigation service; large systems and software engineering,dfs.de,,,,,,,,already in attempt-1,gaps
+Die Autobahn GmbH des Bundes,Berlin,DE,federal infrastructure company with IT and digital units,autobahn.de,,,,,,,,already in attempt-1,gaps
+DigitalService GmbH des Bundes,Berlin,DE,"federal digital agency, GovTech",digitalservice.bund.de,,,,,,,,already in attempt-1,pub_de
+DSW21 Dortmunder Stadtwerke,Dortmund,DE,municipal transport and utility holding,dsw21.de,,,,,,,,already in attempt-1,gaps
+DVLA,Swansea,GB,vehicle registration systems,dvla.gov.uk,https://www.gov.uk/government/organisations/dvla/about/recruitment,none,,,,,,blocked,uk_nl
+DVSA,Bristol,GB,driving test and vehicle testing systems,dvsa.gov.uk,https://www.civilservicejobs.service.gov.uk/csr/jobs.cgi?pageaction=searchbyquick&storesearchcontext=1&nghr_dept=183996,other,,,,,,held back: its jobs sit on a central government job portal that lists every agency's jobs,uk_nl
+DVZ Mecklenburg-Vorpommern (Datenverarbeitungszentrum),Schwerin,DE,Mecklenburg-Vorpommern state IT service,dvz-mv.de,https://karriere.dvz-mv.de/,own,dvz-mv.de,,,,,already in attempt-1,pub_de
+DWP Digital,Leeds,GB,benefits and pensions systems,dwp.gov.uk,https://www.gov.uk/government/organisations/department-for-work-and-pensions/about/recruitment,none,,,,,,blocked,uk_nl
+Dwr Cymru Welsh Water,Cardiff,GB,water utility IT and data,dwrcymru.com,https://www.dwrcymru.com/,none,,,,,,blocked,uk_nl
+E.DIS Netz,Eberswalde,DE,"distribution grid operator, IT unit",e-dis.de,,,,,,,,blocked,util_de
+E.ON,Essen,DE,"energy group, digital and IT unit",eon.com,,,,,,,,blocked,util_de
+Electricity North West,Manchester,GB,electricity distribution IT,enwl.co.uk,https://www.enwl.co.uk/,none,,,,,,blocked,uk_nl
+Eneco,Rotterdam,NL,energy supply and digital teams,eneco.nl,,none,,,,,,already in attempt-1,uk_nl
+enercity (Stadtwerke Hannover),Hannover,DE,municipal energy utility,enercity.de,,,,,,,,already in attempt-1,pub_de
+Enexis,'s-Hertogenbosch,NL,grid operator IT and data,enexis.nl,https://werkenbij.enexis.nl/,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+enviaM,Chemnitz,DE,"energy and grid operator, IT unit",enviam.de,,none,,,,,,already in attempt-1,util_de
+EWE,Oldenburg,DE,"energy utility, IT unit",ewe.de,,,,,,,,no careers page,util_de
+Financial Ombudsman Service,London,GB,public body with IT and data teams,financial-ombudsman.org.uk,https://www.financial-ombudsman.org.uk/join-us,workday,financialombudsman/wd3/FinancialOmbudsmanService,,,,,blocked,gaps
+Finanz Informatik GmbH & Co. KG,Frankfurt am Main,DE,IT service provider of the public-law Sparkassen-Finanzgruppe,f-i.de,,,,,,,,already in attempt-1,gaps
+Fujitsu UK,London,GB,public-sector IT services,fujitsu.com,,none,,,,,,site down,uk_nl
+Gasunie Deutschland,Hannover,DE,"gas transmission operator, IT unit",gasunie.de,,,,,,,,blocked,util_de
+gematik GmbH,Berlin,DE,health telematics infrastructure,gematik.de,https://www.gematik.de/stellenangebote/,own,,,,,,already in attempt-1,pub_de
+Gemeente Amsterdam ICT,Amsterdam,NL,municipal digital services,amsterdam.nl,,none,,,,,,blocked,uk_nl
+Gemeente Den Haag ICT,Den Haag,NL,municipal digital services,denhaag.nl,,none,,,,,,blocked,uk_nl
+Gemeente Rotterdam ICT,Rotterdam,NL,municipal digital services,rotterdam.nl,https://www.werkenvoorrotterdam.nl/,none,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Gemeente Utrecht ICT,Utrecht,NL,municipal digital services,utrecht.nl,,none,,,,,,no careers page,uk_nl
+genua GmbH,Kirchheim bei München,DE,IT security vendor in the Bundesdruckerei Group,genua.de,https://jobs.genua.de/search,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",gaps
+GovConnect GmbH,Hannover,DE,public IT service provider for administrations in Lower Saxony,govconnect.de,https://www.govconnect.de/Karriere/,other,,,,,,blocked,gaps
+Governikus GmbH & Co. KG,Bremen,DE,e-government and secure communication software,governikus.de,,,,,,,,already in attempt-1,pub_de
+Government Digital Service (GDS),London,GB,"central government digital, design and platforms unit",gov.uk,https://www.civilservicejobs.service.gov.uk/csr/index.cgi,other,,,,,,held back: its jobs sit on a central government job portal that lists every agency's jobs,uk_nl
+GVB,Amsterdam,NL,public transport digital and data,gvb.nl,https://www.gvb.nl/over-gvb/werken-bij-gvb,none,,,,,,blocked,uk_nl
+Hamburger Energiewerke GmbH,Hamburg,DE,city-owned energy and heat utility with IT unit,hamburger-energiewerke.de,,none,,,,,,blocked,gaps
+Hamburger Hochbahn AG,Hamburg,DE,"public transport operator, digital units",hochbahn.de,,,,,,,,already in attempt-1,pub_de
+Historic England,London,GB,heritage data and digital services,historicengland.org.uk,,none,,,,,,site down,uk_nl
+HM Land Registry,Croydon,GB,property register and digital services,landregistry.gov.uk,https://www.civilservicejobs.service.gov.uk/csr/jobs.cgi,other,,,,,,held back: its jobs sit on a central government job portal that lists every agency's jobs,uk_nl
+HM Revenue & Customs Digital,Newcastle upon Tyne,GB,tax systems and digital services,hmrc.gov.uk,https://www.hmrc.gov.uk/jobs,none,,,,,,site down,uk_nl
+"Home Office Digital, Data and Technology",London,GB,immigration and policing IT,homeoffice.gov.uk,https://careers.homeoffice.gov.uk/,own,,,,,,blocked,uk_nl
+HVV Hamburger Verkehrsverbund,Hamburg,DE,"transport association, digital units",hvv.de,,,,,,,,already in attempt-1,pub_de
+Information Commissioner's Office,Wilmslow,GB,data protection regulator IT,ico.org.uk,https://ico.wd3.myworkdayjobs.com/ICO,workday,ico/wd3/ICO,,,,,blocked,uk_nl
+Insolvency Service,London,GB,insolvency case and register systems,insolvencyservice.gov.uk,,none,,,,,,site down,uk_nl
+Intellectual Property Office,Newport,GB,IP registration digital services,ipo.gov.uk,,none,,,,,,site down,uk_nl
+ITEBO,Osnabrück,DE,"municipal IT provider, Lower Saxony",itebo.de,,,,,,,,already in attempt-1,pub_de
+items GmbH,Münster,DE,utility and public-sector software vendor,items.de,,none,,,,,,already in attempt-1,util_de
+Jisc,Bristol,GB,UK education and research digital agency (Janet network),jisc.ac.uk,https://jisc.ac.uk/jobs/working-for-us,other,jisc,,,,,already in attempt-1,gaps
+Kadaster,Apeldoorn,NL,land registry and geo data,kadaster.nl,https://werkenbijhetkadaster.nl/,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Kainos,Belfast,GB,software and digital services for government and NHS,kainos.com,https://careers.kainos.com/gb/en/search-results,other,careers.kainos.com/gb,,,,,already in attempt-1,uk_nl
+KDVZ Rhein-Erft,Frechen,DE,"municipal IT provider, NRW",kdvz.de,,none,,,,,,blocked,pub_de
+KfW Bankengruppe,Frankfurt am Main,DE,"state development bank, IT units",kfw.de,https://jobs.kfw.de/,other,jobs.kfw.de,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+KISTERS,Aachen,DE,software for energy and water management,kisters.de,,none,,,,,,already in attempt-1,util_de
+Knappschaft-Bahn-See (KBS),Bochum,DE,social insurance body (DRV KBS) with large IT,kbs.de,https://www.kbs.de/karriere,none,,,,,,no careers page,gaps
+Kraftfahrt-Bundesamt (KBA),Flensburg,DE,vehicle registry and IT,kba.de,https://www.kba.de/DE/Home/DE/Karriere/karriere_node.html,own,,,,,,blocked,pub_de
+krz (Kommunales Rechenzentrum Minden-Ravensberg/Lippe),Lemgo,DE,"municipal IT provider, NRW",krz.de,,none,,,,,,blocked,pub_de
+kubus IT,München,DE,IT service provider of AOK Bayern and AOK PLUS,kubus-it.de,https://www.kubus-it.de/karriere,other,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",gaps
+KVB Kölner Verkehrs-Betriebe,Köln,DE,"public transport operator, digital units",kvb-koeln.de,,,,,,,,already in attempt-1,pub_de
+Landesamt für Sicherheit in der Informationstechnik (LSI Bayern),Nürnberg,DE,Bavarian state cyber security agency,lsi.bayern.de,https://www.lsi.bayern.de/stellen/ausschreibungen/index.html,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Landesamt für Statistik Niedersachsen (LSN),Hannover,DE,"state statistics office, data and IT",statistik.niedersachsen.de,https://www.statistik.niedersachsen.de/startseite/uber_uns/karriere_stellenangebote/aktuelle_stellenangebote/aktuelle-stellenangebote-234086.html,own,statistik.niedersachsen.de,,,,,"held back: its jobs sit on Lower Saxony's central job portal, which lists every state employer's jobs",pub_de
+LDI Rheinland-Pfalz (Landesbetrieb Daten und Information),Mainz,DE,Rhineland-Palatinate state IT and statistics,ldi.rlp.de,https://ldi.rlp.de/karriere,own,ldi.rlp.de,,,,,"held back: its jobs sit on Rhineland-Palatinate's central job portal (karriere.rlp.de), which lists every state employer's jobs",pub_de
+LEAG,Cottbus,DE,"lignite and power generation, IT unit",leag.de,,,,,,,,not looked up,util_de
+Lecos GmbH,Potsdam,DE,"municipal IT provider, Brandenburg",lecos.de,,none,,,,,,blocked,pub_de
+Mastek UK,London,GB,digital and software services for UK government,mastek.com,https://www.mastek.com/careers/,none,,,,,,already in attempt-1,uk_nl
+Materna IPS,Dortmund,DE,public sector IT and GovTech,materna.de,,,,,,,,already in attempt-1,pub_de
+MDV Mitteldeutscher Verkehrsverbund,Leipzig,DE,"transport association, digital units",mdv.de,,,,,,,,no careers page,pub_de
+Met Office,Exeter,GB,weather data and forecasting,metoffice.gov.uk,https://metoffice.gov.uk/careers/current-vacancies,none,,,,,,blocked,uk_nl
+Mitteldeutscher Rundfunk (MDR),Leipzig,DE,"public broadcaster, IT and digital units",mdr.de,,,,,,,,already in attempt-1,pub_de
+N.V. Nederlandse Gasunie,Groningen,NL,state-owned gas transmission operator with large IT,gasunie.nl,,none,,,,,,blocked,gaps
+National Crime Agency,London,GB,crime data and technology,nationalcrimeagency.gov.uk,https://www.nationalcrimeagency.gov.uk/careers/vacancies,civilservicejobs,nghr_dept=183984,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+National Grid,Warwick,GB,electricity and gas networks IT,nationalgrid.com,https://nationalgrid.com/,none,,,,,,blocked,uk_nl
+National Highways,Bristol,GB,strategic road network digital and data,nationalhighways.co.uk,https://nationalhighways.co.uk/work-with-us/careers/,own,nationalhighways.co.uk,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Natural England,Sheffield,GB,nature data and digital services,naturalengland.org.uk,,none,,,,,,site down,uk_nl
+NHS Blood and Transplant,Bristol,GB,donor and transplant IT,nhsbt.nhs.uk,https://www.nhsbtcareers.co.uk/careers/explore-our-jobs/all-vacancies/,other,,,,,,blocked,uk_nl
+NHS Business Services Authority,Newcastle upon Tyne,GB,prescription and payment systems,nhsbsa.nhs.uk,https://www.nhsbsa.nhs.uk/careers,none,,,,,,blocked,uk_nl
+NHS England (incl. former NHS Digital),Leeds,GB,"national health IT, data and platforms",england.nhs.uk,https://www.england.nhs.uk/about/careers/,none,,,,,,blocked,uk_nl
+NHS National Services Scotland,Edinburgh,GB,national NHS Scotland IT and data,nhsnss.org,,none,,,,,,site down,uk_nl
+NHS Wales Shared Services Partnership,Cardiff,GB,shared NHS Wales IT and services,nwssp.wales.nhs.uk,,none,,,,,,site down,uk_nl
+Norddeutscher Rundfunk (NDR),Hamburg,DE,"public broadcaster, IT and digital units",ndr.de,,,,,,,,already in attempt-1,pub_de
+Nortal Germany,Berlin,DE,digital government consultancy and software,nortal.com,https://careers.nortal.com/open-positions/,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+Northern Ireland Department of Finance digital,Belfast,GB,devolved government digital services,finance-ni.gov.uk,,none,,,,,,no careers page,uk_nl
+Northern Ireland Water,Belfast,GB,public water utility IT,niwater.com,https://www.niwater.com/careers/jobs,other,niwater,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Northern Powergrid,Newcastle upon Tyne,GB,electricity distribution IT,northernpowergrid.com,https://www.northernpowergrid.com/,none,,,,,,blocked,uk_nl
+NPO (Nederlandse Publieke Omroep),Hilversum,NL,public broadcasting technology,npo.nl,,none,,,,,,already in attempt-1,uk_nl
+Oasen,Gouda,NL,drinking water utility IT,oasen.nl,,none,,,,,,no careers page,uk_nl
+Octopus Energy,London,GB,energy retail software platform,octopus.energy,,none,,,,,,already in attempt-1,uk_nl
+Ofcom,London,GB,communications regulator IT and data,ofcom.org.uk,https://www.ofcom.org.uk/about-ofcom/jobs,none,,,,,,blocked,uk_nl
+Ofgem,London,GB,energy regulator data platforms,ofgem.gov.uk,https://www.civilservicejobs.service.gov.uk/csr/index.cgi,other,,,,,,held back: its jobs sit on a central government job portal that lists every agency's jobs,uk_nl
+Ofwat,Birmingham,GB,water regulator data and systems,ofwat.gov.uk,https://www.ofwat.gov.uk/jobs/careers-at-ofwat/current-opportunities/,none,,,,,,blocked,uk_nl
+OneAdvanced,Reading,GB,public-sector and health software vendor,oneadvanced.com,https://careers.oneadvanced.com/,icims,careers-oneadvanced,,,,,blocked,uk_nl
+OVO Energy,Bristol,GB,energy retail digital teams,ovoenergy.com,,none,,,,,,already in attempt-1,uk_nl
+Post Office Ltd,London,GB,government-owned company; large IT (Horizon replacement),postoffice.co.uk,https://www.postoffice.co.uk/,none,,,,,,blocked,gaps
+Procilon Group,Leipzig,DE,public administration software,procilon.de,,none,,,,,,blocked,pub_de
+ProRail,Utrecht,NL,rail infrastructure digital and data,prorail.nl,https://www.werkenbijprorail.nl/,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Provincie Zuid-Holland ICT,Den Haag,NL,provincial digital services,zuid-holland.nl,,none,,,,,,no careers page,uk_nl
+PSI Software SE,Berlin,DE,energy and utility software,psi-software.com,,,,,,,,already in attempt-1,pub_de
+Radio Bremen,Bremen,DE,"public broadcaster, IT units",radiobremen.de,,,,,,,,already in attempt-1,pub_de
+Rheinbahn AG,Düsseldorf,DE,"public transport operator, digital units",rheinbahn.de,,,,,,,,already in attempt-1,pub_de
+Rijkswaterstaat,Utrecht,NL,infrastructure and water data,rijkswaterstaat.nl,https://werkenbij.rijkswaterstaat.nl/vacatures,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+RIVM,Bilthoven,NL,public health data and IT,rivm.nl,https://www.rivm.nl/werken-bij-rivm,other,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+rku.it GmbH,Herne,DE,"IT service provider for municipal utilities, transport and public sector",rku-it.de,,,,,,,,already in attempt-1,gaps
+RMV Rhein-Main-Verkehrsverbund,Frankfurt am Main,DE,"transport association, digital units",rmv.de,,none,,,,,,site down,pub_de
+Robert Koch-Institut,Berlin,DE,"public health institute, data and IT",rki.de,,,,,,,,site down,pub_de
+Ruhrverband,Essen,DE,public water association,ruhrverband.de,,,,,,,,already in attempt-1,pub_de
+Rundfunk Berlin-Brandenburg (rbb),Berlin,DE,"public broadcaster, IT and digital units",rbb-online.de,,,,,,,,already in attempt-1,pub_de
+RWE,Essen,DE,"energy group, digital and IT unit",rwe.com,https://jobs.rwe.com,,,,,,,already in attempt-1,util_de
+S4C,Cardiff,GB,Welsh-language public broadcaster technology,s4c.cymru,https://www.s4c.cymru/en/jobs/,none,,,,,,blocked,uk_nl
+Saarländischer Rundfunk (SR),Saarbrücken,DE,"public broadcaster, IT units",sr.de,,,,,,,,already in attempt-1,pub_de
+SachsenEnergie AG,Dresden,DE,municipal energy and water utility with IT unit,sachsenenergie.de,https://www.sachsenenergie.de/wps/portal/energie/cms/menu_main/karriere/jobs,own,,,,,,blocked,gaps
+Schiphol Group,Amstelveen,NL,airport operator IT and data,schiphol.nl,,none,,,,,,blocked,uk_nl
+Schleupen SE,Karlsruhe,DE,utility and public sector software,schleupen.de,https://www.schleupen.de/karriere/jobs,other,jobs.schleupen.de,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+Scottish Government digital,Edinburgh,GB,devolved government digital services,gov.scot,,none,,,,,,blocked,uk_nl
+Scottish Water,Dunfermline,GB,public water utility IT,scottishwater.co.uk,https://www.scottishwater.co.uk/,none,,,,,,blocked,uk_nl
+ScottishPower,Glasgow,GB,energy supply and networks digital,scottishpower.co.uk,https://www.scottishpower.co.uk/,none,,,,,,blocked,uk_nl
+Southern Water,Worthing,GB,water utility IT and data,southernwater.co.uk,https://www.southernwater.co.uk/,none,,,,,,blocked,uk_nl
+Stadtwerke Augsburg,Augsburg,DE,municipal utility,swa.de,,,,,,,,already in attempt-1,pub_de
+Stadtwerke Bielefeld,Bielefeld,DE,"municipal utility, IT unit",stadtwerke-bielefeld.de,,none,,,,,,already in attempt-1,util_de
+Stadtwerke Bonn,Bonn,DE,"municipal utility, IT unit",stadtwerke-bonn.de,,none,,,,,,already in attempt-1,util_de
+Stadtwerke Ingolstadt,Ingolstadt,DE,"municipal utility, IT unit",stadtwerke-ingolstadt.de,,none,stadtwerke-ingolstadt.de,,,,,no careers page,util_de
+Stadtwerke Kiel AG,Kiel,DE,municipal utility,stadtwerke-kiel.de,,,,,,,,already in attempt-1,pub_de
+Stadtwerke Münster,Münster,DE,"municipal utility, IT unit",stadtwerke-muenster.de,,none,,,,,,already in attempt-1,util_de
+Stadtwerke Osnabrück,Osnabrück,DE,"municipal utility, IT unit",stadtwerke-osnabrueck.de,,none,,,,,,already in attempt-1,util_de
+Stadtwerke Ulm/Neu-Ulm (SWU),Ulm,DE,municipal utility,swu.de,,,,,,,,blocked,pub_de
+Statistisches Bundesamt (Destatis),Wiesbaden,DE,"federal statistics office, IT",destatis.de,https://www.destatis.de/DE/Ueber-uns/Karriere/Stellenangebote/_inhalt.html,other,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+Stromnetz Berlin GmbH,Berlin,DE,distribution grid operator,stromnetz.berlin,,,,,,,,already in attempt-1,pub_de
+Student Loans Company,Glasgow,GB,student finance systems,slc.co.uk,,none,,,,,,site down,uk_nl
+Stuttgarter Straßenbahnen (SSB),Stuttgart,DE,"municipal transport operator, digital unit",ssb-ag.de,,,,,,,,already in attempt-1,util_de
+SURF,Utrecht,NL,ICT cooperative for Dutch education and research,surf.nl,https://werkenbij.surf.nl/,own,werkenbij.surf.nl,,,,,already in attempt-1,gaps
+SVB,Den Haag,NL,pension and benefits IT,svb.nl,,none,,,,,,site down,uk_nl
+swb AG Bremen,Bremen,DE,"municipal utility and transport group, IT unit",swb-gruppe.de,https://www.swb-gruppe.de/ueber-swb/karriere/stellenangebote,own,swb-gruppe.de,,,,,already in attempt-1,util_de
+Südwestfalen-IT,Soest,DE,"municipal IT provider, South Westphalia",suedwestfalen-it.de,,none,,,,,,site down,pub_de
+Techniker Krankenkasse (TK),Hamburg,DE,statutory health insurer (public-law body) with large in-house IT,tk.de,https://www.tk.de/service/app/2055100/stellenmarkt/suche.app,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",gaps
+TenneT Germany GmbH,Bayreuth,DE,transmission grid operator,tennet.eu,,,,,,,,blocked,pub_de
+Thüga,München,DE,"holding of municipal utilities, shared IT services",thuega.de,,,,,,,,not looked up,util_de
+Thüringer Energie AG (TEAG),Erfurt,DE,"regional energy utility, majority municipally owned",teag.de,,,,,,,,already in attempt-1,gaps
+Toll Collect GmbH,Berlin,DE,"federally owned truck-toll operator, IT-heavy",toll-collect.de,,none,,,,,,no careers page,gaps
+TransnetBW GmbH,Stuttgart,DE,transmission grid operator,transnetbw.de,https://www.transnetbw.de/de/karriere/stellenangebote,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+Transport for Greater Manchester,Manchester,GB,regional transport data and ticketing,tfgm.com,https://tfgm.com/careers,none,,,,,,blocked,uk_nl
+Transport for London,London,GB,"transport digital, data and ticketing",tfl.gov.uk,https://tfl.gov.uk/corporate/careers/,none,,,,,,blocked,uk_nl
+Transport for Wales,Cardiff,GB,rail and bus digital services,tfw.wales,https://jobs.tfw.wales/jobs/home/,other,,,,,,blocked,uk_nl
+Tribal Group,London,GB,education and public-sector software,tribalgroup.com,https://www.tribalgroup.com/careers,none,,,,,,no careers page,uk_nl
+UK Health Security Agency,London,GB,public health data and IT,ukhsa.gov.uk,https://www.ukhsa.gov.uk/careers,none,,,,,,site down,uk_nl
+UK Power Networks,London,GB,electricity distribution IT,ukpowernetworks.co.uk,https://ukpowernetworks.co.uk/,none,,,,,,blocked,uk_nl
+Umweltbundesamt,Dessau-Roßlau,DE,"federal environment agency, data and IT",umweltbundesamt.de,,none,,,,,,no careers page,pub_de
+Uniper,Düsseldorf,DE,"energy group, IT and digital units",uniper.energy,,,,,,,,blocked,util_de
+United Utilities,Warrington,GB,water utility IT and data,unitedutilities.com,https://www.unitedutilities.com/corporate/careers/,own,unitedutilities.com,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+UWV,Amsterdam,NL,employee insurance and benefits IT,uwv.nl,https://www.uwv.nl/werkenbijuwv,own,werkenbij.uwv.nl,,,,,blocked,uk_nl
+Vattenfall Europe Berlin,Berlin,DE,"energy utility, Berlin operations",vattenfall.de,,,,,,,,already in attempt-1,pub_de
+Vattenfall NL,Amsterdam,NL,energy supply digital teams,vattenfall.nl,,none,,,,,,already in attempt-1,uk_nl
+VBN Verkehrsverbund Bremen/Niedersachsen,Bremen,DE,"transport association, digital units",vbn.de,https://www.vbn.de/vbn/karriere,own,,,,,,"held back: the jobs read are menu, programme, product or staff-story links; the real job list loads by script or sits elsewhere",pub_de
+VRR Verkehrsverbund Rhein-Ruhr,Essen,DE,"transport association, digital units",vrr.de,,none,,,,,,blocked,pub_de
+Wessex Water,Bath,GB,water utility IT and data,wessexwater.co.uk,https://www.wessexwater.co.uk/,none,,,,,,blocked,uk_nl
+Westdeutscher Rundfunk (WDR),Köln,DE,"public broadcaster, IT and digital units",wdr.de,,,,,,,,already in attempt-1,pub_de
+Westnetz,Dortmund,DE,"distribution grid operator, IT unit",westnetz.de,,,,,,,,already in attempt-1,util_de
+Wilken,Ulm,DE,utility and public-sector software vendor,wilken.de,,none,,,,,,already in attempt-1,util_de
+WSW Energie & Wasser (Wuppertal),Wuppertal,DE,municipal energy and water utility,wsw-online.de,,,,,,,,already in attempt-1,pub_de
+Xoserve,Solihull,GB,central data service provider for the GB gas market,xoserve.com,https://www.xoserve.com/about-us/careers/careers-at-xoserve/,other,xoservelimited,,,,,blocked,gaps
+ZITiS (Zentrale Stelle für Informationstechnik im Sicherheitsbereich),München,DE,federal security IT research and support,zitis.bund.de,,,,,,,,site down,pub_de
+ÜSTRA Hannoversche Verkehrsbetriebe,Hannover,DE,"public transport operator, digital units",ustra.de,,,,,,,,already in attempt-1,pub_de
