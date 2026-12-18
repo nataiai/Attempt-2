@@ -1,0 +1,75 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+Muzz,London,GB,dating app,muzz.com,https://muzz.com/careers,other,Muzz,14,5,0,5,added,uk_nl
+Runna,London,GB,running coaching app,runna.com,https://jobs.ashbyhq.com/runna,ashby,runna,9,5,0,5,added,gaps
+OpenUp,Amsterdam,NL,employee mental-wellbeing platform,openup.com,https://job-boards.greenhouse.io/openup,greenhouse,openup,12,3,0,3,added,gaps
+Calm,London,GB,sleep and meditation app,calm.com,https://www.calm.com/careers,greenhouse,calm,2,1,0,1,added,uk_nl
+Knuddels,Karlsruhe,DE,chat community and social app,knuddels.de,https://knuddels.recruitee.com/,recruitee,knuddels,2,1,1,0,added,gaps
+Yoto,London,GB,kids audio player and content app,yotoplay.com,https://careers.yotoplay.com/,teamtailor,careers.yotoplay.com,9,1,0,1,added,uk_nl
+Zwift,London,GB,indoor cycling and running app,zwift.com,https://zwift.com/careers,greenhouse,zwift,6,1,0,1,added,uk_nl
+Big Health (Sleepio),London,GB,digital CBT sleep app,bighealth.com,https://bighealth.com/careers,none,,8,0,0,0,added,uk_nl
+Blinkist,Berlin,DE,Non-fiction book summary app,blinkist.com,https://job-boards.greenhouse.io/go1blinkist,greenhouse,go1blinkist,0,0,0,0,added,app_de
+Breeze,Rotterdam,NL,dating app that books real dates,breeze.social,https://breeze.homerun.co/,other,breeze,0,0,0,0,added,gaps
+Fiit,London,GB,fitness app,fiit.com,https://onefiit.notion.site/Careers-at-FIIT-1ed5b685b664808eb866ee1b49597c15,other,onefiit,0,0,0,0,added,uk_nl
+Freeletics,Munich,DE,Digital fitness coaching app,freeletics.com,https://freeletics.jobs.personio.com/,personio,freeletics.com,0,0,0,0,added,app_de
+Gymondo,Berlin,DE,"Fitness, yoga and nutrition app",gymondo.de,https://gymondo-gmbh.jobs.personio.com/,personio,gymondo-gmbh.com,6,0,0,0,added,app_de
+Headspace,London,GB,meditation and mental health app,headspace.com,https://job-boards.greenhouse.io/hs,greenhouse,hs,1,0,0,0,added,uk_nl
+Jodel,Berlin,DE,Anonymous local social network app,jodel.com,https://jodel.jobs.personio.de/,personio,jodel.de,1,0,0,0,added,app_de
+Lovoo,Dresden,DE,Dating and social discovery app,lovoo.com,https://about.lovoo.com/en/jobs/,own,,0,0,0,0,added,app_de
+Noom,New York,US,health and weight-management app,noom.com,https://www.noom.com/careers,greenhouse,noomgrowth,3,0,0,0,added,uk_nl
+Parship,Hamburg,DE,Online dating platform,parship.de,https://www.parshipmeet.com/en/careers/,other,ParshipMeet,0,0,0,0,added,app_de
+ROMEO (Erasys GmbH),Berlin,DE,gay dating and social app,romeo.com,https://romeo.com/karriere,own,,0,0,0,0,added,gaps
+Virtuagym,Amsterdam,NL,fitness app and gym software,virtuagym.com,https://jobs.virtuagym.com/,teamtailor,jobs.virtuagym.com,8,0,0,0,added,gaps
+TikTok,London,GB,short video social app,tiktok.com,https://www.tiktok.com/careers/current-openings/,own,,3,2,0,0,"held back: 2 of 2 shown jobs are on other sites, e.g. https://lifeattiktok.com/",uk_nl
+Arkipel,Amsterdam,NL,"sports apps group (Relive, JOIN, REN, Kunu)",arkipel.com,,none,,,,,,no careers page,gaps
+Asana Rebel,Berlin,DE,Yoga-inspired fitness and wellness app,not checked,,none,,,,,,already in attempt-1,app_de
+Babbel,Berlin,DE,Language learning app,babbel.com,,none,babbel,,,,,already in attempt-1,app_de
+Bumble,London,GB,dating app,bumble.com,,,,,,,,already in attempt-1,uk_nl
+Busuu,London,GB,language learning app,busuu.com,https://www.busuu.com/en/careers,own,busuu,,,,,already in attempt-1,uk_nl
+Clue (BioWink GmbH),Berlin,DE,Reproductive health and cycle tracking app,helloclue.com,,none,helloclue,,,,,already in attempt-1,app_de
+Duolingo,Pittsburgh,US,language learning app,duolingo.com,https://job-boards.greenhouse.io/duolingo,greenhouse,duolingo,61,0,,,added,uk_nl
+EGYM,not confirmed by search,DE,Fitness equipment and training platform,egym.com,,,,,,,,already in attempt-1,app_de
+Endel,Berlin,DE,"sound wellness app (focus, sleep)",endel.io,,none,,,,,,no careers page,gaps
+Fastic,Berlin,DE,Fasting and nutrition app (B2C freemium),fastic.com,,none,,,,,,no careers page,app_de
+Feeld,London,GB,dating and social app,feeld.co,https://apply.workable.com/feeldco/,workable,feeldco,,,,,ok (workable),uk_nl
+Flo Health,London,GB,period and health tracking app,flo.health,,,,,,,,already in attempt-1,uk_nl
+foodspring,Berlin,DE,fitness nutrition D2C brand,foodspring.de,,,,,,,,already in attempt-1,gaps
+Gymshark,Solihull,GB,fitness apparel brand with a training app,gymshark.com,,,,,,,,already in attempt-1,gaps
+Hinge,London,GB,dating app,hinge.co,https://hinge.co/careers,own,,,,,,"held back: reads a research page, not jobs",uk_nl
+Huel,Tring,GB,nutrition D2C brand,huel.com,,,,,,,,already in attempt-1,gaps
+Inner Circle,Amsterdam,NL,curated dating app,theinnercircle.co,,,,,,,,not looked up,gaps
+JOYclub (F&P GmbH),Leipzig,DE,dating and social community for adults (5M+ members),joyclub.de,,none,,,,,,no careers page,gaps
+Kitchen Stories,Berlin,DE,recipe and cooking app,kitchenstories.com,,,,,,,,already in attempt-1,gaps
+Knowunity,Berlin,DE,learning app for pupils,knowunity.com,,,,,,,,already in attempt-1,gaps
+KptnCook,Berlin,DE,recipe and meal-planning app,kptncook.com,https://kptncook-jobs.kenjo.io/,other,kptncook,,,,,blocked,gaps
+Lapse,London,GB,photo-sharing social app,lapse.com,,none,,,,,,blocked,gaps
+Lingoda,Berlin,DE,online language school,lingoda.com,,,,,,,,already in attempt-1,gaps
+LoveScout24 (FriendScout24 GmbH),Munich,DE,dating platform,lovescout24.de,,none,,,,,,no careers page,gaps
+MAGIX Software,Berlin,DE,"consumer photo, video and music software",magix.com,https://karriere.magix.com/de?id=4a8970,own,,,,,,blocked,gaps
+Memrise,London,GB,language learning app,memrise.com,https://apply.workable.com/memrise/,workable,memrise,,,,,ok (workable),uk_nl
+"Meta (Facebook, Instagram, WhatsApp)",London,GB,social apps,meta.com,https://www.metacareers.com/jobs,own,,0,0,,,added,gaps
+nebenan.de (Good Hood GmbH),Berlin,DE,neighbourhood social network,nebenan.de,,none,,,,,,no careers page,gaps
+Olio,London,GB,food-sharing community app,olioex.com,https://olio.jobs.personio.com/,personio,olio.com,,,,,blocked,uk_nl
+Oura,Oulu,FI,smart ring and health app,ouraring.com,https://job-boards.greenhouse.io/oura,greenhouse,oura,99,4,,,added,uk_nl
+Outdooractive,Immenstadt im Allgäu,DE,outdoor and hiking app,outdooractive.com,,,,,,,,already in attempt-1,gaps
+Paired,London,GB,couples relationship app,paired.com,https://apply.workable.com/paired/,workable,paired,,,,,ok (workable),gaps
+Peloton,New York,US,connected fitness app,onepeloton.com,https://careers.onepeloton.com/,greenhouse,peloton,50,2,,,added,uk_nl
+phase6,Darmstadt,DE,vocabulary learning app,phase-6.de,,,,,,,,already in attempt-1,gaps
+Pinterest,London,GB,visual social and discovery app,pinterest.com,https://www.pinterestcareers.com/,own,,,,,,held back: reads job-area and blog links; job links give no location,uk_nl
+Polarsteps,Amsterdam,NL,travel tracking and photo app,polarsteps.com,,,,,,,,already in attempt-1,uk_nl
+Reddit,London,GB,social community app,reddit.com,https://job-boards.greenhouse.io/reddit,greenhouse,reddit,175,3,,,added,uk_nl
+simpleclub,Berlin,DE,school learning app,simpleclub.com,,,,,,,,already in attempt-1,gaps
+Snap,London,GB,camera and social app,snap.com,https://careers.snap.com/jobs,own,,,,,,held back: job links give no location; the list is mostly US jobs,uk_nl
+Strava,London,GB,running and cycling social fitness app,strava.com,https://job-boards.greenhouse.io/strava,greenhouse,strava,27,0,,,added,uk_nl
+Sweatcoin,London,GB,step-reward fitness app,sweatcoin.com,,none,,,,,,no careers page,uk_nl
+Tandem,Berlin,DE,language exchange app,tandem.net,,,,,,,,already in attempt-1,gaps
+Tellonym,Berlin,DE,Anonymous Q&A social app,tellonym.me,https://app.welcometothejungle.com/companies/Tellonym,other,Tellonym,,,,,ok,app_de
+The Body Coach (Joe Wicks),London,GB,fitness app and content,thebodycoach.com,,none,,,,,,no careers page,uk_nl
+Thriva,London,GB,at-home health testing and wellness app,thriva.co,,,,,,,,already in attempt-1,uk_nl
+tonies,Düsseldorf,DE,Toniebox kids audio player and app (parenting),tonies.com,,,,,,,,already in attempt-1,gaps
+Too Good To Go,London,GB,food-waste app,toogoodtogo.com,https://jobs.ashbyhq.com/toogoodtogo,ashby,toogoodtogo,54,2,,,added,uk_nl
+Unmind,London,GB,workplace mental-health app,unmind.com,,,,,,,,already in attempt-1,gaps
+Urban Sports Club,Berlin,DE,Sports and fitness membership platform,urbansportsclub.com,,none,urbansportsclub,,,,,already in attempt-1,app_de
+what3words,London,GB,location and navigation app,what3words.com,,none,what3words,,,,,already in attempt-1,uk_nl
+Whoop,Boston,US,wearable fitness and health tracking app,whoop.com,https://jobs.ashbyhq.com/whoop,ashby,whoop,90,0,,,added,uk_nl
+YAZIO,Erfurt,DE,calorie counter and nutrition app,yazio.com,,,,,,,,already in attempt-1,gaps
+ZOE,London,GB,nutrition and gut-health app,zoe.com,,,,,,,,already in attempt-1,gaps
