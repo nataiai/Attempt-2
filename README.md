@@ -104,6 +104,7 @@ Gaps in attempt-1 that this check found:
 | [`research/hredu_de.csv`](research/hredu_de.csv) | 203 HR, payroll and recruiting software, learning platforms, language apps and legal-tech companies (93 in Germany, 77 UK, 31 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/proptech_de.csv`](research/proptech_de.csv) | 168 proptech, construction-software, building-automation and smart-home companies (106 in Germany, 35 UK, 26 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/telecom_de.csv`](research/telecom_de.csv) | 163 telecom operators and their tech units, fibre companies, network-equipment and telephony makers, IoT-connectivity and CPaaS companies (97 in Germany, 54 UK, 12 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
+| [`research/mobility_de.csv`](research/mobility_de.csv) | 109 mobility-tech companies: car sharing and ride pooling, micromobility, EV charging, fleet telematics, rail software and maps (62 in Germany, 27 UK, 20 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/cc_accounts.json`](research/cc_accounts.json) | The job-board accounts found in Common Crawl, per job system. |
 | [`discovery/`](discovery) | The scripts that produced the files. See [How to rerun](#how-to-rerun). |
 

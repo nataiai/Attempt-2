@@ -1,0 +1,110 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+Masabi,London,GB,mobile ticketing for public transport,masabi.com,https://jobs.ashbyhq.com/masabi,ashby,masabi,19,10,0,10,added,uk_nl
+EWE Go,Oldenburg,DE,EV-charging network and charging app,ewe-go.de,https://ewe-go.de/ueber-uns/karriere,own,,17,9,9,1,added,gaps
+Sqills,Enschede,NL,rail and bus reservation and ticketing platform (S3 Passenger),sqills.com,https://careers.sqills.com/vacancies,recruitee,sqills,9,7,0,6,added,gaps
+JobRad,Freiburg,DE,bike leasing platform for employers,jobrad.org,https://karriere.jobrad.org/,own,karriere.jobrad.org,8,6,6,0,added,mob_de
+YellowFox,Wilsdruff (Dresden),DE,fleet telematics software,yellowfox.de,https://yellowfox.de/unternehmen/jobs/,own,,6,5,1,0,added,gaps
+ADS-TEC Energy,Weilheim an der Teck,DE,fast charging hardware and software,ads-tec.com,https://adstec-karriere.dvinci-hr.com/de/jobs,dvinci,adstec-karriere,20,4,4,0,added,mob_de
+Check,Amsterdam,NL,e-moped and car sharing,ridecheck.app,https://jobs.ridecheck.app/jobs,teamtailor,jobs.ridecheck.app,8,4,0,4,added,gaps
+Allego,Arnhem,NL,public EV charging network,allego.com,https://job-boards.greenhouse.io/allego,greenhouse,allego,16,3,0,3,added,uk_nl
+Cyclomedia,Zaltbommel,NL,street-level imagery and geospatial data,cyclomedia.com,https://cyclomediatechnology.recruitee.com/,recruitee,cyclomediatechnology,12,3,0,3,added,gaps
+Webfleet,Amsterdam,NL,fleet telematics and management software,webfleet.com,https://careers.webfleet.com/,own,,7,3,1,3,added,gaps
+ParkBee,Amsterdam,NL,parking app and car-park platform,parkbee.com,https://careers.parkbee.com/jobs,teamtailor,careers.parkbee.com,6,2,0,1,added,gaps
+fleetster,Munich,DE,fleet management and corporate car-sharing software,fleetster.de,https://www.fleetster.de/fleetster-team,none,,4,1,1,1,added,gaps
+geOps,Freiburg im Breisgau,DE,public-transport maps and real-time passenger information software,geops.com,https://geops.com/karriere,own,,4,1,0,0,added,gaps
+Hubject,Berlin,DE,eRoaming platform for charging networks,hubject.com,https://hubject-gmbh.jobs.personio.de/,personio,hubject-gmbh.de,1,1,0,1,added,mob_de
+IONITY,Munich,DE,high-power EV charging network,ionity.eu,https://ionity.eu/ionity/careers,own,,1,1,1,0,added,mob_de
+MOQO,Aachen,DE,white-label car- and bike-sharing software,moqo.de,https://moqo.de/jobs,own,,2,1,0,1,added,gaps
+Shuttel,Amersfoort,NL,business mobility card and app,shuttel.nl,https://shuttel.nl/over-shuttel/werken-bij/,own,,1,1,0,0,added,gaps
+Beryl,London,GB,bike and scooter sharing,beryl.cc,https://beryl.bamboohr.com/careers/list,bamboohr,beryl,0,0,0,0,added,uk_nl
+Blacklane,Berlin,DE,chauffeur ride-booking platform,blacklane.com,https://boards.greenhouse.io/blacklane,greenhouse,blacklane,6,0,0,0,added,gaps
+cambio CarSharing,Bremen,DE,station-based car sharing,cambio-carsharing.de,https://www.cambio-carsharing.de/stellenangebote,none,,1,0,0,0,added,gaps
+ChargeX,Munich,DE,modular EV-charging systems and charging-management software,chargex.de,https://chargex.de/karriere,none,,0,0,0,0,added,gaps
+Cleverciti,Munich,DE,smart-parking sensors and guidance software,cleverciti.com,https://cleverciti.com/en/careers,none,,0,0,0,0,added,gaps
+Deutsche Dienstrad,Schweinfurt,DE,digital company-bike leasing platform (JobRad peer),deutsche-dienstrad.de,https://www.deutsche-dienstrad.de/ueber-uns/jobs,other,deutsche-dienstrad,0,0,0,0,added,gaps
+EcoG,Munich,DE,operating system and software for EV chargers,ecog.io,https://ecog.io/careers,personio,ecog.de,1,0,0,0,added,gaps
+ev.energy,London,GB,EV smart-charging and flexibility software,ev.energy,https://evenergy.careers.hibob.com/jobs,other,evenergy,0,0,0,0,added,gaps
+Getaround Germany,Berlin,DE,peer-to-peer car sharing platform,getaround.com,https://getaround.com/careers,polymer,getaround,2,0,0,0,added,mob_de
+idem telematics,Munich,DE,"telematics for road freight (trailers, trucks)",idemtelematics.com,https://idemtelematics.com/de/unternehmen/karriere.html,own,,0,0,0,0,added,gaps
+NAVIT,Berlin,DE,mobility-budget platform for employers,navit.com,https://navit.com/de/jobs-karriere,join,navitcom,3,0,0,0,added,gaps
+Quartix,Newtown,GB,vehicle tracking and fleet software (LSE-listed),quartix.com,https://www.quartix.com/company/jobs/,own,,1,0,0,0,added,gaps
+Shell Recharge Solutions (NewMotion),Amsterdam,NL,EV charging software and services,newmotion.com,https://newmotion.com/karriere,none,,0,0,0,0,added,uk_nl
+SPEDION,Krombach,DE,truck telematics and transport apps,spedion.de,https://spedion.de/karriere/stellenangebote/,own,,8,0,0,0,added,gaps
+Splyt,London,GB,ride-hailing and mobility booking API for super-apps,splyt.com,https://splyt.bamboohr.com/careers,other,splyt,0,0,0,0,added,gaps
+Swapfiets,Amsterdam,NL,bike subscription,swapfiets.com,https://swapfiets.com/careers,unknown,,1,0,0,0,added,uk_nl
+Swobbee,Berlin,DE,battery swapping for e-bikes and e-scooters,swobbee.com,https://swobbee.com/jobs/,own,,0,0,0,0,added,mob_de
+Talixo,Berlin,DE,booking platform for pre-booked taxi and transfer rides,talixo.de,https://talixo.de/careers/,bamboohr,talixo,0,0,0,0,added,gaps
+Ticketer,Hungerford,GB,"bus ticketing, fleet and data software",ticketer.com,https://ticketer.careers.hibob.com/jobs,other,ticketer,0,0,0,0,added,gaps
+Tracsis,Leeds,GB,rail and transport planning software,tracsis.com,https://tracsis.careers.hibob.com/jobs,other,tracsis,1,0,0,0,added,uk_nl
+Trakm8,Coleshill,GB,"fleet telematics, cameras and route optimisation",trakm8.com,https://www.trakm8.com/careers/,workday,volarisgroup/wd3/Trakm8,0,0,0,0,added,gaps
+Ubilabs,Hamburg,DE,maps and location-data software,ubilabs.com,https://ubilabs.com/de/karriere,personio,ubilabs.de,1,0,0,0,added,gaps
+Veezu,Cardiff,GB,ride-hailing platform,veezu.co.uk,https://www.veezu.co.uk/about/careers,none,,0,0,0,0,added,gaps
+VivaCity (Vivacity Labs),London,GB,AI traffic sensors and transport data,vivacitylabs.com,https://vivacitylabs.com/about-us/vacancies/,lever,vivacitylabs,0,0,0,0,added,gaps
+what3words,London,GB,location and addressing platform,what3words.com,https://jobs.ashbyhq.com/what3words,ashby,what3words,3,0,0,0,added,uk_nl
+Zeelo,London,GB,commuter-shuttle software and services,zeelo.co,https://zeelo.co/careers,none,,0,0,0,0,added,gaps
+iris-GmbH infrared & intelligent sensors,Berlin,DE,passenger-counting sensors and data software for public transport,iris-sensing.com,https://iris-sensing.com/career/,none,,13,8,8,1,"held back: 8 of 8 shown jobs are on other sites, e.g. https://init-portal-iris.rexx-systems.com/Junior-Netzwerk-Engineer-mwd-de-j1230.",gaps
+9292,Amsterdam,NL,public transport journey planner,9292.nl,https://9292.nl/,none,,,,,,no careers page,uk_nl
+Addison Lee,London,GB,private hire and courier app technology,addisonlee.com,https://addisonlee.com,not checked,,,,,,already in attempt-1,uk_nl
+Alstom UK,Derby,GB,rail vehicles and signalling,alstom.com,https://career5.successfactors.eu/career?career_company=ALSTOM&lang=en_GB&company=ALSTOM,successfactors,ALSTOM,,,,,ok,uk_nl
+CARIAD,Ingolstadt,DE,automotive software engineering (Volkswagen group),cariad.technology,,,,,,,,already in attempt-1,mob_de
+char.gy,London,GB,home and kerbside EV charging,char.gy,,,,,,,,already in attempt-1,uk_nl
+chargebyte,Leipzig,DE,EV-charging controllers and charging-communication software,chargebyte.com,https://chargebyte.com/company/careers,own,,,,,,"held back: the jobs read are news, staff-story, interview-guide or job-area links; the real job list loads by script or sits elsewhere",gaps
+chargecloud,Berlin,DE,charging hardware and billing software for EV charging,chargecloud.de,,,,,,,,already in attempt-1,mob_de
+Citymapper,London,GB,transit and urban mobility app,citymapper.com,https://citymapper.com/jobs,greenhouse,via,,,,,already in attempt-1,uk_nl
+Connected Kerb,London,GB,kerbside EV charging,connectedkerb.com,https://apply.workable.com/connected-kerb/,workable,connected-kerb,,,,,ok (workable),uk_nl
+Cubic Transportation Systems,Salfords (Redhill),GB,fare-collection and ticketing systems (TfL Oyster and contactless),cubic.com,https://cubic.com/careers,none,,,,,,blocked,gaps
+DB Systel,Frankfurt am Main,DE,IT and software engineering for Deutsche Bahn,dbsystel.de,https://dbsystel.de,not checked,,,,,,already in attempt-1,mob_de
+door2door,Berlin,DE,on-demand ride sharing and shuttle software,door2door.io,https://apply.workable.com/door2door/,workable,door2door,,,,,ok (workable),mob_de
+Dott,Amsterdam,NL,micromobility sharing,dott.com,https://dott.com,not checked,,,,,,already in attempt-1,uk_nl
+ElaadNL,Arnhem,NL,EV charging research and standards,elaad.nl,https://elaad.nl/werken-bij,none,,,,,,no careers page,uk_nl
+elli,Berlin,DE,EV charging network and charging software,elli.eco,https://jobs.volkswagen-group.com/Elli/?locale=en_US,other,Elli,,,,,"held back: reads the Volkswagen group board (mostly CARIAD jobs), not Elli's own list",mob_de
+Emmy,Berlin,DE,electric car sharing and subscriptions,emmy.de,,,,,,,,site down,mob_de
+eos.uptrade,Hamburg,DE,mobile ticketing and fare-sales software for public transport,eos-uptrade.de,https://eos-uptrade.de/de/karriere/offene-positionen,own,,,,,,"held back: the jobs read are news, staff-story, interview-guide or job-area links; the real job list loads by script or sits elsewhere",gaps
+Fastned,Amsterdam,NL,fast-charging stations,fastned.nl,not located,none,,,,,,no careers page,uk_nl
+Felyx,Amsterdam,NL,scooter sharing,felyx.com,https://felyx.com,not checked,,,,,,already in attempt-1,uk_nl
+FINN,Munich,DE,all-inclusive monthly car subscription platform,finn.auto,,,,,,,,already in attempt-1,mob_de
+FlixBus,Munich,DE,long-distance bus booking and operator,flixbus.com,not located,none,,,,,,no careers page,mob_de
+FREE NOW,Hamburg,DE,ride hailing and taxi app,free-now.com,,,,,,,,already in attempt-1,mob_de
+Greenwheels,Amsterdam,NL,car sharing,greenwheels.com,https://greenwheels.com/,none,,,,,,no careers page,uk_nl
+HaCon,Hannover,DE,rail and transport planning software,hacon.de,,,,,,,,already in attempt-1,mob_de
+has.to.be,Munich,DE,EV charging management software (CSMS),has-to-be.com,https://has-to-be.com/karriere,greenhouse,chargepoint,,,,,ok,mob_de
+Heliox,Best,NL,fast-charging systems and software for e-bus and e-truck fleets,heliox-energy.com,https://www.heliox-energy.com/,none,,,,,,no careers page,gaps
+HERE Technologies,Berlin,DE,maps and navigation (German engineering office),here.com,,,,,,,,no careers page,mob_de
+High Mobility,Berlin,DE,connected-car data API,high-mobility.com,https://careers.high-mobility.com/,teamtailor,careers.high-mobility.com,,,,,"held back: the jobs read are news, staff-story, interview-guide or job-area links; the real job list loads by script or sits elsewhere",gaps
+Hiyacar,London,GB,peer-to-peer car sharing,hiyacar.com,https://www.hiyacar.co.uk/careers,unknown,,,,,,no careers page,uk_nl
+INIT,Karlsruhe,DE,public transport and rail software,init.de,https://init-ag.com,not checked,,,,,,already in attempt-1,mob_de
+Instadrive,Berlin,DE,car subscription platform,instadrive.com,,,,,,,,no careers page,mob_de
+INVERS,Netphen (Siegen),DE,telematics and software for car sharing and shared fleets,invers.com,https://jobs.invers.com/l/en/,recruitee,careers-analytics,,,,,already in attempt-1,gaps
+ioki,Munich,DE,on-demand mobility software and shuttles,ioki.com,,,,,,,,already in attempt-1,mob_de
+IVU Traffic Technologies,Berlin,DE,public transport planning and fleet software,ivu.de,,,,,,,,already in attempt-1,mob_de
+Komoot,Berlin,DE,outdoor route planning app,komoot.com,https://bndspn.com/careers-komoot,other,careers-komoot,,,,,"held back: komoot's page now lists its owner Bending Spoons' jobs, all linking to one page",mob_de
+Mapbox,London,GB,mapping and navigation platform,mapbox.com,https://mapbox.com,not checked,,,,,,already in attempt-1,uk_nl
+MILES Mobility,Berlin,DE,free-floating car sharing and subscriptions,miles.de,,,,,,,,already in attempt-1,mob_de
+Mobimeo,Berlin,DE,mobility and ticketing platform for public transport,mobimeo.com,https://mobimeo.de,not checked,,,,,,already in attempt-1,mob_de
+MOIA,Hamburg,DE,ride pooling operator and software (Volkswagen group),moia.io,,,,,,,,already in attempt-1,mob_de
+NavInfo Europe,Eindhoven,NL,map data and automotive data services,navinfo.eu,https://navinfo.eu/,none,,,,,,blocked,gaps
+nextbike,Leipzig,DE,bike sharing operator and software,nextbike.com,,,,,,,,already in attempt-1,mob_de
+NS (Nederlandse Spoorwegen),Utrecht,NL,national rail operator,ns.nl,,,,,,,,already in attempt-1,uk_nl
+Ohme,London,GB,smart home EV charging,ohme.com,https://ohme.com/careers,unknown,,,,,,no careers page,uk_nl
+Omio,Berlin,DE,"travel booking platform (rail, bus, flight)",omio.com,,,,,,,,blocked,mob_de
+Outdooractive,Immenstadt im Allgäu,DE,outdoor and trip planning platform and maps,outdooractive.com,,,,,,,,already in attempt-1,mob_de
+Oxa,Oxford,GB,autonomous vehicle software,oxa.tech,https://oxa.tech/careers/,unknown,,,,,,"held back: the jobs read are news, staff-story, interview-guide or job-area links; the real job list loads by script or sits elsewhere",uk_nl
+PACE Telematics (PACE Drive),Karlsruhe,DE,fuel and charging payment app,pacedrive.com,https://pacedrive.com/,none,,,,,,no careers page,gaps
+Parkopedia,London,GB,parking data and in-car parking services,parkopedia.com,https://parkopedia.com/,none,,,,,,blocked,gaps
+Passenger,London,GB,transit app and ticketing for operators,passenger.io,not located,none,,,,,,no careers page,uk_nl
+Peter Park,Munich,DE,barrier-free parking management with number-plate recognition,peter-park.de,,,,,,,,already in attempt-1,gaps
+Pod Point,London,GB,EV charging hardware and software,pod-point.com,https://pod-point.com,not checked,,,,,,already in attempt-1,uk_nl
+ProRail,Utrecht,NL,rail infrastructure,prorail.nl,https://www.werkenbijprorail.nl/vacatures,own,,,,,,"held back: the jobs read are news, staff-story, interview-guide or job-area links; the real job list loads by script or sits elsewhere",uk_nl
+Shiftmove,Berlin,DE,"fleet management software (Vimcar, Avrios, Optimum, Océan)",shiftmove.com,https://shiftmove.com/de/careers/job-board,workable,,,,,,ok (workable),gaps
+Siemens Mobility,Berlin,DE,rail signalling and transport software,siemens.com,https://jobs.siemens.com,not checked,,,,,,already in attempt-1,mob_de
+The Mobility House,Munich,DE,EV charging management software and energy software,mobilityhouse.com,,,,,,,,already in attempt-1,mob_de
+TomTom,Berlin,DE,"maps, navigation and telematics (German office)",tomtom.com,,,,,,,,already in attempt-1,mob_de
+Trainline,London,GB,rail and coach ticketing platform,thetrainline.com,https://trainline.com,not checked,,,,,,already in attempt-1,uk_nl
+Uber (Berlin engineering office),Berlin,DE,ride hailing engineering office,uber.com,https://jobs.uber.com/en/jobs/?location=Berlin,own,,,,,,"held back: the jobs read are news, staff-story, interview-guide or job-area links; the real job list loads by script or sits elsewhere",mob_de
+ubitricity,Berlin,DE,public EV charging infrastructure and software,ubitricity.com,,,,,,,,already in attempt-1,mob_de
+VanMoof,Amsterdam,NL,e-bikes with connected services,vanmoof.com,https://vanmoof.com,not checked,,,,,,already in attempt-1,uk_nl
+Vay,Berlin,DE,teledriving car rental platform,vay.io,,,,,,,,already in attempt-1,mob_de
+Wayve,London,GB,autonomous driving AI software,wayve.ai,https://wayve.ai,not checked,,,,,,already in attempt-1,uk_nl
+Wirelane,Berlin,DE,charging infrastructure software and operations,wirelane.com,,,,,,,,already in attempt-1,mob_de
+Wunder Mobility,Berlin,DE,"software platform for shared scooter, bike and car fleets",wundermobility.com,,,,,,,,already in attempt-1,mob_de
+Yunex Traffic,Munich,DE,"traffic management, tolling and road-traffic software",yunextraffic.com,https://www.yunextraffic.com/,,,,,,,blocked,gaps
