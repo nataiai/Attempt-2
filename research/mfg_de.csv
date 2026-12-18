@@ -1,0 +1,467 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+Koerber,Hamburg,DE,supply chain and packaging software and machinery,koerber.com,https://career5.successfactors.eu/careers?company=Koerber,successfactors,Koerber,182,54,4,35,added,mfg_de
+Babcock International,London,GB,"marine, nuclear and defence engineering",babcockinternational.com,https://jobs.babcockinternational.com/search/,successfactors,Babcock,214,50,0,50,added,gaps
+MAN Truck & Bus,Munich,DE,commercial vehicles,man.eu,https://jobs.man.eu/,successfactors,jobs.man.eu,150,46,40,8,added,mfg_de
+Fendt,Marktoberdorf,DE,agricultural machinery,fendt.com,https://careers.agcocorp.com/go/Fendt/2576000/,other,careers.agcocorp.com Fendt/2576000,231,39,0,24,added,gaps
+Vaillant,Remscheid,DE,heating and climate systems,vaillant-group.com,https://jobs.vaillant-group.com/?locale=de_DE,successfactors,jobs.vaillant-group.com,103,36,1,24,added,mfg_de
+Nordex,Hamburg,DE,wind turbine manufacturing,nordex-online.com,https://jobs.nordex-online.com/search,other,jobs.nordex-online.com,266,35,18,34,added,gaps
+Busch Group,Maulburg,DE,vacuum pumps and systems,buschvacuum.com,https://www.buschvacuum.com/us/en/company/career/,other,jobs.buschvacuum.com/busch/search,91,31,25,13,added,gaps
+VEGA Grieshaber,Schiltach,DE,level and pressure sensors,vega.com,https://www.vega.com/karriere/jobalarm,own,vega.com,81,29,29,1,added,gaps
+GXO Logistics Germany,Hamburg,DE,contract logistics,gxo.com,https://jobs.gxo.com/,other,,277,28,1,27,added,logistics_de
+CLAAS,Harsewinkel,DE,agricultural machinery and digital farming,claas.com,https://www.claas.com/en-us/career/jobs-us,own,,99,27,18,7,added,mfg_de
+Mann+Hummel,Ludwigsburg,DE,filtration systems,mann-hummel.com,https://www.mann-hummel.com/de/karriere/stellenangebote.html,other,mannhummel,166,26,5,20,added,mfg_de
+Kaercher,Winnenden,DE,cleaning equipment,kaercher.com,https://careers.kaercher.com/?locale=en_US,successfactors,career55 (company id not read),110,25,16,3,added,mfg_de
+Knorr-Bremse,Munich,DE,braking systems for rail and commercial vehicles,knorr-bremse.com,https://careers.knorr-bremse.com/?locale=de_DE,other,,211,24,10,13,added,mfg_de
+RENK,Augsburg,DE,gears and drive systems,renk.com,https://www.renk.com/en/career/job-opportunities/opportunities-in-europe,softgarden,renk-group,81,23,23,2,added,mfg_de
+Salzgitter AG,Salzgitter,DE,steel and technology group,salzgitter-ag.com,https://www.salzgitter-ag.com/de/jobs-karriere/stellenangebote.html,successfactors,career5.successfactors.eu company=gesisgesel,158,23,23,6,added,gaps
+Webasto,Stockdorf,DE,roof systems and thermal management,webasto.com,https://jobs.webasto.com,other,,105,22,10,12,added,mfg_de
+Mahle,Stuttgart,DE,thermal management and engine components,mahle.com,https://jobs.mahle.com,own,,68,21,2,20,added,mfg_de
+Meyer Werft,Papenburg,DE,cruise shipbuilding,meyerwerft.de,https://www.meyerwerft.de/de/karriere,own,meyerwerft.de,181,20,20,6,added,gaps
+Signify,Eindhoven,NL,lighting products and connected systems,signify.com,https://www.signify.com/en-us/careers,own,,117,17,0,16,added,uk_nl
+Buerkert,Ingelfingen,DE,fluid control systems,burkert.com,https://www.burkert.com/en/company-career/career/job-openings?n=1,own,burkert.com,66,16,13,3,added,gaps
+Reckitt,Slough,GB,consumer health and hygiene manufacturing,reckitt.com,https://www.reckitt.com/careers/,own,,236,16,0,16,added,gaps
+John Deere Germany,Mannheim,DE,agricultural machinery and European technology centre,deere.de,https://jobs.deere.com/,other,jobs.deere.com,210,15,5,9,added,gaps
+AkzoNobel,Amsterdam,NL,paints and coatings manufacturing,akzonobel.com,https://careers.akzonobel.com/search/,other,careers.akzonobel.com (Phenom tenant ANDANAGB),100,13,0,7,added,gaps
+Aurubis,Hamburg,DE,copper production and recycling,aurubis.com,https://jobs.aurubis.com/berufsfeld/IT,other,unknown account (my-job-shop widget),54,13,11,2,added,gaps
+INFORM,Aachen,DE,optimisation software for logistics and production,inform-software.com,https://www.inform-software.com/en/career/vacancies,own,career.inform-software.com,29,13,13,2,added,gaps
+Agratas,Bridgwater,GB,battery cell manufacturing,agratas.com,https://www.agratas.com/careers/jobs-opening,own,,59,12,0,12,added,gaps
+BLG Logistics,Bremen,DE,contract logistics and automotive logistics,blg-logistics.com,https://www.blg-logistics.com/alle-stellenangebote,own,,131,12,10,1,added,logistics_de
+SupplyOn,Stuttgart,DE,automotive supply chain collaboration platform,supplyon.com,https://www.supplyon.com/en/career/,other,,20,12,5,7,added,logistics_de
+Versuni,Amsterdam,NL,household appliances,versuni.com,https://careers.versuni.com/gb/en/home,other,careers.versuni.com,56,11,1,10,added,gaps
+Boskalis,Papendrecht,NL,marine contracting and dredging,boskalis.com,https://careers.boskalis.com/vacancies,own,,20,9,0,7,added,uk_nl
+BSH Hausgeraete,Munich,DE,home appliances,bsh-group.com,https://jobs.bsh-group.de/index,other,,52,9,9,0,added,mfg_de
+Koenig & Bauer,Wuerzburg,DE,printing machinery,koenig-bauer.com,https://jobs.koenig-bauer.com/go/Alle-Stellen/3646801/,successfactors,jobs.koenig-bauer.com,51,9,9,4,added,mfg_de
+Jaguar Land Rover,Coventry,GB,automotive OEM; software and digital hubs,jaguarlandrover.com,https://www.jaguarlandrovercareers.com/search/,other,jaguarlandrovercareers.com,34,8,0,8,added,uk_nl
+trans-o-flex,Hamburg,DE,parcel and express delivery,trans-o-flex.com,https://jobs.tof.de/,other,tof,62,8,8,0,added,logistics_de
+Wacker Chemie,Munich,DE,chemicals and silicones,wacker.com,https://jobs.wacker.com/,successfactors,wackerchem,48,8,0,5,added,mfg_de
+Herrenknecht,Schwanau,DE,tunnel boring machines,herrenknecht.com,https://jobs.herrenknecht.com/stellenangebote.html,other,jobs.herrenknecht.com,54,7,7,2,added,gaps
+Portbase,Rotterdam,NL,port community system,portbase.com,https://werkenbij.portbase.com/,recruitee,portbase,12,7,0,0,added,gaps
+Schueco,Bielefeld,DE,window and facade systems,schueco.com,https://www.schueco.com/de/karriere/berufserfahrene,own,schueco.com,34,7,7,0,added,gaps
+Testo,Titisee-Neustadt,DE,measurement instruments and digital services,testo.com,https://jobs.testo.com/index,other,jobs.testo.com,85,7,5,1,added,gaps
+TK Elevator,Duesseldorf,DE,elevators and escalators with a digital hub,tkelevator.com,https://jobs.tkelevator.com/de,other,jobs.tkelevator.com,174,7,1,5,added,gaps
+Hoermann,Steinhagen,DE,doors and building automation,hoermann.de,https://www.hoermann.de/karriere/,none,,67,6,6,0,added,mfg_de
+MPDV Mikrolab,Mosbach,DE,manufacturing execution system software,mpdv.com,https://jobs.mpdv.com/search,other,jobs.mpdv.com,20,6,6,0,added,gaps
+Softing,Haar,DE,industrial and automotive communication software,softing.com,https://career.softing.com/de/job-angebote/stellenangebote/softing-deutschland.html,personio,softing.de,13,6,2,0,added,gaps
+Aalberts,Utrecht,NL,industrial technology and components,aalberts.com,https://aalberts.com/careers,own,,48,5,2,0,added,uk_nl
+Associated British Ports,London,GB,port operator,abports.co.uk,https://careers.abports.co.uk/,successfactors,C0014373926P,15,5,0,5,added,gaps
+Timocom,Erkrath,DE,freight marketplace and logistics software,timocom.com,https://karriere.timocom.de,own,karriere.timocom.de,17,5,5,0,added,mfg_de
+bremenports,Bremen,DE,port operator,bremenports.de,https://www.bremenports.de/karriere/stellenangebote,own,bremenports.de,24,4,0,0,added,logistics_de
+Brose Fahrzeugteile,Coburg,DE,automotive mechatronics and door systems,brose.com,https://www.brose.com/de-de/karriere/it/,other,brosefahrz,4,4,4,0,added,mfg_de
+CONTACT Software,Bremen,DE,PLM and IoT software for manufacturers,contact-software.com,https://stellenangebote.contact-software.com/stellenangebote.html,other,stellenangebote.contact-software.com,12,4,4,0,added,gaps
+Everllence,Augsburg,DE,large engines and turbomachinery,everllence.com,https://www.everllence.com/career,successfactors,jobs.everllence.com,9,4,4,0,added,gaps
+Ford Motor Company UK (Dunton technical centre),Basildon,GB,automotive engineering,ford.co.uk,https://www.careers.ford.com/en/search-jobs/United%20Kingdom,own,careers.ford.com,16,4,0,4,added,uk_nl
+GEIS Group,Saarbruecken,DE,logistics and transport services,geis-group.com,https://jobs.geis-group.com/,other,,235,4,0,0,added,logistics_de
+GROB-Werke,Mindelheim,DE,machine tools and e-mobility production lines,grobgroup.com,https://karriere.grobgroup.com/stellenangebote-deutschland,own,karriere.grobgroup.com,29,4,1,0,added,gaps
+Heidelberg Materials,Heidelberg,DE,cement and building materials,heidelbergmaterials.com,https://career.heidelbergmaterials.com/,other,unknown account (my-job-shop widget),64,4,4,2,added,gaps
+Hilscher,Hattersheim am Main,DE,industrial communication hardware and software,hilscher.com,https://www.hilscher.com/career/job-offers,own,hilscher.com,8,4,0,1,added,gaps
+Huisman,Schiedam,NL,heavy lifting and offshore equipment,huismanequipment.com,https://www.werkenbijhuisman.com/vacancies,own,werkenbijhuisman.com,17,4,0,4,added,gaps
+INEOS,London,GB,chemicals manufacturing,ineos.com,https://careers.ineos.com/jobs/,other,,75,4,0,4,added,gaps
+Manchester Airports Group,Manchester,GB,airport operator,magairports.com,https://mag-careers.com/,own,,29,4,0,4,added,gaps
+Mercedes-Benz.io,Stuttgart,DE,digital sales and web platforms for Mercedes-Benz,mercedes-benz.io,https://www.mercedes-benz.io/jobs,recruitee,mbio,7,4,0,4,added,gaps
+Soloplan,Kempten,DE,transport management software,soloplan.de,https://www.soloplan.de/karriere,own,soloplan.de,5,4,2,2,added,gaps
+AL-KO,Jettingen-Scheppach,DE,garden and vehicle technology,al-ko.com,https://al-ko.com/karriere/jobboerse/,dvinci,al-ko,3,3,1,0,added,mfg_de
+Eurogate,Hamburg,DE,container terminal operator,eurogate.de,https://www1.eurogate.de/karriere/,none,,3,3,0,0,added,logistics_de
+Fortescue Zero,Kidlington,GB,battery systems and electrification engineering,fortescue.com,https://careers.fortescue.com/en/,successfactors,FMGL,72,3,0,3,added,gaps
+Forvia Hella,Lippstadt,DE,automotive lighting and electronics,hella.com,https://hella.csod.com/ux/ats/careersite/3/home?c=hella&lang=en-US,other,hella,17,3,0,0,added,mfg_de
+GROHE,Duesseldorf,DE,sanitary fittings,grohe.com,https://grohe.softgarden.io/de/vacancies,softgarden,grohe,34,3,3,0,added,gaps
+Hermle,Gosheim,DE,machining centres,hermle.de,https://www.hermle.de/de/unternehmen-karriere/karriere/stellenangebote/stellenangebote-im-ausland/,own,,34,3,3,0,added,mfg_de
+HHLA Hamburger Hafen und Logistik,Hamburg,DE,port and logistics operator,hhla.de,https://hhla.de/karriere/stellenangebote,own,hhla.de,13,3,0,0,added,logistics_de
+KIRCHHOFF Automotive,Iserlohn,DE,automotive body structures,kirchhoff-automotive.com,https://kirchhoff-automotive.com/de/karriere/jobs/,other,,28,3,1,2,added,gaps
+Lenze,Aerzen,DE,"automation, drives and industrial software",lenze.com,https://karriere.lenze.com/stellenangebote.html,other,karriere.lenze.com,10,3,3,0,added,gaps
+Norma Group,Maintal,DE,fluid and joining technology,normagroup.com,https://jobs.normagroup.com/go/Professionals/4067201/,successfactors,jobs.normagroup.com,12,3,0,3,added,mfg_de
+Unilever,London,GB,consumer goods manufacturing,unilever.com,https://careers.unilever.com/en/search-jobs?orgIds=34155,own,,10,3,0,3,added,gaps
+AEB,Stuttgart,DE,trade compliance and logistics software,aeb.com,https://www.aeb.com/de/arbeiten-bei-aeb/jobs.php,own,aeb.com,5,2,2,0,added,gaps
+everstox,Munich,DE,fulfilment software platform,everstox.com,https://jobs.career-everstox.com/,teamtailor,career-everstox (custom domain jobs.career-everstox.com),2,2,2,2,added,gaps
+FedEx Germany,Frankfurt,DE,parcel and express delivery,fedex.com,https://careers.fedex.com/de-de,other,,25,2,0,0,added,logistics_de
+Gebr. Heller,Nuertingen,DE,machining centres,heller.biz,https://www.heller.biz/de/karriere,own,,42,2,0,2,added,mfg_de
+Heerema Marine Contractors,Leiden,NL,offshore construction and engineering,heerema.com,https://www.heerema.com/careers/,own,,3,2,0,1,added,uk_nl
+HEIDENHAIN,Traunreut,DE,measuring systems and CNC controls,heidenhain.com,https://www.heidenhain.com/de-de/karriere,own,,18,2,0,0,added,mfg_de
+Hermes,Hamburg,DE,parcel logistics,hermesworld.com,https://www.hermesworld.com/de/karriere/jobs/stellenangebote.html,own,,34,2,2,0,added,mfg_de
+Hilti,Kaufering,DE,construction tools,hilti.com,https://careers.hilti.group/en,own,,12,2,0,1,added,mfg_de
+Peel Ports,Liverpool,GB,port operator,peelports.com,https://jobs.peelports.com/,successfactors,peelportsi,8,2,0,2,added,gaps
+Roehm,Darmstadt,DE,methacrylate chemicals,roehm.com,https://roehm.jobs.hr.cloud.sap/go/Jobs_DE/9003402,successfactors,roehm.jobs.hr.cloud.sap,21,2,2,0,added,gaps
+SAMSON,Frankfurt am Main,DE,control valves and automation,samsongroup.com,https://jobs.samsongroup.com/,other,jobs.samsongroup.com,4,2,2,0,added,gaps
+Vopak,Rotterdam,NL,tank storage logistics,vopak.com,https://www.careersatvopak.com/jobs,teamtailor,www.careersatvopak.com,44,2,0,0,added,gaps
+AUMA Riester,Muellheim,DE,actuators and valve automation,auma.com,https://www.auma.com/de_DE/karriere/arbeiten-bei-AUMA/uebersicht,own,,10,1,1,0,added,mfg_de
+Brenntag,Essen,DE,chemical distribution and supply chain,brenntag.com,https://www.brenntag.com/en-de/career/techtalents/,own,brenntag.com,1,1,0,0,added,gaps
+Canon Production Printing,Venlo,NL,production printing systems,cpp.canon,https://jobs.cpp.canon/,successfactors,career5.successfactors.eu (company parameter not read),6,1,0,0,added,uk_nl
+cellcentric,Weilheim an der Teck,DE,fuel-cell systems for trucks,cellcentric.net,https://jobs.cellcentric.net/search/?q=,successfactors,jobs.cellcentric.net,2,1,0,1,added,gaps
+Eplan,Monheim am Rhein,DE,electrical engineering software,eplan.com,https://rittal.applytojob.com/apply,other,rittal,17,1,0,1,added,gaps
+Evonik,Essen,DE,specialty chemicals,evonik.com,https://www.evonik.com/en/careers.html,own,,10,1,1,0,added,mfg_de
+GEODIS Germany,Frankfurt,DE,freight forwarding and contract logistics,geodis.com,https://injob.geodis.com/accueil.aspx?LCID=1036,other,,3,1,0,1,added,logistics_de
+Hettich,Kirchlengern,DE,furniture fittings manufacturing,hettich.com,https://karriere.hettich.com/,own,karriere.hettich.com,1,1,1,0,added,gaps
+Hirschvogel,Denklingen,DE,forged automotive parts,hirschvogel.com,https://jobs.hirschvogel.com/go/Stellenangebote/5048601/,successfactors,jobs.hirschvogel.com,5,1,0,0,added,mfg_de
+Lotus Cars,Hethel,GB,sports car manufacturer,lotuscars.com,https://careers.lotuscars.com,own,careers.lotuscars.com,6,1,0,1,added,uk_nl
+Mercedes-AMG PETRONAS F1 Team,Brackley,GB,Formula 1 team with large software and data teams,mercedesamgf1.com,https://www.mercedesamgf1.com/careers/vacancies,own,,1,1,0,1,added,gaps
+Microlise,Nottingham,GB,transport telematics software,microlise.com,https://www.microlise.com/careers/,own,,2,1,0,1,added,gaps
+Prodrive,Banbury,GB,motorsport and automotive engineering,prodrive.com,https://careers.prodrive.com/vacancies,own,,6,1,0,1,added,gaps
+Riege Software,Meerbusch,DE,freight forwarding and customs software,riege.com,https://join.com/companies/riege,join,riege,1,1,1,0,added,gaps
+Schmitz Cargobull,Horstmar,DE,trailers and telematics,cargobull.com,https://career.cargobull.com/,other,cargobull,5,1,0,0,added,mfg_de
+VTG,Hamburg,DE,rail freight wagons and rail logistics,vtg.com,https://www.vtg.de/karriere/stellenangebote,own,vtg.de,12,1,0,0,added,gaps
+APM Terminals,The Hague,NL,global port terminal operator,apmterminals.com,https://www.apmterminals.com/careers/vacancies,workday,maersk/wd3/Maersk_Careers,2,0,0,0,added,gaps
+Beiersdorf,Hamburg,DE,consumer goods manufacturing,beiersdorf.com,https://www.beiersdorf.com/career/overview,none,,8,0,0,0,added,mfg_de
+Berlin Brandenburg Airport (BER),Berlin,DE,airport operator,berlin-airport.de,https://jobportal.berlin-airport.de/search/,other,jobportal.berlin-airport.de,0,0,0,0,added,logistics_de
+Bizerba,Balingen,DE,weighing and labelling systems with software,bizerba.com,https://www.bizerba.com/de/de/familien-unternehmen-seit-1866/jobs-karriere,own,,2,0,0,0,added,mfg_de
+Cargo One,Berlin,DE,air freight platform,cargo.one,https://jobs.ashbyhq.com/cargo-one,ashby,cargo-one,0,0,0,0,added,mfg_de
+Container xChange,Hamburg,DE,container leasing and trading marketplace,container-xchange.com,https://join.com/companies/container-xchange,join,container-xchange,1,0,0,0,added,logistics_de
+Contargo,Ludwigshafen,DE,inland container logistics,contargo.net,https://www.karriere-contargo.com/,other,,0,0,0,0,added,logistics_de
+Continental AG,Hannover,DE,"tyres, ADAS and automotive technology",continental.com,https://jobs.continental.com/de/,own,,5,0,0,0,added,mfg_de
+Cosworth,Northampton,GB,engines and automotive electronics,cosworth.com,https://www.cosworth.com/careers/,own,,0,0,0,0,added,gaps
+DMG MORI,Bielefeld,DE,machine tools with digital unit,dmgmori.com,https://www.dmgmori.com/de/karriere,none,,0,0,0,0,added,mfg_de
+Duerr,Bietigheim-Bissingen,DE,painting and automation systems,durr.com,https://jobs.durr-group.com/,other,,5,0,0,0,added,mfg_de
+Duesseldorf Airport,Duesseldorf,DE,airport operator,dus.com,https://www.dus.com/de-de/konzern/jobs/stellenangebote,own,dus.com,3,0,0,0,added,logistics_de
+e.solutions,Ingolstadt,DE,infotainment and cockpit software,esolutions.de,https://www.esolutions.de/de/du-bei-esolutions/jobs,other,esolutions.de,0,0,0,0,added,gaps
+Evri,Leeds,GB,parcel delivery,evri.com,https://jobs.dayforcehcm.com/en-GB/evri/CANDIDATEPORTAL,other,evri,0,0,0,0,added,uk_nl
+Expeditors Germany,Frankfurt,DE,freight forwarding,expeditors.com,https://www.expeditors.com/careers/jobs/,none,,0,0,0,0,added,logistics_de
+Festool,Wendlingen am Neckar,DE,power tools and connected tools,festool.com,https://www.festool.de/unternehmen/karriere,own,festool.de,2,0,0,0,added,gaps
+FORCAM ENISCO,Ravensburg,DE,MES and shop-floor software,forcam.com,https://forcam-enisco.net/karriere/#portal,other,forcam-enisco.net,1,0,0,0,added,gaps
+Grammer,Amberg,DE,automotive seating and interiors,grammer.com,https://www.grammer.com/karriere/stellenmarkt/,cornerstone,grammer-performance-management,0,0,0,0,added,mfg_de
+Hellmann Worldwide Logistics,Osnabrueck,DE,freight and logistics,hellmann.com,https://careers.hellmann.com/de/germany/,workday,hellmann/wd103/hellmannexternaljobs,16,0,0,0,added,mfg_de
+Huf Huelsbeck & Fuerst,Velbert,DE,automotive access and security electronics,huf-group.com,https://jobs.huf-group.com/search,other,jobs.huf-group.com,6,0,0,0,added,gaps
+IMI,Birmingham,GB,flow control engineering,imiplc.com,https://www.imiplc.com/people/careers,own,imiplc.com,0,0,0,0,added,gaps
+Intelligent Energy,Loughborough,GB,fuel cell technology,intelligent-energy.com,https://www.intelligent-energy.com/careers/current-vacancies/,own,intelligent-energy.com/careers/current-vacancies,0,0,0,0,added,uk_nl
+ITM Power,Sheffield,GB,electrolyser manufacturing,itm-power.com,https://itmpowerplc.bamboohr.com/careers,other,itmpowerplc,0,0,0,0,added,uk_nl
+JOYNEXT,Dresden,DE,automotive infotainment and connectivity electronics,joynext.com,https://www.joynext.com/de/Reason-For-Selecting/Job/,own,joynext.com,3,0,0,0,added,gaps
+Kiekert,Heiligenhaus,DE,automotive door and lock systems,kiekert.com,https://www.kiekert.com/karriere/stellenangebote/,other,kiekert,1,0,0,0,added,mfg_de
+Kloeckner & Co,Duisburg,DE,steel and metal distribution with digital platforms,kloeckner.com,https://www.kloeckner.com/karriere/stellenboerse/,own,kloeckner.com,2,0,0,0,added,gaps
+Kombiverkehr,Frankfurt,DE,intermodal rail freight operator,kombiverkehr.de,https://karriere.kombiverkehr.de/de/jobs/unsere-offenen-stellen,own,,1,0,0,0,added,logistics_de
+Kramp,Varsseveld,NL,agricultural parts distribution and e-commerce,kramp.com,https://group.kramp.com/en/careers/,none,,0,0,0,0,added,gaps
+Kromberg & Schubert,Abensberg,DE,automotive wiring systems,kromberg-schubert.com,https://www.purple-career.com/jobs,own,purple-career.com,0,0,0,0,added,gaps
+Laserhub,Stuttgart,DE,sheet-metal manufacturing platform,laserhub.com,https://laserhub-gmbh.jobs.personio.de/,personio,laserhub-gmbh.de,3,0,0,0,added,gaps
+LEDVANCE,Garching,DE,lighting products,ledvance.com,https://www.ledvance.com/en-int/company/career,own,ledvance.com,7,0,0,0,added,gaps
+Logivations,Munich,DE,warehouse digital-twin and AI software,logivations.com,https://join.com/companies/logivations,join,logivations,2,0,0,0,added,gaps
+Nissan Motor Manufacturing UK,Sunderland,GB,automotive production,nissan.co.uk,https://nissanmotor.jobs/,own,nissanmotor.jobs,1,0,0,0,added,uk_nl
+Port of Rostock,Rostock,DE,seaport operator,rostock-port.de,https://www.rostock-port.de/ueber-uns/karriere,none,,0,0,0,0,added,logistics_de
+PowerCo,Salzgitter,DE,battery cell manufacturing,powerco.de,https://careers.powerco.de/PowerCo_SE/search/?q=,successfactors,careers.powerco.de/PowerCo_SE,2,0,0,0,added,gaps
+Roehlig Logistics,Bremen,DE,freight forwarding,rohlig.com,https://www.rohlig.com/career/current-vacancies/,own,rohlig.com,25,0,0,0,added,gaps
+Schaltbau,Munich,DE,rail and e-mobility DC components,schaltbau.com,https://schaltbau.com/en/company/career/job-vacancies/,own,schaltbau.com,5,0,0,0,added,gaps
+SSI Schaefer,Neunkirchen,DE,warehouse automation,ssi-schaefer.com,https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c61fde4-033c-488f-81a2-aa5c11dbb9c4&ccId=19000101_000001&lang=en_US,other,cid 6c61fde4-033c-488f-81a2-aa5c11dbb9c4,0,0,0,0,added,mfg_de
+STIHL,Waiblingen,DE,power tools,stihl.com,https://corporate.stihl.com/en/career,own,,17,0,0,0,added,mfg_de
+Stuart,London,GB,last-mile delivery platform,stuart.com,https://stuart.com/careers/,none,,0,0,0,0,added,uk_nl
+Symrise,Holzminden,DE,flavours and fragrances manufacturing,symrise.com,https://www.symrise.com/de/karriere/karrierewege/,own,symrise.com,1,0,0,0,added,gaps
+Tata Steel Nederland,IJmuiden,NL,steel manufacturing,tatasteeleurope.com,https://tatasteeleurope.com/en/about-tata-steel/working-at-tata-steel,own,,1,0,0,0,added,uk_nl
+thyssenkrupp,Essen,DE,industrial group with digital units,thyssenkrupp.com,https://jobs.thyssenkrupp.com/de,own,jobs.thyssenkrupp.com,162,0,0,0,added,mfg_de
+Transfollow,Utrecht,NL,transport and freight platform,transfollow.com,https://transfollow.com/careers/,own,,0,0,0,0,added,uk_nl
+Transporeon,Ettlingen,DE,transport management and freight platform,transporeon.com,https://trimblecareers.emea.trimble.com/careers,other,,0,0,0,0,added,logistics_de
+Traton,Munich,DE,commercial vehicles group,traton.com,https://jobs.traton.com/,successfactors,jobs.traton.com,7,0,0,0,added,mfg_de
+Voith,Heidenheim,DE,drive and paper technology,voith.com,https://www.voith.com/corp-en/careers/job-search.html,successfactors,company id not read,5,0,0,0,added,mfg_de
+Wacker Neuson,Munich,DE,construction equipment,wackerneusongroup.com,https://wackerneusongroup.com/karriere/stellenangebote,own,wackerneusongroup.com,0,0,0,0,added,gaps
+Weir Group,Glasgow,GB,mining equipment,global.weir,https://global.weir/careers,unknown,,0,0,0,0,added,gaps
+Wirtgen Group,Windhagen,DE,road construction machinery,wirtgen-group.com,https://www.wirtgen-group.com/de-de/karriere/stellenangebote/,own,wirtgen-group.com,3,0,0,0,added,gaps
+Witte Automotive,Velbert,DE,automotive locks and tools,witte-automotive.com,https://witte-automotive.softgarden.io/en/vacancies,softgarden,witte-automotive,5,0,0,0,added,mfg_de
+Zencargo,London,GB,digital freight forwarding platform,zencargo.com,https://zencargo.pinpointhq.com/en,other,zencargo,4,0,0,0,added,uk_nl
+Omterra,Munich,DE,"energy technology (turbines, grid, wind)",omterra.com,https://jobs.omterra.com/en_US/jobs/searchJobsGermany,other,jobs.omterra.com,520,130,91,80,held back: 520 jobs listed from an own page: check it is one company,gaps
+Bosch Rexroth,Lohr am Main,DE,drive and control technology,boschrexroth.com,https://jobs.bosch.com/de/?pages=1&country=de,other,,481,75,14,52,held back: 481 jobs listed from an own page: check it is one company,mfg_de
+ETAS,Stuttgart,DE,automotive software and tools,etas.com,https://www.etas.com/en/about-etas/careers-at-etas/careers/job-offers-worldwide/,other,ETAS division on jobs.bosch.com,481,75,14,52,held back: 481 jobs listed from an own page: check it is one company,gaps
+Schaeffler,Herzogenaurach,DE,"bearings, mechatronics and e-mobility",schaeffler.com,https://jobs.schaeffler.com/?locale=de_DE,other,,401,53,6,43,held back: 401 jobs listed from an own page: check it is one company,mfg_de
+DP World UK,London,GB,ports and logistics,dpworld.com,https://www.dpworld.com/en/careers,other,ehpv/CX_1,406,45,4,20,held back: 406 jobs listed from an own page: check it is one company,gaps
+Draexlmaier Group,Vilsbiburg,DE,automotive electrical systems and interiors,draexlmaier.com,https://www.draexlmaier.com/de/karriere/stellenangebote,own,,65,16,0,14,"held back: 16 of 16 shown jobs are on other sites, e.g. https://d-career.org/Draexlmaier/job/Pitesti-Analyst-Preference-Schmemes-I-11010",mfg_de
+Sioux Technologies,Eindhoven,NL,engineering and embedded software services,sioux.eu,https://sioux.eu/jobs/,own,,20,12,0,12,"held back: 12 of 12 shown jobs are on other sites, e.g. https://www.siouxtechnologies.com/engineering-services/",uk_nl
+REHAU,Rehau,DE,"polymer products for building, automotive and industry",rehau.com,https://www.rehau.com/de-de/karriere,own,rehau.com,18,8,7,0,"held back: 8 of 8 shown jobs are on other sites, e.g. https://www.rehau.jobs/job/Erlangen-Specialist-Fixed-Assets-%28mwd%29/1427095133",gaps
+Benteler,Paderborn,DE,automotive structures and engineering,benteler.com,https://www.benteler.com/karriere,other,BENTELER,76,6,2,4,"held back: 6 of 6 shown jobs are on other sites, e.g. https://career.benteler.jobs/job/D%C3%BCsseldorf-Supply-Chain-Specialist-%28mwd%",mfg_de
+Leoni,Nuremberg,DE,wiring systems,leoni.com,https://www.leoni.com/de/karriere,own,,22,6,6,0,"held back: 6 of 6 shown jobs are on other sites, e.g. https://www.leoni-germany.com/en/jobs-portal/detail/business-analytics-studium-m",mfg_de
+Preh,Bad Neustadt an der Saale,DE,automotive controls and HMI,preh.de,https://www.preh.de/karriere/,other,preh8,11,6,0,6,"held back: 6 of 6 shown jobs are on other sites, e.g. https://career.preh.com/en/job-openings/current-job-offers.html?yid=3976",mfg_de
+Aston Martin Aramco F1 Team,Silverstone,GB,Formula 1 team,astonmartinf1.com,https://www.astonmartinf1.com/en-GB/careers,other,astonmartinf1,10,4,0,4,"held back: 4 of 4 shown jobs are on other sites, e.g. https://astonmartinf1.pinpointhq.com/en/jobs/633137",gaps
+Ford Germany,Cologne,DE,car maker German arm with engineering sites,ford.de,https://www.ford.de/ford-entdecken/beruf-karriere,other,,42,4,0,4,"held back: 4 of 4 shown jobs are on other sites, e.g. https://www.careers.ford.com/en/job/budapest/data-engineer/48560/104722373984",mfg_de
+DB Cargo,Mainz,DE,rail freight,dbcargo.com,https://logistics.dbcargo.com/logistics-en/career/occupations-with-us,other,,15,3,1,0,"held back: 3 of 3 shown jobs are on other sites, e.g. https://db.jobs/de-de/Suche/Software-Engineer-m-w-d--14085138?jobId=643126",logistics_de
+BMW Car IT,Munich,DE,BMW Group software and IT unit,bmwgroup.com,https://www.bmwgroup.com/de/karriere.html,other,bmwag,6,2,0,1,"held back: 2 of 2 shown jobs are on other sites, e.g. https://www.bmwgroup.jobs/de/en/students/entry-programmes/acceleration.html",mfg_de
+Daimler Truck,Leinfelden-Echterdingen,DE,commercial vehicles with software teams,daimlertruck.com,https://jobs.daimlertruck.com/de/sites/CX_1001/jobs,successfactors,jobs.daimlertruck.com,6,2,0,0,"held back: 2 of 2 shown jobs are on other sites, e.g. https://www.daimlertruck.com:443/karriere/studierende-absolventen/traineeprogram",mfg_de
+NXP Semiconductors,Eindhoven,NL,automotive and industrial chips,nxp.com,https://www.nxp.com/about/careers-at-nxp,workday,nxp/careers (wd number not read),2,2,0,2,"held back: 2 of 2 shown jobs are on other sites, e.g. https://www.nxp.com:443/support/support/nxp-engineering-services:SW-SUPPORT",uk_nl
+Airbus UK (Filton),Bristol,GB,aerospace manufacturing,airbus.com,,not looked up,,,,,,already in attempt-1,uk_nl
+Alexander Dennis,Larbert,GB,bus manufacturing,alexander-dennis.com,https://www.alexander-dennis.com/careers/,workable,alexander-dennis,,,,,ok (workable),gaps
+Alstom Germany,Salzgitter,DE,rail vehicles and systems,alstom.com,https://www.alstom.com,none,,,,,,blocked,mfg_de
+Aptiv Germany,Wuppertal,DE,vehicle electrical and software systems,aptiv.com,https://www.aptiv.com/de/karriere/jobsuche,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+arvato Supply Chain Solutions,Guetersloh,DE,contract logistics,arvato-scs.com,https://career.arvato.com,unknown,,,,,,already in attempt-1,logistics_de
+ASM International,Almere,NL,semiconductor equipment manufacturing,asm.com,https://asm.com/open-vacancies,own,,,,,,already in attempt-1,uk_nl
+ASML,Veldhoven,NL,semiconductor equipment manufacturing,asml.com,https://asml.com/en/careers/find-your-job,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Aston Martin Lagonda,Gaydon,GB,luxury automotive manufacturer,astonmartin.com,https://www.astonmartin.com/,none,,,,,,blocked,uk_nl
+Audi,Ingolstadt,DE,car maker with digital and software teams,audi.com,https://www.audi.com/de/karriere-bei-audidriven-by-tech-driven-by-people-17124,other,,,,,,blocked,mfg_de
+AUMOVIO,Frankfurt am Main,DE,automotive electronics and software,aumovio.com,https://jobs.aumovio.com/en/jobs/,other,jobs.aumovio.com,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Aurrigo,Coventry,GB,autonomous vehicles for airports and ports,aurrigo.com,,not looked up,,,,,,already in attempt-1,uk_nl
+AVEVA,Cambridge,GB,industrial engineering software,aveva.com,,workday,aveva/wd3/rib_careers,,,,,already in attempt-1,uk_nl
+AVL Software and Functions,Regensburg,DE,ADAS and automotive software,avl.com,https://jobs.avl.com,,,,,,,already in attempt-1,gaps
+B. Braun,Melsungen,DE,medical devices,bbraun.com,https://jobs.bbraun.com/,own,jobs.bbraun.com,,,,,already in attempt-1,mfg_de
+BAE Systems,London,GB,defence and aerospace manufacturing,baesystems.com,https://www.baesystems.com/careers,none,,,,,,no careers page,uk_nl
+Balluff,Neuhausen auf den Fildern,DE,sensors and industrial networking,balluff.com,https://www.balluff.com,none,,,,,,already in attempt-1,mfg_de
+BASF,Ludwigshafen,DE,chemicals with digital hub,basf.com,basf.jobs,known,,,,,,already in attempt-1,mfg_de
+BAUER,Schrobenhausen,DE,foundation engineering and construction machinery,bauer.de,https://www.bauer.de/de/stellenanzeigen,own,bauer.de,,,,,already in attempt-1,gaps
+Bayer,Leverkusen,DE,life sciences with digital unit,bayer.com,https://www.bayer.com/,none,,,,,,blocked,mfg_de
+Beckhoff Automation,Verl,DE,industrial PC and automation software,beckhoff.com,,,,,,,,no careers page,mfg_de
+Bentley Motors,Crewe,GB,luxury automotive manufacturer,bentleymotors.com,https://www.bentleymotors.com/,none,,,,,,blocked,uk_nl
+Bertrandt,Ehningen,DE,automotive engineering services,bertrandt.com,,,,,,,,already in attempt-1,mfg_de
+Beumer Group,Beckum,DE,conveying and packaging systems,beumer.com,https://www.beumergroup.com/,own,beumergroup.com,,,,,already in attempt-1,mfg_de
+BHTC,Lippstadt,DE,automotive climate-control electronics and HMI,bhtc.com,https://careers.bhtc.com/,other,careers.bhtc.com,,,,,blocked,gaps
+Blue Yonder,Karlsruhe,DE,supply chain planning software,blueyonder.com,,unknown,,,,,,already in attempt-1,logistics_de
+Bosch,Gerlingen,DE,automotive and industrial technology group,bosch.com,https://jobs.bosch.de/,,,,,,,already in attempt-1,mfg_de
+Brompton Bicycle,London,GB,folding bicycle manufacturer,brompton.com,https://www.brompton.com/careers,workday,brompton/wd3/Brompton,,,,,blocked,uk_nl
+BVG,Berlin,DE,public transport operator,bvg.de,,,,,,,,not looked up,logistics_de
+Cargoboard,Berlin,DE,pallet and load marketplace,cargoboard.com,,unknown,,,,,,already in attempt-1,logistics_de
+CARIAD,Berlin,DE,Volkswagen Group software company,cariad.technology,,,,,,,,already in attempt-1,mfg_de
+Caterham Cars,Dartford,GB,sports car manufacturer,caterhamcars.com,https://www.caterhamcars.com/careers,none,,,,,,no careers page,uk_nl
+Ceres Power,Horsham,GB,fuel cell technology,cerespower.com,https://careers.ceres.tech/connect,greenhouse,unknown,,,,,already in attempt-1,uk_nl
+CEVA Logistics Germany,Hamburg,DE,contract and freight logistics,cevalogistics.com,,,,,,,,already in attempt-1,logistics_de
+CMA CGM Germany,Hamburg,DE,container shipping subsidiary,cma-cgm.com,https://jobs.cmacgm-group.com,unknown,,,,,,already in attempt-1,logistics_de
+Cobham Ultra,Greenford,GB,"defence electronics (maritime, communications, precision control)",cobhamultra.com,https://www.cobhamultra.com/careers,none,,,,,,already in attempt-1,gaps
+CODESYS Group,Kempten,DE,industrial automation software,codesys.com,https://karriere.codesys.com/aktuelle-stellenangebote/,other,karriere.codesys.com,,,,,blocked,gaps
+Cologne Bonn Airport,Cologne,DE,airport operator,koeln-bonn-airport.de,https://www.koeln-bonn-airport.de/,none,,,,,,blocked,logistics_de
+Coperion,Stuttgart,DE,compounding and bulk-handling machinery,coperion.com,https://coperion.com/de/karriere,own,coperion.com,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Covestro,Leverkusen,DE,polymers,covestro.com,covestro/wd3/cov_external,known,,,,,,already in attempt-1,mfg_de
+Dachser,Kempten,DE,freight and logistics,dachser.com,,unknown,,,,,,already in attempt-1,mfg_de
+DAF Trucks,Eindhoven,NL,truck manufacturing,daf.com,https://www.daf.com/en/working-at-daf/vacancies,own,daf.com/en/working-at-daf/vacancies,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+DAKOSY,Bremen,DE,port community and logistics IT platform,dakosy.de,https://www.dakosy.de/karriere,unknown,,,,,,blocked,logistics_de
+Damen Shipyards,Gorinchem,NL,shipbuilding and maritime engineering,damen.com,https://career.damen.com,workday,damen/wd3/Damen_Careers,,,,,blocked,uk_nl
+DB Systel,Frankfurt,DE,IT services for Deutsche Bahn,dbsystel.de,https://db.jobs/,other,,,,,,already in attempt-1,logistics_de
+Demcon,Enschede,NL,high-tech systems engineering,demcon.com,https://www.demcon.com/,none,,,,,,blocked,gaps
+Den Hartogh Logistics,Rotterdam,NL,bulk chemical logistics,denhartogh.com,,,,,,,,not looked up,gaps
+Deutsche Bahn,Berlin,DE,rail group,deutschebahn.com,,,,,,,,already in attempt-1,logistics_de
+Deutz,Cologne,DE,engines and drive systems,deutz.com,https://www.deutz.com/karriere,,,,,,,blocked,mfg_de
+DFS Deutsche Flugsicherung,Langen,DE,air navigation services and ATM systems,dfs.de,,,,,,,,already in attempt-1,gaps
+DHL Group,Bonn,DE,logistics with digital unit,dhl.com,https://careers.dhl.com,unknown,,,,,,already in attempt-1,mfg_de
+Diageo,London,GB,beverages manufacturing,diageo.com,https://www.diageo.com/en/careers/search-and-apply,workday,diageo/wd3/Diageo_Careers,,,,,blocked,gaps
+Diehl,Nuremberg,DE,electronics and defence systems,diehl.com,https://www.diehl.com/,own,diehl.com,,,,,already in attempt-1,mfg_de
+DPD Germany,Aschaffenburg,DE,parcel delivery,dpd.com,https://www.dpd.com/de/de/karriere/aktuelle-stellenangebote-und-jobs/,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",logistics_de
+DPD UK,Hemel Hempstead,GB,parcel delivery,dpd.co.uk,https://www.dpd.co.uk/,none,,,,,,blocked,uk_nl
+Draeger,Luebeck,DE,medical and safety technology,draeger.com,https://www.draeger.com,none,,,,,,blocked,mfg_de
+dSPACE,Paderborn,DE,automotive simulation and validation software and hardware,dspace.com,,,,,,,,already in attempt-1,gaps
+DSV Germany,Hamburg,DE,freight forwarding,dsv.com,,unknown,,,,,,already in attempt-1,logistics_de
+duisport,Duisburg,DE,inland port operator,duisport.de,https://www.duisport.de/,other,duisport.de,,,,,already in attempt-1,logistics_de
+DVB Dresdner Verkehrsbetriebe,Dresden,DE,public transport operator,dvb.de,https://karriere.dvb.de/jobs/search,other,dvb-094953,,,,,held back: already added with the public-sector search,logistics_de
+Dyson,Malmesbury,GB,consumer product engineering and software,dyson.com,https://careers.dyson.com/en-gb/home,own,careers.dyson.com,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Eberspaecher,Esslingen,DE,vehicle heating and exhaust systems,eberspaecher.com,https://www.eberspaecher.com/karriere,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+EDAG,Fulda,DE,automotive engineering and electronics services,edag.com,,,,,,,,already in attempt-1,mfg_de
+Ehrhardt Partner Group (EPG),Boppard,DE,warehouse and supply-chain execution software,epg.com,https://www.epg-jobs.com/stellenangebote/,other,epg-jobs.com,,,,,already in attempt-1,gaps
+Elektrobit,Erlangen,DE,automotive embedded and in-car software,elektrobit.com,https://jobs.elektrobit.com/,own,,,,,,site down,gaps
+Elli,Berlin,DE,EV charging and energy software,elli.eco,,,,,,,,not looked up,gaps
+ElringKlinger,Dettingen an der Erms,DE,engine and battery components,elringklinger.com,https://www.elringklinger.de/karriere/stellenangebote,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+Endress+Hauser,Weil am Rhein,DE,process measurement,endress.com,careers.endress.com,known,,,,,,already in attempt-1,mfg_de
+ENERCON,Aurich,DE,wind turbine manufacturing,enercon.de,,,,,,,,already in attempt-1,gaps
+Eppendorf,Hamburg,DE,laboratory equipment,eppendorf.com,https://www.eppendorf.com/,none,,,,,,blocked,mfg_de
+Fernride,Berlin,DE,teleoperated trucks for yards and ports,fernride.com,,unknown,,,,,,already in attempt-1,logistics_de
+Festo,Esslingen,DE,pneumatic and electric automation,festo.com,,,,,,,,blocked,mfg_de
+FEV Group,Aachen,DE,powertrain engineering and software,fev.com,,,,,,,,already in attempt-1,mfg_de
+Fiege,Greven,DE,contract logistics,fiege.com,,unknown,,,,,,already in attempt-1,mfg_de
+fischer,Waldachtal,DE,fixing systems and automotive interiors,fischer.group,,,,,,,,already in attempt-1,gaps
+Flexport UK,London,GB,digital freight forwarding; UK office of US company,flexport.com,https://www.flexport.com/,other,flexport,,,,,already in attempt-1,uk_nl
+Forto,Hamburg,DE,freight platform,forto.com,https://www.forto.com,none,,,,,,already in attempt-1,mfg_de
+Fraport,Frankfurt,DE,airport operator,fraport.com,https://www.jobs-fraport.com/,other,jobs-fraport.com,,,,,already in attempt-1,logistics_de
+Freudenberg,Weinheim,DE,"seals, filtration and technology group",freudenberg.com,https://jobs.freudenberg.com/freudenberg/de/,other,freudenberg,,,,,blocked,mfg_de
+FrieslandCampina,Amersfoort,NL,dairy manufacturing,frieslandcampina.com,https://careers.frieslandcampina.com/,successfactors,FrieslCamp (career2.successfactors.eu),,,,,blocked,uk_nl
+FUCHS,Mannheim,DE,lubricants manufacturing,fuchs.com,,,,,,,,already in attempt-1,gaps
+fulfillmenttools,Cologne,DE,order management and fulfilment software,fulfillmenttools.com,https://fulfillmenttools.com,known,fulfillmenttools.com,,,,,already in attempt-1,gaps
+Gatwick Airport,Crawley,GB,airport operator,gatwickairport.com,https://jobs.gatwickairport.com/jobs/home/,other,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+GEA,Duesseldorf,DE,process technology,gea.com,gea/wd3/geacareers,known,,,,,,already in attempt-1,mfg_de
+Gerresheimer,Duesseldorf,DE,pharma packaging and devices,gerresheimer.com,https://www.gerresheimer.com/,own,gerresheimer.com,,,,,already in attempt-1,mfg_de
+GKN Aerospace,Redditch,GB,aerospace structures and engines,gkn-aerospace.com,https://www.gkn-aerospace.com/,none,,,,,,site down,uk_nl
+GKN Automotive,Redditch,GB,automotive driveline components,gkn.com,https://www.gkn.com/,none,,,,,,site down,uk_nl
+GLS Germany,Unterschleissheim,DE,parcel delivery,gls-group.eu,https://jobs.de.gls-group.com,unknown,,,,,,already in attempt-1,logistics_de
+Gordon Murray Automotive,Dunsfold,GB,automotive design and manufacturing,gordonmurray.com,https://www.gordonmurray.com/,none,,,,,,blocked,uk_nl
+HACON,Hamburg,DE,rail and port IT and engineering software,hacon.de,,unknown,,,,,,already in attempt-1,logistics_de
+Haefele,Nagold,DE,furniture fittings and access control,hafele.com,,none,,,,,,blocked,gaps
+Halma,Amersham,GB,safety and environmental technology group,halma.com,https://www.halma.com/,none,,,,,,blocked,uk_nl
+Hamburg Airport,Hamburg,DE,airport operator,hamburg-airport.de,https://karriere.ham.airport.de/index.php?ac=search_result,other,karriere.ham.airport.de,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",logistics_de
+Hamburg Port Authority,Hamburg,DE,port authority,hamburg-port-authority.de,https://www.hamburg-port-authority.de/de/karriere/stellenangebote/,own,hamburg-port-authority.de,,,,,held back: already added with the public-sector search,logistics_de
+Hamburger Hochbahn,Hamburg,DE,public transport operator,hochbahn.de,,,,,,,,already in attempt-1,logistics_de
+Hansgrohe,Schiltach,DE,bathroom fittings,hansgrohe.com,https://www.hansgrohe.com/about-us/careers,none,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+Hapag-Lloyd,Hamburg,DE,container shipping with digital unit,hapag-lloyd.com,https://fa-etuy-saasfaeuraprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs,other,fa-etuy-saasfaeuraprod1/CX_1,,,,,blocked,mfg_de
+Harman Becker Automotive Systems,Garching,DE,infotainment and connected-car software and electronics,harman.com,https://jobsearch.harman.com/en_US/careers/SearchJobs/,other,jobsearch.harman.com,,,,,blocked,gaps
+Harting,Espelkamp,DE,industrial connectors,harting.com,https://jobs.harting.com/search/?q=&searchResultView=LIST&locale=de_DE,successfactors,career55 (company id not read),,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+HBK (Hottinger Bruel & Kjaer),Darmstadt,DE,measurement and test technology,hbkworld.com,https://www.hbkworld.com,none,,,,,,blocked,mfg_de
+Heathrow Airport,Hounslow,GB,airport operator,heathrow.com,https://heathrow.com/company/careers,other,encd/CX_6005,,,,,blocked,gaps
+Heckler & Koch,Oberndorf am Neckar,DE,defence manufacturing,heckler-koch.com,https://www.heckler-koch.com,none,,,,,,blocked,mfg_de
+Heidelberger Druckmaschinen,Heidelberg,DE,printing machinery and digital services,heidelberg.com,,,,,,,,not looked up,mfg_de
+Heineken,Amsterdam,NL,brewing manufacturing and digital teams,theheinekencompany.com,https://www.theheinekencompany.com/,none,,,,,,blocked,uk_nl
+Hengst,Muenster,DE,filtration systems,hengst.com,,,,,,,,already in attempt-1,mfg_de
+Henkel,Duesseldorf,DE,adhesives and consumer goods with digital unit,henkel.com,https://www.henkel.com/careers/find-your-job-apply,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+Hensoldt,Taufkirchen,DE,sensors and defence electronics,hensoldt.net,https://jobs.hensoldt.net/,,,,,,,already in attempt-1,mfg_de
+Heraeus,Hanau,DE,precious metals and sensor technology,heraeus.com,https://jobs.heraeus.com/en,successfactors,C0000159900P,,,,,already in attempt-1,mfg_de
+HERE Technologies,Eindhoven,NL,maps and location data for automotive,here.com,https://www.here.com/about/careers,other,careers-here,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Hitachi Rail UK,Newton Aycliffe,GB,rail manufacturing and digital systems,hitachirail.com,,not looked up,,,,,,already in attempt-1,uk_nl
+Horiba MIRA,Nuneaton,GB,automotive testing and engineering,horiba-mira.com,https://careers.horiba-mira.com/,own,careers.horiba-mira.com,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+HOYER,Hamburg,DE,bulk and chemical logistics,hoyer-group.com,https://hoyer-group.com,known,hoyer-group.com,,,,,already in attempt-1,gaps
+Huboo,Bristol,GB,e-commerce fulfilment technology,huboo.com,,none,,,,,,blocked,gaps
+Hutchison Ports ECT Rotterdam,Rotterdam,NL,container terminal operator,ect.nl,,,,,,,,not looked up,gaps
+IAV,Berlin,DE,automotive engineering and software,iav.com,,,,,,,,already in attempt-1,mfg_de
+ID Logistics Germany,Hamburg,DE,contract logistics,idlogistics.com,https://www.idlogistics.com/de/karriere,none,,,,,,blocked,logistics_de
+ifm electronic,Essen,DE,sensors and automation,ifm.com,https://www.ifm.com,none,,,,,,already in attempt-1,mfg_de
+in-tech,Garching,DE,automotive and rail software engineering,in-tech.com,https://in-tech.com/karriere/jobs,successfactors,intechgmbh,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+INDEX Werke,Esslingen,DE,machine tools,index-werke.de,https://www.index-werke.de/karriere,none,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+INEOS Automotive,London,GB,4x4 vehicle maker,ineosgrenadier.com,https://www.ineosgrenadier.com/careers,unknown,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Infineon,Neubiberg,DE,semiconductors for automotive,infineon.com,https://www.infineon.com/,own,infineon.com,,,,,already in attempt-1,mfg_de
+init,Karlsruhe,DE,public-transport telematics and ticketing software,initse.com,,,,,,,,already in attempt-1,gaps
+ioki,Hamburg,DE,on-demand mobility software,ioki.com,,,,,,,,already in attempt-1,logistics_de
+ITK Engineering,Ruelzheim,DE,embedded and automotive software engineering,itk-engineering.de,https://www.itk-engineering.de/karriere/stellenangebote/,own,itk-engineering.de,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+IVU Traffic Technologies,Berlin,DE,public transport planning software,ivu.de,https://www.ivu.com/de/bewerben/stellenangebote,own,,,,,,held back: already added with the public-sector search,logistics_de
+JCB,Rocester,GB,construction and agricultural machinery,jcb.com,https://www.jcb.com/,none,,,,,,blocked,uk_nl
+JDE Peet's,Amsterdam,NL,coffee and tea manufacturing,jdepeets.com,https://careers-nl.jdepeets.com/,none,careers-nl.jdepeets.com,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Jenoptik,Jena,DE,photonics and mobility technology,jenoptik.com,https://careers.jenoptik.com/search/,successfactors,careers.jenoptik.com,,,,,already in attempt-1,mfg_de
+Johnson Matthey,London,GB,catalysts and clean-air technology,matthey.com,https://matthey.com/careers,workday,matthey/wd3/Ext_Career_Site,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+JUMO,Fulda,DE,sensors and automation,jumo.net,https://www.jumo.net/de/en/career/vacancies,own,jumo.net,,,,,blocked,gaps
+Jungheinrich,Hamburg,DE,intralogistics trucks and automation,jungheinrich.com,https://jungheinrich.de/,own,jungheinrich.de,,,,,already in attempt-1,mfg_de
+Kaeser Kompressoren,Coburg,DE,compressed air systems,kaeser.com,https://www.kaeser.com,none,,,,,,blocked,mfg_de
+KHS,Dortmund,DE,filling and packaging machinery,khs.com,,,,,,,,already in attempt-1,gaps
+KINEXON,Munich,DE,industrial IoT and real-time location software,kinexon.com,,,,,,,,already in attempt-1,gaps
+KION Group,Frankfurt am Main,DE,industrial trucks and supply chain solutions,kion.com,https://kiongroup.wd3.myworkdayjobs.com/kiongroup,workday,kiongroup/wd3/kiongroup,,,,,already in attempt-1,mfg_de
+KLM,Amsterdam,NL,airline and digital teams,klm.com,https://www.klm.com/,none,,,,,,blocked,uk_nl
+Knauf,Iphofen,DE,building materials,knauf.com,,none,,,,,,blocked,gaps
+KNDS Deutschland,Munich,DE,defence vehicles,knds.de,,,,,,,,already in attempt-1,gaps
+KONUX,Munich,DE,rail predictive-maintenance software,konux.com,,,,,,,,already in attempt-1,gaps
+Kostal,Luedenscheid,DE,automotive electronics and industrial sensors,kostal.com,,,,,,,,already in attempt-1,mfg_de
+KROHNE,Duisburg,DE,process measurement instruments,krohne.com,https://career.krohne.com/de/jobangebote,own,career.krohne.com,,,,,blocked,gaps
+Krones,Neutraubling,DE,beverage and packaging machinery,krones.com,krones.com,known,,,,,,already in attempt-1,mfg_de
+KSB,Frankenthal,DE,pumps and valves,ksb.com,https://www.ksb.com/,own,ksb.com,,,,,already in attempt-1,mfg_de
+Kuehne+Nagel Germany,Bremen,DE,freight forwarding and contract logistics,kuehne-nagel.com,,unknown,,,,,,already in attempt-1,logistics_de
+KUKA,Augsburg,DE,robotics and automation,kuka.com,kuka.com,known,,,,,,already in attempt-1,mfg_de
+KVB Koelner Verkehrs-Betriebe,Cologne,DE,public transport operator,kvb.koeln,,,,,,,,already in attempt-1,logistics_de
+Lanxess,Cologne,DE,specialty chemicals,lanxess.com,https://career.lanxess.com/,none,,,,,,blocked,mfg_de
+Lapp,Stuttgart,DE,cables and connectivity,lapp.com,,,,,,,,no careers page,mfg_de
+Leipziger Verkehrsbetriebe (LVB),Leipzig,DE,public transport operator,lvb.de,https://www.lvb.de/karriere,none,,,,,,blocked,logistics_de
+Lely,Maassluis,NL,agricultural robotics,lely.com,,none,,,,,,already in attempt-1,uk_nl
+Leonardo UK,Yeovil,GB,helicopters and defence electronics,leonardo.com,https://leonardo.com,workday,leonardocompany/wd3/leonardocareersite,,,,,already in attempt-1,gaps
+Leuze,Owen,DE,optical sensors for automation,leuze.com,https://www.leuze.com/en-us/career/job-offers,own,leuze.com,,,,,already in attempt-1,gaps
+Liebherr,Kirchdorf an der Iller,DE,construction machinery and appliances,liebherr.com,liebherr.com,known,,,,,,already in attempt-1,mfg_de
+Linde Engineering,Pullach,DE,plant engineering,linde-engineering.com,https://www.linde-engineering.com/,none,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+Lufthansa Cargo,Frankfurt,DE,air cargo,lufthansa-cargo.com,https://apply.lufthansagroup.careers/index.php?ac=search_result,other,api-apply.lufthansagroup.careers,,,,,already in attempt-1,logistics_de
+Lufthansa Industry Solutions,Norderstedt,DE,IT services,lufthansa-industry-solutions.com,https://innovation-runway.lufthansagroup.com/en/career/job-offers/,other,,,,,,already in attempt-1,logistics_de
+Lufthansa Systems,Kelsterbach,DE,aviation IT,lufthansa-systems.com,https://lufthansagroup.careers/en/lufthansa-systems/internship,other,,,,,,blocked,logistics_de
+Lufthansa Technik,Hamburg,DE,aircraft maintenance and digital services,lufthansa-technik.com,https://www.lufthansa-technik.com,none,,,,,,blocked,mfg_de
+Maersk Germany,Hamburg,DE,container shipping and logistics subsidiary,maersk.com,https://www.maersk.com/careers/vacancies,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",logistics_de
+Magna Germany,Munich,DE,"automotive systems, German sites of a Canadian group",magna.com,https://www.magna.com/careers,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+Mammoet,Schiedam,NL,heavy lifting and transport,mammoet.com,https://jobs.mammoet.com/,none,jobs.mammoet.com,,,,,blocked,gaps
+manroland Goss,Augsburg,DE,printing machinery,manroland-goss.com,https://www.manroland-goss.com/,none,,,,,,blocked,mfg_de
+Marquardt,Rietheim-Weilheim,DE,switches and HMI for automotive,marquardt-group.com,,,,,,,,already in attempt-1,mfg_de
+MBDA UK,Stevenage,GB,missile systems,mbda-systems.com,https://www.mbda-systems.com/careers/,unknown,,,,,,blocked,gaps
+MBition,Berlin,DE,in-car software hub,mbition.io,,,,,,,,already in attempt-1,gaps
+Mercedes-Benz Tech Innovation,Ulm,DE,Mercedes-Benz software and tech unit,mercedes-benz.com,,,,,,,,already in attempt-1,mfg_de
+Merck KGaA,Darmstadt,DE,science and electronics materials,merckgroup.com,https://www.merckgroup.com/,none,,,,,,blocked,mfg_de
+Metapack,London,GB,delivery management software,metapack.com,,none,,,,,,no careers page,gaps
+Miele,Guetersloh,DE,home appliances,miele.com,https://www.miele.com/,,,,,,,already in attempt-1,mfg_de
+MOIA,Hamburg,DE,autonomous driving and mobility service,moia.io,,,,,,,,already in attempt-1,mfg_de
+Morgan Motor Company,Malvern,GB,sports car manufacturer,morganmotor.co.uk,https://www.morganmotor.co.uk/,none,,,,,,blocked,uk_nl
+Motion Applied,Woking,GB,"motorsport and automotive telemetry, connectivity and electrification",motionapplied.com,https://www.motionapplied.com/about/careers/,bamboohr,applied,,,,,already in attempt-1,gaps
+MSC Germany,Hamburg,DE,container shipping subsidiary,msc.com,https://www.msc.com/en/careers,unknown,,,,,,blocked,logistics_de
+MTU Aero Engines,Munich,DE,aero engine components,mtu.de,https://www.mtu.de,none,,,,,,already in attempt-1,mfg_de
+Mubea,Attendorn,DE,automotive lightweight components,mubea.com,https://mubeacareers.recruitmentplatform.com,other,,,,,,already in attempt-1,mfg_de
+MULTIVAC,Wolfertschwenden,DE,packaging machinery,multivac.com,,,,,,,,already in attempt-1,gaps
+Munich Airport,Munich,DE,airport operator,munich-airport.de,https://bewerben.munich-airport.de/,other,bewerben.munich-airport.de,,,,,already in attempt-1,logistics_de
+Murrelektronik,Oppenweiler,DE,industrial electronics,murrelektronik.com,https://www.murrelektronik.com,own,,,,,,already in attempt-1,mfg_de
+MVG Muenchner Verkehrsgesellschaft,Munich,DE,public transport operator,mvg.de,https://www.swm.de/karriere/jobboerse,other,,,,,,"held back: reads the SWM board, already added as stadtwerke-m-nchen",logistics_de
+Nagel-Group,Versmold,DE,food logistics,nagel-group.com,https://nagel-group.com,known,nagel-group.com,,,,,already in attempt-1,gaps
+NATS,Whiteley,GB,air traffic management,nats.aero,https://www.nats.aero/careers/,successfactors,natsenrout,,,,,held back: already added with the public-sector search,gaps
+Nedap,Groenlo,NL,RFID and industrial IoT systems,nedap.com,https://nedap.com/en/careers/vacancies,own,,,,,,already in attempt-1,uk_nl
+Nederlandse Spoorwegen (NS),Utrecht,NL,rail operator and digital teams,ns.nl,https://werkenbijns.nl/vacatures,own,,,,,,held back: the same NS board as ns (public-sector search),uk_nl
+Network Rail,London,GB,rail infrastructure,networkrail.co.uk,https://www.networkrail.co.uk/careers/,own,,,,,,held back: already added with the public-sector search,gaps
+NETZSCH,Selb,DE,"machinery, pumps and analysis instruments",netzsch.com,,,,,,,,already in attempt-1,gaps
+Neways,Son,NL,electronics manufacturing services,newayselectronics.com,https://careers.newayselectronics.com/,recruitee,unconfirmed,,,,,already in attempt-1,gaps
+Nexperia,Nijmegen,NL,automotive and discrete semiconductors,nexperia.com,,workday,nexperia/wd3/careers,,,,,already in attempt-1,uk_nl
+NSG Pilkington,St Helens,GB,glass manufacturing,pilkington.com,https://www.pilkington.com/en/gbl/about-us/careers,greenhouse,unknown,,,,,already in attempt-1,uk_nl
+NTS Group,Eindhoven,NL,mechatronic systems contract manufacturing,nts-group.com,https://www.nts-group.com/en/vacancies/,own,,,,,,already in attempt-1,gaps
+Ocado Technology,Hatfield,GB,warehouse automation and logistics software,ocadotechnology.com,https://www.ocado.com/,other,ocado.com,,,,,already in attempt-1,uk_nl
+Opel,Ruesselsheim,DE,car maker brand,opel.de,https://www.opel.de/,none,,,,,,blocked,mfg_de
+ORTEC,Zoetermeer,NL,optimisation software for logistics,ortec.com,,none,,,,,,already in attempt-1,gaps
+Ottobock,Duderstadt,DE,medical technology,ottobock.com,https://jobs.ottobock.com/search/?locale=de_DE,other,,,,,,already in attempt-1,mfg_de
+Oventrop,Olsberg,DE,heating and water control,oventrop.com,https://www.oventrop.com/,none,,,,,,blocked,mfg_de
+Oxa,Oxford,GB,autonomous vehicle software,oxa.tech,https://www.oxa.tech/careers/,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+paragon,Delbrueck,DE,automotive electronics,paragon.ag,https://paragon.ag/karriere,none,,,,,,no careers page,gaps
+parcelLab,Munich,DE,post-purchase delivery tracking software,parcellab.com,,unknown,,,,,,already in attempt-1,logistics_de
+Pepperl+Fuchs,Mannheim,DE,industrial sensors and automation,pepperl-fuchs.com,https://karriere.pepperl-fuchs.com/job-suchen,own,karriere.pepperl-fuchs.com,,,,,blocked,gaps
+Perkins Engines,Peterborough,GB,diesel engines,perkins.com,https://www.perkins.com/careers,unknown,,,,,,site down,gaps
+Philips,Amsterdam,NL,health technology and software,philips.com,https://www.careers.philips.com,other,PHILUS,,,,,already in attempt-1,uk_nl
+Phoenix Contact,Blomberg,DE,industrial connectivity and automation,phoenixcontact.com,https://www.phoenixcontact.com/,,,,,,,blocked,mfg_de
+Pilz,Ostfildern,DE,industrial safety and automation,pilz.com,https://www.pilz.com,none,,,,,,blocked,mfg_de
+Pon Holdings,Amersfoort,NL,automotive and logistics distribution,pon.com,https://www.jobsatpon.com/,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Porsche AG,Stuttgart,DE,car maker with digital teams,porsche.com,https://www.porsche.com/careers,,,,,,,already in attempt-1,mfg_de
+Porsche Engineering,Weissach,DE,engineering and software services,porsche-engineering.com,https://www.porsche-engineering.com/,none,,,,,,site down,mfg_de
+Port of Amsterdam,Amsterdam,NL,port authority,portofamsterdam.com,https://www.portofamsterdam.com/en/werken-bij,none,,,,,,blocked,gaps
+Port of Rotterdam Authority,Rotterdam,NL,port authority and port digital services,portofrotterdam.com,https://portofrotterdam.com/nl/bouwen-aan-de-haven/werken-en-leren/carrieremogelijkheden,own,,,,,,held back: already added with the public-sector search,uk_nl
+PostNL,The Hague,NL,postal and parcel delivery,postnl.nl,https://www.postnl.nl/,none,,,,,,blocked,uk_nl
+proALPHA,Weilerbach,DE,ERP for manufacturing and logistics,proalpha.com,,,,,,,,already in attempt-1,logistics_de
+ProRail,Utrecht,NL,rail infrastructure,prorail.nl,https://www.werkenbijprorail.nl/,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+PSI Software,Berlin,DE,"production, logistics and energy software",psi.de,,,,,,,,already in attempt-1,gaps
+PTV Group,Karlsruhe,DE,traffic and mobility software,ptvgroup.com,,,,,,,,already in attempt-1,gaps
+PTV Logistics,Karlsruhe,DE,route planning and transport logistics software,ptvlogistics.com,,,,,,,,already in attempt-1,gaps
+Red Bull Racing,Milton Keynes,GB,Formula 1 team and powertrains,redbullracing.com,https://careers.redbullracing.com/en/sites/CX_2/jobs,other,iagtme/CX_2,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Renishaw,Wotton-under-Edge,GB,metrology and precision engineering,renishaw.com,https://www.renishaw.com/,none,,,,,,blocked,uk_nl
+Rheinbahn,Duesseldorf,DE,public transport operator,rheinbahn.de,,,,,,,,already in attempt-1,logistics_de
+Rheinmetall,Duesseldorf,DE,defence and automotive technology,rheinmetall.com,https://www.rheinmetall.com/,,,,,,,already in attempt-1,mfg_de
+Rhenus,Holzwickede,DE,logistics and forwarding,rhenus.com,https://www.rhenus.group/career/jobboard/,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+Ricardo,Shoreham-by-Sea,GB,automotive and energy engineering consultancy,ricardo.com,https://www.ricardo.com/careers/vacancies,own,ricardo.com/careers/vacancies,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Rittal,Herborn,DE,enclosures and IT infrastructure,rittal.com,,,,,,,,no careers page,mfg_de
+Roechling,Mannheim,DE,plastics for automotive and industry,roechling.com,https://roechling.com,known,jobs.roechling.com,,,,,already in attempt-1,gaps
+Rohde & Schwarz,Munich,DE,test and measurement and communications electronics,rohde-schwarz.com,,,,,,,,already in attempt-1,gaps
+Rolls-Royce,Derby,GB,aero engines and power systems; digital and IT,rolls-royce.com,https://www.rolls-royce.com/,other,rolls-royce.com,,,,,already in attempt-1,uk_nl
+Rolls-Royce Motor Cars,Goodwood,GB,luxury automotive manufacturer,rolls-roycemotorcars.com,https://www.rolls-roycemotorcars.com/,none,,,,,,blocked,uk_nl
+Rolls-Royce Power Systems (mtu),Friedrichshafen,DE,engines and power systems,mtu-solutions.com,,,,,,,,already in attempt-1,gaps
+Rotork,Bath,GB,valve actuators and flow control,rotork.com,https://www.rotork.com/en/careers/opportunities,unknown,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Royal IHC,Kinderdijk,NL,dredging and offshore equipment,ihcgroup.com,,none,,,,,,no careers page,uk_nl
+Royal Mail,London,GB,parcel and letter delivery,royalmail.com,https://www.royalmail.com/,none,,,,,,blocked,uk_nl
+Royal Terberg Group,Benschop,NL,special-purpose vehicles,royalterberggroup.com,https://careers.terberggroup.com/en/overview/,greenhouse,unconfirmed,,,,,already in attempt-1,gaps
+Sartorius,Goettingen,DE,laboratory and bioprocess technology,sartorius.com,https://www.sartorius.com/,workday,sartorius/wd3/sartoriuscareers,,,,,already in attempt-1,mfg_de
+Scheidt & Bachmann,Moenchengladbach,DE,"ticketing, parking, fuel and rail signalling systems",scheidt-bachmann.de,,,,,,,,already in attempt-1,gaps
+Schiphol Group,Schiphol,NL,airport operator and digital teams,schiphol.nl,https://www.schiphol.nl/,none,,,,,,blocked,uk_nl
+Schnellecke Logistics,Wolfsburg,DE,automotive logistics,schnellecke.com,https://www.schnellecke.com/karriere,none,,,,,,blocked,logistics_de
+Schott,Mainz,DE,specialty glass and technology,schott.com,https://www.schott.com/en-gb/careers,none,,,,,,already in attempt-1,mfg_de
+Schuler,Goeppingen,DE,metal forming machinery and automation,schuler.com,https://www.schuler.com,none,,,,,,blocked,mfg_de
+SCHUNK,Lauffen am Neckar,DE,gripping and clamping technology,schunk-group.com,https://schunk-group.com,none,,,,,,already in attempt-1,mfg_de
+Sendcloud,Eindhoven,NL,shipping software for e-commerce,sendcloud.com,,none,,,,,,already in attempt-1,gaps
+sennder,Berlin,DE,freight platform,sennder.com,https://www.sennder.com,none,,,,,,blocked,mfg_de
+Sennheiser,Wedemark,DE,audio technology,sennheiser.com,https://www.sennheiser.com/de-de/jobs-und-karriere,own,,,,,,already in attempt-1,mfg_de
+Setlog,Bochum,DE,supply chain management software,setlog.com,https://www.setlog.com/karriere,own,setlog.com,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Seven Senders,Berlin,DE,omnichannel commerce and shipping software,sevensenders.com,,unknown,,,,,,already in attempt-1,logistics_de
+SEW-EURODRIVE,Bruchsal,DE,drive technology and automation,sew-eurodrive.de,,,,,,,,already in attempt-1,gaps
+SICK,Waldkirch,DE,sensors and automation,sick.com,,,,,,,,already in attempt-1,mfg_de
+Siemens,Munich,DE,industrial automation and software,siemens.com,https://jobs.siemens.com/,,,,,,,already in attempt-1,mfg_de
+Siemens Healthineers,Erlangen,DE,medical technology,siemens-healthineers.com,https://careers.siemens-healthineers.com/,,,,,,,already in attempt-1,mfg_de
+Siemens Mobility,Berlin,DE,rail and mobility technology,mobility.siemens.com,,,,,,,,already in attempt-1,logistics_de
+Smiths Group,London,GB,industrial technology and detection,smiths.com,https://www.smiths.com/,none,,,,,,blocked,uk_nl
+SMS group,Duesseldorf,DE,metals plant engineering and digital,sms-group.com,,,,,,,,blocked,mfg_de
+Spectris,Egham,GB,precision instruments and software,spectris.com,https://spectris.com,workday,spectris/wd3/pms_careers,,,,,already in attempt-1,gaps
+Spirax Group,Cheltenham,GB,steam and industrial process engineering,spiraxgroup.com,https://www.spiraxgroup.com/en/life-at-spirax/careers,greenhouse,unknown,,,,,already in attempt-1,uk_nl
+SPREAD,Berlin,DE,engineering data platform for automotive and industry,spread.ai,,,,,,,,already in attempt-1,gaps
+Stabilus,Koblenz,DE,gas springs and motion systems,stabilus.com,https://www.stabilus.com/,none,,,,,,no careers page,mfg_de
+Stadler Deutschland,Berlin,DE,rail vehicle manufacturing,stadlerrail.com,https://www.stadlerrail.com/de/karriere/offene-stellen,other,recruitingapp-2787,,,,,blocked,gaps
+Stellantis UK (Ellesmere Port),Ellesmere Port,GB,automotive production,stellantis.com,https://www.stellantis.com/,none,,,,,,blocked,uk_nl
+Stiebel Eltron,Holzminden,DE,heating and hot water systems,stiebel-eltron.com,https://www.stiebel-eltron.de/de/unternehmen/karriere.html,none,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+STILL,Hamburg,DE,forklift trucks and intralogistics,still.de,,,,,,,,already in attempt-1,logistics_de
+Stuttgart Airport,Stuttgart,DE,airport operator,flughafen-stuttgart.de,https://www.stuttgart-airport.com/,none,,,,,,blocked,logistics_de
+Stuttgarter Strassenbahnen (SSB),Stuttgart,DE,public transport operator,ssb-ag.de,,,,,,,,already in attempt-1,logistics_de
+Swobbee,Munich,DE,battery swapping for e-mobility,swobbee.com,,none,,,,,,blocked,logistics_de
+SYNAOS,Hannover,DE,intralogistics software platform,synaos.com,https://synaos.com,known,synaos,,,,,already in attempt-1,gaps
+Syntegon,Waiblingen,DE,packaging machinery,syntegon.com,,,,,,,,already in attempt-1,gaps
+Tacto,Munich,DE,procurement AI for manufacturers,tacto.ai,,,,,,,,already in attempt-1,gaps
+Tesla Gigafactory Berlin-Brandenburg,Gruenheide,DE,EV and battery manufacturing,tesla.com,https://www.tesla.com/careers,other,tesla.com,,,,,blocked,gaps
+Thales Nederland,Hengelo,NL,defence electronics and software,thalesgroup.com,https://www.thalesgroup.com/en/careers,none,,,,,,blocked,uk_nl
+thyssenkrupp Marine Systems (TKMS),Kiel,DE,naval shipbuilding and systems,tkmsgroup.com,,,,,,,,already in attempt-1,gaps
+tk accelis,Essen,DE,steel and materials distribution and supply chain,tkaccelis.com,https://www.tkaccelis.com/,unknown,,,,,,no careers page,gaps
+TKH Group,Haaksbergen,NL,"vision, automation and cable systems",tkhgroup.com,https://www.tkhgroup.com/en/career,own,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Toll Collect,Berlin,DE,truck toll system operator,toll-collect.de,,,,,,,,no careers page,gaps
+TomTom,Amsterdam,NL,mapping and automotive software,tomtom.com,,none,,,,,,already in attempt-1,uk_nl
+Toyota Motor Manufacturing UK,Burnaston,GB,automotive production,toyota.co.uk,https://www.toyota.co.uk/,none,,,,,,blocked,uk_nl
+TRUMPF,Ditzingen,DE,machine tools and laser technology,trumpf.com,https://www.trumpf.com/en_US/careers/vacancies/,workday,"trumpf/wd3/TRUMPF_Students (also TRUMPF_Graduates_and_Professionals, TRUMPF_Apprenticeships)",,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+TURCK,Muelheim an der Ruhr,DE,sensors and industrial networking,turck.de,https://www.turck.de/de/karriere,none,,,,,,blocked,mfg_de
+Unipart Group,Oxford,GB,automotive manufacturing services and logistics,unipart.com,https://www.unipart.com/,none,,,,,,no careers page,uk_nl
+UPS Germany,Neuss,DE,parcel and express delivery,ups.com,,,,,,,,already in attempt-1,logistics_de
+US-Strassenbahn Hannover (uestra),Hannover,DE,public transport operator,uestra.de,,,,,,,,already in attempt-1,logistics_de
+Valeo Germany,Bietigheim-Bissingen,DE,"automotive systems, German sites of a French group",valeo.com,https://valeo.wd3.myworkdayjobs.com/de-DE/valeo_jobs,workday,valeo/wd3/valeo_jobs,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+Vanderlande,Veghel,NL,warehouse and baggage handling automation,vanderlande.com,https://careers.vanderlande.com/all-jobs,workday,vanderlande/wd3/careers,,,,,blocked,uk_nl
+VAY,Berlin,DE,teledriving mobility,vay.io,,,,,,,,already in attempt-1,logistics_de
+VDL Groep,Eindhoven,NL,automotive and machinery manufacturing,vdl.eu,https://www.vdl.eu/,none,,,,,,blocked,uk_nl
+Vector Informatik,Stuttgart,DE,automotive embedded software and test tools,vector.com,https://jobs.vector.com/de/,other,jobs.vector.com,,,,,blocked,gaps
+Viessmann,Allendorf (Eder),DE,heating and climate systems,viessmann.com,https://www.viessmann.com/,none,,,,,,blocked,mfg_de
+Villeroy & Boch,Mettlach,DE,ceramics and bathroom products,villeroy-boch.com,https://villeroyboch.wd3.myworkdayjobs.com/en-US/careers,workday,villeroyboch/wd3/careers,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+Volkswagen Group IT,Wolfsburg,DE,group IT and digital unit,volkswagen-group.com,https://jobs.volkswagen-group.com/,,,,,,,already in attempt-1,mfg_de
+Vorwerk,Wuppertal,DE,household appliances,vorwerk.com,https://jobs.vorwerkgroup.com/,,,,,,,already in attempt-1,mfg_de
+Vossloh,Werdohl,DE,rail infrastructure technology,vossloh.com,https://www.vossloh.com,workday,vossloh/wd3/vossloh_external_careers,,,,,already in attempt-1,mfg_de
+WAGO,Minden,DE,electrical connection and automation,wago.com,wago.com,known,,,,,,already in attempt-1,mfg_de
+Wayve,London,GB,autonomous driving software,wayve.ai,,none,,,,,,already in attempt-1,gaps
+Weidmueller,Detmold,DE,industrial connectivity,weidmueller.com,,,,,,,,blocked,mfg_de
+Wieland,Ulm,DE,electrical engineering materials,wieland.com,https://careers-chasebrass.icims.com/jobs/intro,other,chasebrass,,,,,blocked,mfg_de
+Wilo,Dortmund,DE,pumps and building technology,wilo.com,https://www.wilo.com/,none,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+Witron,Parsdorf,DE,warehouse and order fulfilment automation,witron.de,https://careers.witron.com/,own,careers.witron.com,,,,,already in attempt-1,mfg_de
+Workist,Berlin,DE,AI order processing for industrial distributors,workist.com,,,,,,,,already in attempt-1,gaps
+Wrightbus,Ballymena,GB,bus and coach manufacturing,wrightbus.com,https://wrightbus.com/en-gb/careers,own,wrightbus.com/en-gb/careers,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",uk_nl
+Wuerth,Kuenzelsau,DE,fasteners and trade group with IT unit,wuerth.com,,,,,,,,site down,mfg_de
+XPO Logistics Germany,Frankfurt,DE,contract and freight logistics,xpo.com,http://www.xpo.com/work-with-us/,unknown,,,,,,no careers page,logistics_de
+Yodel,Birmingham,GB,parcel delivery,yodel.co.uk,https://www.yodel.co.uk/,none,,,,,,no careers page,uk_nl
+ZEISS,Oberkochen,DE,optics and industrial measurement,zeiss.com,https://www.zeiss.com/career/en/home.html,none,,,,,,"held back: the jobs read are menu, job-area, product, investor or staff-story links; the real job list loads by script or sits elsewhere",mfg_de
+Zeppelin,Garching,DE,"construction machinery, power systems and digital services",zeppelin.com,,,,,,,,already in attempt-1,gaps
+ZF Friedrichshafen,Friedrichshafen,DE,automotive and industrial technology group,zf.com,,,,,,,,already in attempt-1,mfg_de
