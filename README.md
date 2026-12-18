@@ -108,6 +108,7 @@ Gaps in attempt-1 that this check found:
 | [`research/foodtech_de.csv`](research/foodtech_de.csv) | 122 foodtech, agritech and delivery companies: delivery platforms, restaurant and hotel software, alternative proteins, farm software and agri groups (75 in Germany, 22 NL, 22 UK; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/media_de.csv`](research/media_de.csv) | 243 media, publishing and news-tech employers: publishers and their digital units, broadcasters, news agencies, scientific and educational publishers and media-software makers (148 in Germany, 76 UK, 19 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/retail_de.csv`](research/retail_de.csv) | 152 retailers' and consumer-goods makers' IT, e-commerce and digital units (82 in Germany, 46 UK, 23 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
+| [`research/pharma_de.csv`](research/pharma_de.csv) | 269 pharma, chemicals and life-science companies (156 in Germany, 81 UK, 32 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/cc_accounts.json`](research/cc_accounts.json) | The job-board accounts found in Common Crawl, per job system. |
 | [`discovery/`](discovery) | The scripts that produced the files. See [How to rerun](#how-to-rerun). |
 
