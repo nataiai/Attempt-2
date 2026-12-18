@@ -1,0 +1,169 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+Hager,Blieskastel,DE,electrical installation and smart building systems,hager.com,https://careers.hager.com/de,unknown,,112,27,5,8,added,prop_de
+Beckhoff Automation,Verl,DE,automation and building control software and hardware,beckhoff.com,https://www.beckhoff.com/de-de/unternehmen/stellenangebote/,own,,42,22,22,0,added,prop_de
+Keenfinity Group,Munich area (verify),DE,building security and communication technology,keenfinity-group.com,https://jobs.smartrecruiters.com/Keenfinity,smartrecruiters,Keenfinity,116,13,1,12,added,gaps
+N+P Informationssysteme,Meerane,DE,CAFM and real-estate software,nupis.de,https://nupis.de/karriere/stellenangebote,own,,17,10,0,1,added,gaps
+Hekatron,Sulzburg,DE,fire detection and building safety systems,hekatron.de,https://www.hekatron.de/arbeiten-bei-hekatron/stellenboerse,own,hekatron.de,28,7,7,0,added,prop_de
+Buildots,Tel Aviv (UK office in London),IL,AI construction progress tracking,buildots.com,https://buildots.com/careers/,own,,14,6,0,5,added,uk_nl
+Funda,Amsterdam,NL,property listing portal,funda.nl,https://jobs.funda.nl/l/nl/,recruitee,funda,10,6,0,5,added,uk_nl
+Plentific,London,GB,property maintenance marketplace software,plentific.com,https://jobs.ashbyhq.com/plentific,ashby,plentific,12,6,1,6,added,uk_nl
+Priva,De Lier,NL,building management systems (and horticulture),priva.com,https://careers.priva.com/,recruitee,,13,6,1,5,added,gaps
+Europace,Berlin,DE,mortgage marketplace software,europace.de,https://karriere.hypoport.de/jobs/?firmID=9,own,firmID=9,8,5,0,0,added,prop_de
+Eltako,Fellbach,DE,building automation / smart home,eltako.com,https://jobs.eltako.com/de,hrworks,jobs.eltako.com,10,4,0,1,added,gaps
+eQ-3 (Homematic IP),Leer,DE,smart home devices and platform,eq-3.de,https://karriere.eq-3.de/jobs.html,own,karriere.eq-3.de,24,4,0,1,added,prop_de
+BRUNATA-METRONA,Munich (verify; offices in Huerth and Hamburg),DE,metering and heating-cost billing,brunata-metrona.de,https://www.brunata-metrona.de/unternehmen/karriere/stellenangebote/,own,brunata-metrona.de,12,3,3,0,added,gaps
+Realworks,Amsterdam,NL,CRM software for estate agents,realworks.nl,https://jobs.realworks.nl/,recruitee,,4,3,0,2,added,gaps
+SOFiSTiK,Nuremberg,DE,FEM/BIM software for structural engineering,sofistik.com,https://www.sofistik.com/en/sofistik-world/career,own,,4,3,0,0,added,gaps
+Theben,Haigerloch,DE,"building automation (KNX, DALI, smart home)",theben.de,https://karriere.theben.de/,other,theben,13,3,3,1,added,gaps
+Athom (Homey),Amsterdam (verify),NL,smart home hub and platform,athom.com,https://homey.app/careers,own,,2,2,0,0,added,uk_nl
+bGrid,Amsterdam,NL,wireless room and zone sensors for smart buildings,bgrid.nl,https://bgrid.com/jobs/,own,,5,2,0,1,added,uk_nl
+Concular,Berlin,DE,circular construction platform,concular.de,https://concular.de/karriere/,own,,4,2,2,0,added,gaps
+Delta Dore Rademacher,Rhede,DE,smart home,rademacher.de,https://jobs-group.deltadore.com/de/jobs,teamtailor,jobs-group.deltadore.com,4,2,2,0,added,gaps
+DEOS,Rheine,DE,building automation,deos-ag.com,https://www.deos-ag.com/de/karriere/jobs/,own,deos-ag.com,19,2,0,0,added,gaps
+JUNG,Schalksmuehle,DE,building installation and smart home,jung.de,https://jobs.jung.de/,unknown,,19,2,2,0,added,prop_de
+TAIFUN Software,Hannover,DE,software for trades,taifun-software.de,https://karriere.taifun-software.de,softgarden,taifun-software,10,2,2,0,added,gaps
+DoorBird (Bird Home Automation),Berlin,DE,smart IP video intercoms,doorbird.com,https://www.doorbird.com/de/career,other,assaabloy.com/career,2,1,1,0,added,gaps
+facilioo,Berlin,DE,property-management CRM,facilioo.de,https://facilioo-gmbh.scope-recruiting.de/,scope-recruiting,facilioo-gmbh,4,1,1,0,added,gaps
+Kieback&Peter,Berlin,DE,building automation and HVAC control,kieback-peter.de,https://www.kieback-peter.de/de/karriere/stellenangebote/,own,kieback-peter.de,69,1,0,0,added,prop_de
+KIWI.KI,Berlin,DE,keyless access for apartment buildings,kiwi.ki,https://kiwi.jobs.personio.de/,personio,kiwi.de,3,1,1,0,added,gaps
+OpenRent,London,GB,landlord and letting platform,openrent.co.uk,https://www.openrent.co.uk/jobs,own,openrent.co.uk,2,1,0,1,added,uk_nl
+Telenot,Aalen,DE,alarm and access control systems,telenot.de,https://www.telenot.de/karriere/offene-stellen,own,telenot.de,4,1,1,0,added,prop_de
+Thinkproject,Munich,DE,construction and infrastructure information management software,thinkproject.com,https://careers.thinkproject.com/,unknown,,24,1,0,1,added,prop_de
+BDR Thermea Group (Remeha),Apeldoorn,NL,heating and hot-water systems,bdrthermeagroup.com,https://bdrthermea.wd103.myworkdayjobs.com/External,workday,bdrthermea/wd103/External,0,0,0,0,added,gaps
+Building Radar,Munich,DE,AI for construction sales,buildingradar.com,https://building-radar.jobs.personio.de/?language=en,personio,building-radar.de,2,0,0,0,added,gaps
+CREM SOLUTIONS,Ratingen,DE,property-management ERP (iX-Haus),crem-solutions.de,https://www.crem-solutions.de/unternehmen/karriere/,own,crem-solutions.de,0,0,0,0,added,gaps
+ecoworks,Berlin,DE,industrialised building retrofit (construction tech),ecoworks.tech,https://ecoworks.tech/jobs,greenhouse,ecoworks,2,0,0,0,added,gaps
+Enter,Berlin,DE,"energy-renovation platform (heat pumps, PV)",enter.de,https://www.enter.de/karriere,own,enter.de,15,0,0,0,added,gaps
+Evernest,Berlin,DE,real estate investment platform,evernest.de,https://www.evernest.de/de/karriere/alle-stellen/,own,,5,0,0,0,added,prop_de
+gridX,Aachen,DE,energy-management platform for homes and buildings,gridx.ai,https://gridx.jobs.personio.de/,personio,gridx.de,1,0,0,0,added,gaps
+GROPYUS,Berlin,DE,construction tech (modular timber building platform),gropyus.com,https://www.gropyus.com/careers,greenhouse,gropyus,0,0,0,0,added,gaps
+Immomio,Berlin,DE,viewing and tenant management software,immomio.com,https://immomio.jobs.personio.com/,personio,immomio.com,1,0,0,0,added,prop_de
+ista,Essen,DE,submetering and energy services for buildings,ista.de,https://www.ista.com/de/karriere/,workday,ista/wd3/ista,0,0,0,0,added,prop_de
+KEWAZO,Garching,DE,construction robotics,kewazo.com,https://kewazo.com/company,own,,1,0,0,0,added,gaps
+Landmark Information Group,"Exeter (offices in London, Reading, Bristol)",GB,property data and software,landmark.co.uk,https://www.landmark.co.uk/careers/vacancies/,own,,1,0,0,0,added,gaps
+Lightwave,UK (city not verified),GB,smart home lighting and heating control,lightwaverf.com,https://lightwaverf.com/pages/join-our-team,own,,0,0,0,0,added,uk_nl
+Mapiq,Netherlands (city not verified),NL,building occupancy analytics SaaS,mapiq.com,https://jobs.mapiq.net,homerun,mapiq,1,0,0,0,added,uk_nl
+McMakler,Berlin,DE,online real estate brokerage platform,mcmakler.de,https://www.mcmakler.de/karriere,own,,0,0,0,0,added,prop_de
+Mobysoft,Manchester,GB,software for social-housing landlords,mobysoft.com,https://www.mobysoft.com/careers/,own,,0,0,0,0,added,gaps
+Nested,London,GB,online estate agency and property platform,nested.com,https://nested.teamtailor.com/jobs,teamtailor,nested,100,0,0,0,added,uk_nl
+Next Sense,Amsterdam (verify),NL,building energy-performance software,next-sense.com,https://next-sense.homerun.co/,homerun,next-sense,0,0,0,0,added,gaps
+nPlan,London,GB,machine learning for construction schedule and risk,nplan.io,https://nplan.teamtailor.com/jobs,teamtailor,nplan,4,0,0,0,added,uk_nl
+pit-cup,Heidelberg,DE,CAD/BIM/CAFM software,pit.de,https://pit.de/ueber-uns/karriere/,own,,2,0,0,0,added,gaps
+Propstack,Berlin,DE,real estate CRM software,propstack.de,https://www.propstack.de/jobs/,unknown,,0,0,0,0,added,prop_de
+Purplebricks,Birmingham,GB,online estate agency,purplebricks.co.uk,https://purplebricks.bamboohr.com/careers,bamboohr,purplebricks,0,0,0,0,added,uk_nl
+SCALARA,Bruehl (near Cologne),DE,property-management software,scalara.de,https://www.scalara.de/offene-stellen,own,scalara.de,2,0,0,0,added,gaps
+Schuettflix,Guetersloh,DE,construction materials logistics platform,schuettflix.com,https://schuettflix.com/de/de/jobs/,own,,7,0,0,0,added,gaps
+SENEC,Leipzig,DE,home batteries and energy management,senec.com,https://senec.jobs.personio.de/,personio,senec.de,0,0,0,0,added,gaps
+Siedle,Furtwangen,DE,door communication / smart intercoms,siedle.de,https://www.siedle.de/de-de/home/karriere/stellenangebote/,other,RSIEDLE,7,0,0,0,added,gaps
+Speckle,UK (city not verified),GB,open-source 3D design data platform for AEC,speckle.systems,https://jobs.ashbyhq.com/Speckle,ashby,Speckle,1,0,0,0,added,uk_nl
+Spotr,The Hague,NL,AI building-condition surveys,spotr.ai,https://www.spotr.ai/careers,own,,0,0,0,0,added,gaps
+Sprengnetter,Bonn,DE,property valuation software and data,sprengnetter.de,https://job-boards.greenhouse.io/sprengnetter,greenhouse,sprengnetter,3,0,0,0,added,prop_de
+Vantify,"St Ives, Cambridgeshire (verify)",GB,CAFM and compliance software,vantify.com,https://vantify.com/vantify-careers/,other,vantify,1,0,0,0,added,gaps
+Webeasy,Netherlands (city not verified),NL,open building management system software,webeasy.nl,https://www.werkenbijwebeasy.nl/vacatures/,own,,1,0,0,0,added,uk_nl
+wohnungshelden,Munich,DE,rental-process software,wohnungshelden.de,https://www.wohnungshelden.de/jobs,workday,aareon/wd103/Aareon,0,0,0,0,added,gaps
+Engel & Voelkers Technology,Hamburg,DE,brokerage technology and platforms,engelvoelkers.com,https://www.engelvoelkers.com/de/en/company/careers/jobs,own,,332,117,7,2,held back: 332 jobs listed from an own page: check it is one company,prop_de
+Busch-Jaeger,Luedenscheid,DE,building installation and smart home,busch-jaeger.de,https://careers.abb/dach/de/search-results?keywords=L%C3%BCdenscheid,other,,327,60,5,47,held back: 327 jobs listed from an own page: check it is one company,prop_de
+Viessmann Climate Solutions,Allendorf (Eder),DE,"heating, heat pumps and building energy systems",viessmann.de,https://jobs.carrier.com/de/ViessmannClimateSolutions,other,ViessmannClimateSolutions,465,57,3,17,held back: 465 jobs listed from an own page: check it is one company,gaps
+Immoware24,Halle (Saale),DE,property-management software,immoware24.de,https://www.immoware24.de/karriere/,own,immoware24.de,5,5,0,0,"held back: 3 of 5 shown jobs are on other sites, e.g. http://backend",gaps
+BRZ Deutschland,Nuremberg,DE,construction ERP software,brz.eu,https://brz.eu/karriere,own,,12,4,1,2,"held back: 4 of 4 shown jobs are on other sites, e.g. https://www.suiteify.com/jobs/senior-business-analyst-m-w-d-payroll-software",gaps
+Zig,Utrecht,NL,housing and real-estate software,zig.eu,https://www.zig.eu/careers/,own,,4,4,0,0,"held back: 4 of 4 shown jobs are on other sites, e.g. https://www.werkenbijzig.nl/2025/01/06/van-young-professional-naar-consultant/",gaps
+123erfasst,Lohne (Oldenburg),DE,construction-site apps and time tracking,123erfasst.de,https://123erfasst.de/jobs/,own,,,,,,"held back: reads the Nemetschek group board, already read by the nemetschek row",gaps
+1Komma5 Grad,Freiburg,DE,home energy platform with solar and storage,1komma5.com,,,,,,,,already in attempt-1,prop_de
+Aareon,Mainz,DE,property-management software (SaaS/ERP for housing),aareon.com,https://aareon.wd103.myworkdayjobs.com/en-US/Aareon,workday,aareon/wd103/Aareon,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",gaps
+ABUS,Wetter (Ruhr),DE,security products and smart locks,abus.com,https://www.abus.com/de/Karriere-bei-ABUS,own,abus.com,,,,,blocked,prop_de
+aedifion,Cologne,DE,building energy optimisation software,aedifion.com,,,,,,,,already in attempt-1,gaps
+Aico,Oswestry,GB,home life-safety devices and HomeLINK smart-home data for housing,aico.co.uk,https://www.aico.co.uk/about-us/careers/,own,,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",gaps
+Alasco,Munich,DE,real-estate project cost management software,alasco.com,https://www.alasco.com/de/careers,own,alasco.com,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",gaps
+Allplan,Munich,DE,architecture and BIM software,allplan.com,https://www.allplan.com/karriere,unknown,,,,,,blocked,prop_de
+Ampeers Energy,Berlin,DE,energy management software for buildings,ampeers.energy,https://join.com/companies/ampeersenergy,join,ampeersenergy,,,,,blocked,prop_de
+Architrave,Berlin,DE,real-estate asset data and document platform,architrave.de,,none,,,,,,no careers page,gaps
+aroundhome,Berlin,DE,home renovation marketplace,aroundhome.de,,none,,,,,,already in attempt-1,prop_de
+Arthur Online,UK (city not verified),GB,property management software for agents and landlords,arthuronline.co.uk,https://www.arthuronline.co.uk/about/careers,unknown,arthuronline.co.uk,,,,,blocked,uk_nl
+Asite,London,GB,construction collaboration software (CDE),asite.com,https://www.asite.com/careers,own,,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",gaps
+BKwai,London,GB,predictive analytics and visualisation for construction,bkwai.com,,none,,,,,,no careers page,uk_nl
+Bold Smart Lock,Utrecht,NL,smart locks,boldsmartlock.com,,none,,,,,,no careers page,gaps
+BRControls,Netherlands (city not verified),NL,building automation solutions,brcontrols.nl,,,,,,,,site down,uk_nl
+BuildingMinds,Berlin,DE,real-estate ESG data platform,buildingminds.com,,,,,,,,already in attempt-1,gaps
+Bylder,Netherlands (city not verified),NL,home renovation platform,bylder.nl,,,,,,,,no careers page,uk_nl
+Capmo,Berlin,DE,construction project management and cost control software,capmo.de,,none,,,,,,already in attempt-1,prop_de
+Casavi,Berlin,DE,property management software,casavi.de,,none,,,,,,already in attempt-1,prop_de
+Causeway Technologies,South East England (city not verified),GB,construction and property-finance software,causeway.com,https://causewaytechnologies.careers.hibob.com/,hibob,causewaytechnologies,,,,,blocked,uk_nl
+Coadjute,UK (city not verified),GB,property management and lettings software,coadjute.com,https://www.coadjute.com/careers,unknown,coadjute.com,,,,,blocked,uk_nl
+Dlubal Software,Tiefenbach,DE,structural engineering software,dlubal.com,,none,,,,,,already in attempt-1,gaps
+einhundert Energie,Cologne,DE,tenant-power (Mieterstrom) platform for buildings,einhundert.de,,,,,,,,already in attempt-1,gaps
+Eleco,London (verify),GB,construction software (Powerproject etc.),eleco.com,https://eleco.com/company/careers/,own,,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",gaps
+Enpal,Berlin,DE,"residential solar, storage and energy software",enpal.de,,,,,,,,already in attempt-1,prop_de
+eTASK,Cologne,DE,CAFM / real-estate software,etask.de,https://www.etask.de/unternehmen/jobs/,own,,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",gaps
+EVANA,Saarbruecken,DE,AI for real-estate documents and data rooms,evana.ai,,,,,,,,already in attempt-1,gaps
+Exporo,Hamburg,DE,real estate crowdinvesting platform,exporo.de,https://www.exporo.de/jobs,own,,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",prop_de
+Fixflo,UK (city not verified),GB,property maintenance management software,fixflo.com,https://www.fixflo.com/about/careers,unknown,fixflo.com,,,,,blocked,uk_nl
+Foresight Works,London,GB,construction schedule analytics,foresightworks.com,,none,,,,,,site down,gaps
+GEZE,Leonberg,DE,door/window automation and building automation,geze.com,,none,,,,,,blocked,gaps
+Gira,Radevormwald,DE,building installation and smart building products,gira.de,https://www.gira.de/unternehmen/arbeitgeber/stellenangebote,own,,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",prop_de
+Habyt,Berlin,DE,flexible-living/coliving platform with own tech team,habyt.com,,none,,,,,,no careers page,gaps
+HERO Software,Hannover,DE,software for trades/construction firms,hero-software.de,https://hero-software.de/ueber-uns/karriere-bei-hero,workable,hero-software,,,,,ok (workable),gaps
+Hive (Centrica),UK (city not verified),GB,smart home heating and energy devices,hivehome.com,https://www.centrica.com/jobs,own,,,,,,no careers page,uk_nl
+Hochtief ViCon,Essen,DE,BIM / digital engineering arm of a building group,hochtief-vicon.de,,none,,,,,,no careers page,gaps
+Holidu,Munich,DE,vacation rental search and software,holidu.com,https://www.holidu.com/karriere,unknown,,,,,,blocked,prop_de
+HomeToGo,Berlin,DE,vacation rental search platform,hometogo.com,,none,,,,,,already in attempt-1,prop_de
+HomeWizard,Noordwijk,NL,home energy meters and smart home,homewizard.com,,none,,,,,,no careers page,gaps
+Hottgenroth Software,Cologne,DE,building energy and HVAC design software,hottgenroth.de,,none,,,,,,blocked,gaps
+HousingAnywhere,Rotterdam,NL,mid/long-term rental platform,housinganywhere.com,,,,,,,,already in attempt-1,gaps
+Hypoport,Berlin,DE,mortgage and financing platform group,hypoport.de,,none,,,,,,already in attempt-1,prop_de
+Immowelt,Nuremberg,DE,property listing portal,immowelt.de,https://www.immowelt.de/,unknown,,,,,,blocked,prop_de
+inexogy,Saarlouis,DE,smart meters and metering for buildings,inexogy.com,,,,,,,,already in attempt-1,gaps
+Interhyp,Munich,DE,mortgage-tech platform (like Europace),interhyp.de,https://jobs.interhyp.de,,,,,,,already in attempt-1,gaps
+Joblogic,Birmingham,GB,field-service software for building-services contractors,joblogic.com,https://joblogic.com/careers,own,,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",gaps
+Kamernet,Netherlands (city not verified),NL,room and rental listing platform,kamernet.nl,https://housinganywhere.com/careers,greenhouse,housinganywhere,,,,,already in attempt-1,uk_nl
+Kiwigrid,Dresden,DE,energy management platform for buildings,kiwigrid.com,,,,,,,,already in attempt-1,prop_de
+KUGU,Berlin,DE,heating optimisation for apartment buildings,kugu.de,,,,,,,,already in attempt-1,gaps
+LandTech (LandInsight),London,GB,land and site-sourcing software,land.tech,https://www.land.tech/careers,own,,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",gaps
+Madaster,Amsterdam,NL,circular building-materials platform,madaster.com,,none,,,,,,no careers page,gaps
+Mensch und Maschine,Gilching,DE,"CAD, BIM and IT software reseller and developer",mum.de,,none,,,,,,already in attempt-1,prop_de
+metergrid,Stuttgart,DE,tenant-power software,metergrid.de,,,,,,,,already in attempt-1,gaps
+metr,Berlin,DE,building IoT and energy management,metr.systems,,,,,,,,already in attempt-1,gaps
+Minol (Minol-ZENNER),Leinfelden-Echterdingen,DE,metering and heating-cost billing,minol.de,,,,,,,,already in attempt-1,gaps
+myenergi,Stallingborough,GB,home energy devices and software,myenergi.com,,none,,,,,,already in attempt-1,gaps
+Nemetschek,Munich,DE,AEC and BIM software group,nemetschek.com,,none,,,,,,already in attempt-1,prop_de
+Netix Global,Schiphol-Rijk,NL,vendor-neutral building management automation,netixglobal.com,,none,,,,,,no careers page,uk_nl
+NEVARIS,Bremen,DE,construction software,nevaris.com,,,,,,,,not looked up,gaps
+Noda (formerly Infogrid),London (and Washington DC),GB,AI for building operations and energy,noda.ai,https://noda.ai/careers,teamtailor,noda-1720000970,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",gaps
+noventic group,Hamburg,DE,heating-cost metering and building data (like Techem/ista),noventic.com,,none,,,,,,no careers page,gaps
+on-geo,Munich,DE,property valuation tech,on-geo.de,,,,,,,,already in attempt-1,gaps
+OnTheMarket,London,GB,property listing portal,onthemarket.com,,,,,,,,already in attempt-1,uk_nl
+Pararius,Amsterdam (verify),NL,rental listing portal,pararius.com,,,,,,,,blocked,uk_nl
+pds,Rotenburg (Wuemme),DE,ERP for construction and trades,pds.de,,,,,,,,not looked up,gaps
+Plancraft,Hamburg,DE,software for trades/construction firms,plancraft.com,,none,,,,,,already in attempt-1,gaps
+Planon,Ede (verify),NL,facility and real estate management software,planon.com,https://careers.planonsoftware.com,,,,,,,already in attempt-1,uk_nl
+Plugwise,Netherlands (city not verified),NL,smart heating and energy control,plugwise.com,,,,,,,,not looked up,uk_nl
+PROMOS consult,Berlin,DE,SAP-based real-estate management software,openpromos.com,,,,,,,,already in attempt-1,gaps
+Quatt,Amsterdam,NL,hybrid heat pumps with own software,quatt.io,,,,,,,,already in attempt-1,gaps
+Reapit,UK (city not verified),GB,estate agency and lettings CRM software,reapit.com,https://careers.reapit.com/,unknown,careers.reapit.com,,,,,blocked,uk_nl
+RIB Software,Stuttgart,DE,construction ERP and BIM software,rib-software.com,,none,,,,,,already in attempt-1,prop_de
+Rightmove,London,GB,property listing portal,rightmove.co.uk,,,,,,,,already in attempt-1,uk_nl
+Sablono,Berlin,DE,construction site management software,sablono.com,https://sablono.jobs.personio.com/,personio,sablono.com,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",prop_de
+Scout24 / ImmoScout24,Berlin,DE,property listing portal,immobilienscout24.de,,none,,,,,,already in attempt-1,prop_de
+Sensat,London,GB,3D digital twin and site visualisation software,sensat.co,https://careers.sensat.co,,,,,,,already in attempt-1,uk_nl
+Sero,Cardiff,GB,home energy management for housing,sero.life,https://www.sero.life/,none,,,,,,blocked,gaps
+SimonsVoss Technologies,Unterfoehring,DE,digital locking and access control,simons-voss.com,allegion/wd5/careers_simonsvoss,workday,allegion/wd5/careers_simonsvoss,,,,,already in attempt-1,gaps
+Solarwatt,Dresden,DE,solar and storage systems with energy software,solarwatt.de,,,,,,,,already in attempt-1,prop_de
+sonnen,Wildpoldsried,DE,home battery and energy platform,sonnen.de,https://jobs.sonnen.de/,unknown,jobs.sonnen.de,,,,,blocked,prop_de
+SpareRoom,London / Manchester (verify),GB,flatshare listing portal,spareroom.co.uk,,none,,,,,,already in attempt-1,gaps
+Stiebel Eltron,Holzminden,DE,heat pumps and building energy systems,stiebel-eltron.de,https://www.stiebel-eltron.de/de/unternehmen/karriere/stellenangebote.html,own,stiebel-eltron.de,,,,,blocked,prop_de
+Street Group,Manchester,GB,estate-agent CRM software,street.co.uk,,none,,,,,,no careers page,gaps
+Switchee,London,GB,smart thermostat and building heating control,switchee.co,https://careers.switchee.com,,,,,,,already in attempt-1,uk_nl
+tado,Munich,DE,smart heating and climate control,tado.com,https://tado.jobs.personio.de/,personio,tado.de,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",prop_de
+Techem,Eschborn,DE,metering and energy services for buildings,techem.com,https://www.techem.com/career/de/jobsuche,workday,techem/wd3/TechemGermanyExternalCareerSiteAllJobs,,,,,"held back: the jobs read are product, service, news or job-area links; the real job list loads by script or sits elsewhere",prop_de
+TheNextBid,Amsterdam,NL,open bidding platform for housing,thenextbid.com,,,,,,,,site down,uk_nl
+thermondo,Berlin,DE,digital heat-pump/heating installer with own software team,thermondo.de,,,,,,,,already in attempt-1,gaps
+TK Elevator,Duesseldorf,DE,elevators with IoT/software teams (building tech),tkelevator.com,https://jobs.tkelevator.com,,,,,,,already in attempt-1,gaps
+Twenty7tec,Bournemouth,GB,mortgage software (like Europace),twenty7tec.com,https://www.twenty7tec.com/,none,,,,,,blocked,gaps
+Ultimo,Netherlands (city not verified),NL,facility management software,ultimo.com,https://careers.ultimo.com/,smartrecruiters,IFS1,,,,,ok,uk_nl
+Vaillant,Remscheid,DE,heating systems with smart controls,vaillant.de,,,,,,,,already in attempt-1,prop_de
+WAGO,Minden,DE,building and industrial automation components,wago.com,,none,,,,,,already in attempt-1,prop_de
+WAREMA,Marktheidenfeld,DE,sun shading and smart building controls,warema.com,,,waremarenkhoffse,,,,,already in attempt-1,gaps
+Wilo,Dortmund,DE,building pumps and connected building systems,wilo.com,,none,,,,,,no careers page,prop_de
+Wunderflats,Berlin,DE,mid-term furnished rental platform,wunderflats.com,,none,,,,,,already in attempt-1,prop_de
+XYZ Reality,London,GB,augmented reality tools for construction sites,xyzreality.com,,,,,,,,already in attempt-1,uk_nl
+Zonneplan,Zwolle,NL,"solar, home batteries and energy app",zonneplan.nl,,,,,,,,already in attempt-1,gaps
+Zoopla,London,GB,property listing portal,zoopla.co.uk,,unknown,,,,,,blocked,uk_nl
