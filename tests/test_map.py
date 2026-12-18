@@ -399,10 +399,14 @@ def test_only_sure_it_titles_count(title, it):
     (check_row("Acme"), listed_jobs("Koch (m/w/d)", "Software Engineering"), "", "no",
      "real job list (ad titles), no IT job in scope now"),  # the IT title is a menu entry, not an ad
     (check_row("Acme"), listed_jobs("Koch (m/w/d)"), "software_development", "add", "real job list (ad titles), IT firm"),
+    (check_row("Acme"), listed_jobs("Koch (m/w/d)"), "telecommunications_company", "no",
+     "real job list (ad titles), no IT job in scope now"),  # not an IT firm for sure: it needs an IT job listed
     (check_row("Acme"), listed_jobs("Java Developer (m/w/d)"), "employment_agency", "review",
-     "public body, school, care or staffing firm by its name or the map's category"),
+     "public body, school, care, staffing firm or job board by its name or the map's category"),
     (check_row("Stadtwerke Musterstadt"), listed_jobs("Java Developer (m/w/d)"), "", "review",
-     "public body, school, care or staffing firm by its name or the map's category"),
+     "public body, school, care, staffing firm or job board by its name or the map's category"),
+    (check_row("Exact-jobs.de"), listed_jobs("Java Developer (m/w/d)"), "internet_service_provider", "review",
+     "public body, school, care, staffing firm or job board by its name or the map's category"),
 ])
 def test_what_is_added_from_a_site_read(check, jobs, kind, verdict, reason):
     assert select_sites.judge(check, jobs, NOTHING_KNOWN, kind) == (verdict, reason)
@@ -446,6 +450,24 @@ def test_rows_for_attempt1_from_the_sites_read():
         ("Leer GmbH", "no")]
     assert review[1]["reason"] == "same job list as another site of this run"
     assert stats["add"] == 3
+
+
+def test_tracking_parameters_are_dropped_from_the_start_address():
+    assert select_sites.clean_url("https://acme.example/karriere/?utm_source=x&utm_medium=y") == "https://acme.example/karriere/"
+    assert select_sites.clean_url("https://acme.example/jobs?location=K%C3%B6ln&gclid=1") == "https://acme.example/jobs?location=K%C3%B6ln"
+    assert select_sites.clean_url("https://acme.example/jobs") == "https://acme.example/jobs"
+    row = select_sites.target_row(check_row("Acme", list_url="https://acme.example/karriere/?utm_source=x"), {}, set(),
+                                  "map-18dec", "Map search 18dec", 1)
+    assert row["careers_url"] == "https://acme.example/karriere/"
+
+
+def test_a_job_list_on_another_site_is_flagged_for_a_second_look():
+    checks = [check_row("Alt GmbH", list_url="https://www.neu.example/karriere/jobs", website="https://alt.example/"),
+              check_row("Acme", list_url="https://acme.softgarden.io/de/vacancies", website="https://acme.example/"),
+              check_row("Blech GmbH", list_url="https://karriere.blech.example/", website="https://blech.example/")]
+    jobs = {c["name"]: listed_jobs("Java Developer (m/w/d)") for c in checks}
+    _, review, _ = select_sites.select(checks, jobs, {}, NOTHING_KNOWN, set(), "map-18dec", "Map search 18dec")
+    assert [r["flag"] for r in review] == ["list on neu.example", "", ""]  # bought or renamed? a job system and a subdomain are fine
 
 
 def test_tidy_name_puts_the_legal_form_right():

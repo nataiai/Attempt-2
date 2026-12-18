@@ -18,9 +18,9 @@ import json
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from common import ATTEMPT1, append_rows, norm_name, num, read_rows, reg_domain
-from map_leads import IT_KINDS
 from select_new import ATS_DOMAINS, NOT_A_COMPANY, TARGET_FILES, covered, ref_key, site_id
 
 from jobcollector.detect import detect
@@ -28,7 +28,7 @@ from jobcollector.registry import TARGET_FIELDS
 from jobcollector.scope import title_call
 
 REVIEW_FIELDS = ["name", "website", "verdict", "reason", "method", "list_url", "platform", "slug", "jobs_listed",
-                 "it_in_scope", "it_titles"]
+                 "it_in_scope", "it_titles", "flag"]
 # A title written like a job ad: "(m/w/d)", "m|w|x", "m w d" (from a link's address), "(all genders)", "(gn)".
 AD_TITLE = re.compile(r"\b[dfmwx][ /|]+[dfmwx][ /|]+[dfmwx]\b|\b[mw] ?/ ?[mw] ?/ ?div(ers)?\b|\ball genders\b|"
                       r"\balle geschlechter\b|\(gn\)|\(m ?/ ?[wf]\)|\([wf] ?/ ?m\)", re.I)
@@ -39,6 +39,12 @@ JOB_SYSTEM_HOSTS = {"hrworks.de", "rexx-systems.com", "successfactors.eu", "succ
 # The map's categories of firms that place people in other firms' jobs.
 STAFFING_KINDS = {"employment_agency", "temp_agency", "b2b_human_resource_service", "b2b_executive_search_consultants",
                   "talent_agency"}
+# A job board or a staffing firm by its name: its list holds other firms' jobs.
+JOB_BOARD_NAME = re.compile(r"jobs?\.(de|com|net)\b|jobbörse|jobboerse|stellenmarkt|stellenbörse|personaldienst|"
+                            r"personalvermittlung|personalberatung|personalservice|zeitarbeit|recruit|headhunt", re.I)
+# The map's categories that make a firm an IT firm for sure: its real job list is enough, with no IT job listed today.
+IT_FIRM_KINDS = {"information_technology_company", "software_development", "it_consultant", "web_hosting_service", "it"}
+TRACKING = re.compile(r"^(utm_|mtm_|pk_)|^(gclid|fbclid|msclkid|ref|source)$", re.I)
 # Map names come in odd cases ("Glasfaserplus Gmbh"); the legal form is put right, the rest is left alone.
 LEGAL_CASE = {"gmbh": "GmbH", "ggmbh": "gGmbH", "mbh": "mbH", "ag": "AG", "se": "SE", "kg": "KG", "ug": "UG",
               "kgaa": "KGaA", "eg": "eG", "ohg": "OHG", "gbr": "GbR"}
@@ -47,6 +53,20 @@ LEGAL_CASE = {"gmbh": "GmbH", "ggmbh": "gGmbH", "mbh": "mbH", "ag": "AG", "se": 
 def tidy_name(name):
     words = [LEGAL_CASE.get(w.lower(), w) if w[:1].isupper() else w for w in (name or "").split()]
     return re.sub(r"\s+\((?:[a-z0-9-]+\.)+[a-z]{2,}\)$", "", " ".join(words))  # "(acme.de)" added to tell namesakes apart
+
+
+def clean_url(url):
+    """The address without tracking parameters ("?utm_source=...")."""
+    parts = urlsplit(url or "")
+    kept = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if not TRACKING.search(k)]
+    return urlunsplit(parts._replace(query=urlencode(kept))) if parts.query else url or ""
+
+
+def elsewhere(check, shared):
+    """The domain of the job list when it is neither the firm's website nor a job system: the firm may have been
+    renamed or bought, or the list is its group's."""
+    site, where = reg_domain(check["website"] or ""), reg_domain(check["list_url"] or "")
+    return where if site and where and where != site and where not in shared else ""
 
 
 def real_list(check, jobs):
@@ -97,7 +117,7 @@ def already(check, refs, domains, names, shared=ATS_DOMAINS | JOB_SYSTEM_HOSTS):
 def judge(check, jobs, known, kind=""):
     """(verdict, reason) for one site read: "add", "known", "no" (nothing to add) or "review" (a person should look).
     `kind` is the map's category: an IT firm is added for its real job list alone, with no IT job listed today."""
-    it_firm = kind in IT_KINDS
+    it_firm = kind in IT_FIRM_KINDS
     if check["status"] != "OK":
         return "no", check["status"].lower()
     how = already(check, *known)
@@ -106,8 +126,8 @@ def judge(check, jobs, known, kind=""):
     real = real_list(check, jobs)
     if not real:
         return "review", "links found, but the titles do not look like job ads"
-    if NOT_A_COMPANY.search(check["name"]) or kind in STAFFING_KINDS:
-        return "review", "public body, school, care or staffing firm by its name or the map's category"
+    if NOT_A_COMPANY.search(check["name"]) or kind in STAFFING_KINDS or JOB_BOARD_NAME.search(check["name"]):
+        return "review", "public body, school, care, staffing firm or job board by its name or the map's category"
     if it_titles(jobs, ads_only=real == "ad titles"):
         return "add", f"real job list ({real})"
     return ("add", f"real job list ({real}), IT firm") if it_firm else ("no", f"real job list ({real}), no IT job in scope now")
@@ -117,7 +137,7 @@ def target_row(check, lead, taken, source, label, n_it):
     """The site as a row of attempt-1's config/new_employers.csv."""
     name = tidy_name(check["name"])
     page = check["method"].startswith(("ATS feed", "JSON-LD", "job links", "sitemap")) and "{kw}" not in check["list_url"]
-    start = check["list_url"] if page and check["list_url"] else check["careers_url"] or check["website"]
+    start = clean_url(check["list_url"] if page and check["list_url"] else check["careers_url"] or check["website"])
     sid = site_id(name, taken)
     where = ", ".join(x for x in (lead.get("kind", "").replace("_", " "), lead.get("address", ""), lead.get("place", "")) if x)
     return {"site_id": sid, "name": name, "company_ids": f"{source.split('-')[0]}:{sid}", "careers_url": start,
@@ -130,6 +150,7 @@ def target_row(check, lead, taken, source, label, n_it):
 def select(checks, jobs, leads, known, taken, source, label):
     """(rows for attempt-1, review lines, counts) from the check rows, the jobs each list showed and the map leads."""
     rows, review, stats, seen = [], [], Counter(), set()
+    shared = known[3] if len(known) > 3 else ATS_DOMAINS | JOB_SYSTEM_HOSTS
     for c in checks:
         mine, lead = jobs.get(c["name"], []), leads.get(c["name"], {})
         verdict, reason = judge(c, mine, known, lead.get("kind", ""))
@@ -144,7 +165,8 @@ def select(checks, jobs, leads, known, taken, source, label):
         review.append({"name": c["name"], "website": c["website"], "verdict": verdict, "reason": reason,
                        "method": c["method"], "list_url": c["list_url"], "platform": c["found_platform"],
                        "slug": c["found_slug"], "jobs_listed": num(c["jobs_listed"]), "it_in_scope": len(titles),
-                       "it_titles": " | ".join(t[:70] for t in titles[:5])})
+                       "it_titles": " | ".join(t[:70] for t in titles[:5]),
+                       "flag": f"list on {elsewhere(c, shared)}" if elsewhere(c, shared) else ""})
     return rows, review, stats
 
 
