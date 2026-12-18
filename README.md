@@ -81,6 +81,8 @@ Gaps in attempt-1 that this check found:
 | [`famous_targets.csv`](famous_targets.csv) | 171 famous Germany-based companies that were missing, same format (see [Famous Germany-based companies](#famous-germany-based-companies)). |
 | [`research/famous_coverage.csv`](research/famous_coverage.csv) | The 317 famous companies checked, where each one is covered or why it is still missing. |
 | [`research/accounts.csv`](research/accounts.csv) | Every job-board account that was checked (12,438), with jobs, IT jobs per country, verdict counts and status. Use it to avoid checking an account twice. |
+| [`research/map_koeln_muelheim.csv`](research/map_koeln_muelheim.csv) | 297 organisations in and around I/D Cologne (Köln-Mülheim) from the map, the LEI register and the landlords' tenant lists, with careers page, job system, jobs listed and whether each was added (see [Offices on the map](#offices-on-the-map-köln-18-dec)). |
+| [`research/map_koeln.csv`](research/map_koeln.csv) | 123 Köln employers from the city-wide map search whose rows were checked against the live site, with the verdict and the reason. |
 | [`research/industries.md`](research/industries.md) | The industries to search, in order (global-talent sectors first, games first), with the status and counts of each. |
 | [`research/space_de.csv`](research/space_de.csv) | 92 space companies and organisations (55 in Germany, 26 UK, 11 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/robotics_de.csv`](research/robotics_de.csv) | 150 robotics, drone and autonomous-systems companies (104 in Germany, 32 UK, 14 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
@@ -177,6 +179,33 @@ Funnel of this run:
 | – large firm with fewer than 3 IT jobs in Germany | 10 |
 | **= new targets** | **1,389** |
 
+## Offices on the map (Köln, 18 Dec)
+
+A third way in, next to the job systems and the industry lists: by **where the offices are**. An office district holds employers of every sector and every job system, including the ones no list names. The search started at I/D Cologne, the new office district in Köln-Mülheim (Am Kabellager, Peter-Huppertz-Straße, the Carlswerk on Schanzenstraße and the Schanzenviertel), and then went on to the whole city.
+
+1. **Who sits there.** Three open sources, merged by `map_leads.py`:
+   - `osm_offices.py`: the offices OpenStreetMap names, read from a published extract, never from OpenStreetMap's own servers (27 in the district)
+   - `overture_places.py`: the Overture Maps places, with category and website (821 in the district, 128,395 in the Köln box). Phone numbers, e-mail addresses and social-media accounts are never read.
+   - `lei_addresses.py`: the legal entities the LEI register has at those streets (106), which also finds firms without a sign on the door (ESL FACEIT Group, Xantaro, GlasfaserPlus)
+
+   In the district, agents also went through the landlords' tenant lists (Carlswerk, Schanzenviertel), the house numbers and press reports, and found 65 more.
+2. **Read each careers page the way the collector will.** `check_sites.py` imports attempt-1's collector: feed, page, browser, usual careers addresses, sitemap and site search. `--quick` is a first look without the browser.
+3. **Choose.** `select_sites.py` keeps an employer when its job list is real (a job-system feed, job ads as structured data, or titles written like ads), it shows an IT job in the collector's scope or is an IT firm by the map's category, and attempt-1 does not read it already. Job boards, staffing firms and public bodies go to review.
+4. **Check before adding.** An agent per batch of about ten rows checks each row against the live site: whose jobs they are (renamed firms, group boards, staffing firms), whether the list is real, and the best address to read. Then the rows get a local read with the collector.
+
+| | I/D Cologne and around it | Rest of Köln (so far) |
+|---|---|---|
+| Organisations listed | 470 (405 from the map, 65 from tenant lists and house numbers) | 1,600 IT-type and 7,045 office-type places from the map |
+| … already in attempt-1 | 33 | 71 (64 by the selection, 7 more found by the agents) |
+| … careers pages read | 79 researched by agents, all read with the collector | 1,259 IT-type and 2,448 office-type read so far |
+| … rows proposed and checked | 39 | 123 |
+| **Added to attempt-1** (source `map-18dec`) | **23** | **72** (4 of them group boards: adesso, NEXUS, Medialine, ISGUS) |
+| Held back or left out | 16 (big non-IT employers with no IT job now, whole worldwide boards, lists drawn by script) | 44 |
+
+What it found that the other searches missed: small Köln IT firms and system houses with their own job page and no job system (netzorange, Mahr EDV, DOM I.T., Trevedi), firms with a hosted board under another name (talentsconnect, Perbility, NX3), and larger IT employers whose Köln office is not their head office (q.beyond, Sopra Steria Germany, HRS, NTT DATA Business Solutions). The yield is low per address: most places on a map are shops, practices and one-person businesses, and most office tenants are not IT employers. A district gives about one new IT employer per 20 organisations, and the rest of the city about one per 40 places read.
+
+The lists are [`research/map_koeln_muelheim.csv`](research/map_koeln_muelheim.csv) (the district) and [`research/map_koeln.csv`](research/map_koeln.csv) (the checked Köln rows). One-person businesses, people's names and contact data are left out.
+
 ## How to rerun
 
 You need a local checkout of attempt-1 next to this repo, or `ATTEMPT1=/path/to/attempt-1`, with its dependencies installed (`pip install -e ../attempt-1`). The scripts reuse its code, so the checks match what the collector does.
@@ -191,8 +220,22 @@ python discovery/select_new.py research/accounts.csv --out new_targets.csv
 pytest -q
 ```
 
+Map search (needs `pip install osmium duckdb`; the box is south,west,north,east):
+
+```bash
+python discovery/osm_offices.py https://download.bbbike.org/osm/bbbike/Koeln/Koeln.osm.pbf --box 50.9640,7.0070,50.9725,7.0200 --place "Köln-Mülheim" --out offices.csv
+python discovery/overture_places.py --box 50.9640,7.0070,50.9725,7.0200 --place "Köln-Mülheim" --out places.csv
+python discovery/lei_addresses.py "Schanzenstraße" "Am Kabellager" "Peter-Huppertz-Straße" --city Köln --postcode 5106 --place "Köln-Mülheim" --out lei.csv
+python discovery/map_leads.py --osm offices.csv --overture places.csv --lei lei.csv --out leads.csv --candidates candidates.csv
+python discovery/check_sites.py candidates.csv checks.csv --quick --workers 12 --jobs jobs.jsonl     # resumable
+python discovery/select_sites.py checks.csv --jobs jobs.jsonl --candidates candidates.csv \
+    --source map-18dec --label "Map search 18dec" --out new_rows.csv --review review.csv
+```
+
+
 ## Not done yet
 
+- **The rest of Köln on the map.** The quick read of the city's office-type places stopped at 2,448 of 7,045 (and 1,259 of 1,600 IT-type places); `check_sites.py` continues where it stopped. Other cities' office districts (Düsseldorf Medienhafen, Frankfurt Europaviertel, Munich Werksviertel, Berlin Mediaspree) would work the same way.
 - **Most Ashby and Greenhouse boards.** Common Crawl lists about 4,388 Ashby and 7,065 Greenhouse accounts, mostly US companies. Their APIs sit on one host each, so at 2–4 s per request a full pass takes hours. So far only these were checked:
   - the startup-name guesses
   - the Greenhouse boards with German-language pages
