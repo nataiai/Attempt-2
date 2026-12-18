@@ -9,7 +9,9 @@ reads already. The leads that are left go to check_sites.py.
 
   python discovery/map_leads.py --osm offices.csv --overture places.csv --lei lei.csv --out leads.csv \
       --candidates candidates.csv
-  (each source is optional; --candidates writes the kept leads with a website that attempt-1 does not read)
+  (each source is optional; --candidates writes the kept leads with a website that attempt-1 does not read, one per
+   website; for a whole city add --interest it or --interest office: only the firms the map files as IT firms, or
+   those and the other offices and makers)
 """
 
 import argparse
@@ -18,8 +20,8 @@ from pathlib import Path
 
 from common import append_rows, norm_name, read_rows, reg_domain
 
-LEAD_FIELDS = ["place", "name", "address", "kind", "website", "sources", "also_named", "left_out", "known"]
-CANDIDATE_FIELDS = ["name", "website", "careers_url", "platform", "slug"]
+LEAD_FIELDS = ["place", "name", "address", "kind", "interest", "website", "sources", "also_named", "left_out", "known"]
+CANDIDATE_FIELDS = ["name", "website", "careers_url", "platform", "slug", "kind", "address", "place"]
 
 LEGAL_FORM = re.compile(r"\b(GmbH|gGmbH|mbH|AG|SE|KG|KGaA|UG|eG|e\.\s?V\.|Ltd\.?|Inc\.?|B\.V\.)(?=[\s,)]|$)", re.I)
 # A fund, a property or project company, a holding shell: registered at the address, but nobody works for it.
@@ -44,8 +46,25 @@ WALK_IN = {
     "arts_and_crafts_space", "arts_and_entertainment", "social_club", "community_center", "cultural_center",
     "youth_organization", "train_station", "rail_facility_or_service", "taxi_or_ride_share_service",
 }
+# A business directory, a social network or a site builder's shared address: not the firm's own website.
 NOT_A_WEBSITE = {"facebook.com", "instagram.com", "linkedin.com", "xing.com", "google.com", "youtube.com", "linktr.ee",
-                 "wixsite.com", "jimdofree.com", "wordpress.com", "business.site"}
+                 "wixsite.com", "jimdofree.com", "jimdo.com", "wordpress.com", "business.site", "gelbeseiten.de",
+                 "11880.com", "dasoertliche.de", "golocal.de", "yelp.de", "yelp.com", "cylex.de", "meinestadt.de",
+                 "placestars.com", "eatbu.com", "twitter.com", "x.com", "t.me", "tiktok.com"}
+# What the map files as an IT firm (Overture categories, OpenStreetMap office kinds) ...
+IT_KINDS = {"information_technology_company", "software_development", "it_consultant", "web_hosting_service",
+            "internet_service_provider", "telecommunications_company", "computer_hardware_company",
+            "b2b_science_and_technology_service", "biotechnology_company", "research_institute",
+            "medical_research_institute", "educational_research_institute", "game_publisher", "social_media_company",
+            "computer_wholesaler", "media_news_website", "it"}
+# ... and as another office or maker likely to employ IT people.
+OFFICE_KINDS = {"corporate_or_business_office", "engineering_service", "mechanical_engineer", "civil_engineer",
+                "structural_engineer", "publisher", "media_news_company", "broadcasting_media_production",
+                "telecommunications_service", "internet_marketing_service", "web_designer", "marketing_agency",
+                "media_agency", "b2b_marketing_consultant", "it_service_and_computer_repair",
+                "manufacturing_and_industrial_consultant", "company", "telecommunication", "research", "engineer"}
+OFFICE_GROUPS = {"manufacturer", "b2b_service", "supplier_or_distributor", "wholesaler", "technical_service",
+                 "b2b_office_and_professional_service", "b2b_transportation_and_storage_service"}
 
 
 def _street(address):
@@ -71,7 +90,7 @@ def _lead(row, source):
 
 def merge(osm=(), overture=(), lei=()):
     """One lead per organisation from the rows of the three sources."""
-    leads = {}
+    leads, by_site = {}, {}
     for source, rows in (("osm", osm), ("overture", overture), ("lei", lei)):
         for row in rows:
             new = _lead(row, source)
@@ -79,17 +98,19 @@ def merge(osm=(), overture=(), lei=()):
                 continue
             key = norm_name(new["name"]) or new["name"].lower()
             domain = reg_domain(new["website"]) if new["website"] else ""
-            old = leads.get(key)
-            if old is None and domain and domain not in NOT_A_WEBSITE:  # another name, same website on the same street
-                old = next((x for x in leads.values() if reg_domain(x["website"]) == domain and
-                            _street(x["address"]) == _street(new["address"])), None)
+            site = (domain, _street(new["address"])) if domain and domain not in NOT_A_WEBSITE else None
+            old = leads.get(key) or by_site.get(site)  # the same name, or another name with the website on the street
             if old is None:
                 leads[key] = new
+                if site:
+                    by_site[site] = new
                 continue
             if LEGAL_FORM.search(new["name"]) and not LEGAL_FORM.search(old["name"]):
                 old["name"] = new["name"]  # the name with the legal form is the firm's own
             for f in ("address", "kind", "website", "group"):
                 old[f] = old[f] or new[f]
+            if site:
+                by_site.setdefault(site, old)
             old["sources"] += [s for s in new["sources"] if s not in old["sources"]]
             old["names"] += [n for n in new["names"] if n not in old["names"]]
             old["closed"] = old["closed"] or new["closed"]
@@ -109,6 +130,13 @@ def left_out(lead):
     return ""
 
 
+def interest(lead):
+    """How likely the map's category makes IT jobs: "it" for an IT firm, "office" for another office or maker, ""."""
+    if lead["kind"] in IT_KINDS:
+        return "it"
+    return "office" if lead["kind"] in OFFICE_KINDS or lead["group"] in OFFICE_GROUPS else ""
+
+
 def known_in(lead, names, domains):
     """How attempt-1 knows a lead already: by "name", by "website", or ""."""
     if any(norm_name(n) in names for n in lead["names"]):
@@ -119,8 +147,9 @@ def known_in(lead, names, domains):
 
 def rows(leads, names=frozenset(), domains=frozenset()):
     """The leads as output rows, kept ones first, sorted by street and house number."""
-    out = [{"place": x["place"], "name": x["name"], "address": x["address"], "kind": x["kind"], "website": x["website"],
-            "sources": "+".join(x["sources"]), "also_named": "; ".join(n for n in x["names"] if n != x["name"]),
+    out = [{"place": x["place"], "name": x["name"], "address": x["address"], "kind": x["kind"], "interest": interest(x),
+            "website": x["website"], "sources": "+".join(x["sources"]),
+            "also_named": "; ".join(n for n in x["names"] if n != x["name"]),
             "left_out": left_out(x), "known": known_in(x, names, domains)} for x in leads]
     return sorted(out, key=lambda r: (bool(r["left_out"]), _street(r["address"]), _number(r["address"]), r["name"].lower()))
 
@@ -130,6 +159,22 @@ def _number(address):
     return int(m.group()) if m else 0
 
 
+def candidates(rows, wanted=""):
+    """The kept, unknown leads with a website of their own, one per website; `wanted` narrows them to "it" firms or
+    to "office" (IT firms and the other offices and makers)."""
+    levels = {"": ("it", "office", ""), "office": ("it", "office"), "it": ("it",)}[wanted]
+    out, seen = [], set()
+    for r in sorted(rows, key=lambda r: levels.index(r["interest"]) if r["interest"] in levels else 9):
+        domain = reg_domain(r["website"]) if r["website"] else ""
+        if r["left_out"] or r["known"] or r["interest"] not in levels or "." not in domain or domain in NOT_A_WEBSITE \
+                or domain in seen:
+            continue
+        seen.add(domain)
+        out.append({"name": r["name"], "website": r["website"], "kind": r["kind"], "address": r["address"],
+                    "place": r["place"]})
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--osm", default="", help="offices from osm_offices.py")
@@ -137,6 +182,8 @@ def main(argv=None):
     ap.add_argument("--lei", default="", help="entities from lei_addresses.py")
     ap.add_argument("--out", required=True, help="the leads are written here (an old file is replaced)")
     ap.add_argument("--candidates", default="", help="also write the kept, unknown leads with a website here")
+    ap.add_argument("--interest", default="", choices=["", "it", "office"],
+                    help="candidates only of this interest: it (IT firms) or office (those and other offices and makers)")
     args = ap.parse_args(argv)
     from select_new import covered  # needs attempt-1
 
@@ -150,9 +197,10 @@ def main(argv=None):
     print(f"{len(out)} organisations -> {args.out}: {len(kept)} kept ({len(kept) - len(new)} already in attempt-1), "
           f"{len(out) - len(kept)} left out")
     if args.candidates:
+        todo = candidates(out, args.interest)
         Path(args.candidates).unlink(missing_ok=True)
-        append_rows(args.candidates, [r for r in new if r["website"]], CANDIDATE_FIELDS)
-        print(f"{sum(bool(r['website']) for r in new)} candidates with a website -> {args.candidates}")
+        append_rows(args.candidates, todo, CANDIDATE_FIELDS)
+        print(f"{len(todo)} candidates with a website of their own -> {args.candidates}")
 
 
 if __name__ == "__main__":

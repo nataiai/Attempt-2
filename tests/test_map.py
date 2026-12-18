@@ -140,6 +140,7 @@ def test_a_quick_check_opens_no_ad_and_no_browser(monkeypatch):
 import lei_addresses  # noqa: E402
 import map_leads  # noqa: E402
 import overture_places  # noqa: E402
+import select_sites  # noqa: E402
 
 RELEASES = """<ListBucketResult><Prefix>release/</Prefix>
  <CommonPrefixes><Prefix>release/2026-11-18.0/</Prefix></CommonPrefixes>
@@ -320,3 +321,135 @@ def test_lead_rows_mark_what_attempt1_reads_and_put_kept_leads_first():
     assert [(r["name"], r["known"], bool(r["left_out"])) for r in rows] == [
         ("inovex GmbH", "name", False), ("Heute Show Studios", "website", False), ("Snipes SE", "", False),
         ("Café Paradies", "", True)]
+
+
+def test_interest_follows_the_map_category():
+    leads = map_leads.merge(osm=[osm_row("sysfive.com GmbH", "Am Kabellager", "11", kind="it")],
+                            overture=[overture_row("ithinx GmbH", "Am Kabellager 7", "b2b_service",
+                                                   category="software_development"),
+                                      overture_row("Drahtwerk Köln GmbH", "Schanzenstraße 40", "manufacturer",
+                                                   category="metal_fabricator"),
+                                      overture_row("Kanzlei Schmitz", "Schanzenstraße 30", "attorney_or_law_firm")])
+    assert [map_leads.interest(x) for x in leads] == ["it", "it", "office", ""]
+
+
+def test_candidates_are_one_per_website_and_can_be_narrowed_to_it_firms():
+    leads = map_leads.merge(overture=[
+        overture_row("Acme Software GmbH", "Domstraße 1", "b2b_service", "https://acme.example/", category="software_development"),
+        overture_row("Acme Akademie", "Ringstraße 9", "specialty_school", "https://www.acme.example/akademie"),
+        overture_row("Blech GmbH", "Hafenstraße 2", "manufacturer", "https://blech.example/"),
+        overture_row("Kanzlei Schmitz", "Domstraße 3", "attorney_or_law_firm", "https://schmitz.example/"),
+        overture_row("Nur im Branchenbuch GmbH", "Domstraße 5", "b2b_service", "https://www.gelbeseiten.de/gsbiz/1",
+                     category="software_development"),
+        overture_row("Bekannt AG", "Domstraße 7", "b2b_service", "https://bekannt.example/", category="software_development"),
+        overture_row("Ohne Seite GmbH", "Domstraße 9", "b2b_service", category="software_development")])
+    rows = map_leads.rows(leads, domains={"bekannt.example"})
+    assert [c["name"] for c in map_leads.candidates(rows)] == ["Acme Software GmbH", "Blech GmbH", "Kanzlei Schmitz"]
+    assert [c["name"] for c in map_leads.candidates(rows, "office")] == ["Acme Software GmbH", "Blech GmbH"]
+    it = map_leads.candidates(rows, "it")
+    assert [(c["name"], c["kind"], c["address"]) for c in it] == [("Acme Software GmbH", "software_development", "Domstraße 1")]
+
+
+# ---- from the sites read to rows for attempt-1 ---------------------------------------------------------
+
+def check_row(name, method="job links on page", list_url="https://acme.example/karriere", website="https://acme.example/",
+              status="OK", platform="", slug="", listed=3):
+    return {"name": name, "careers_url": "", "website": website, "status": status, "method": method,
+            "list_url": list_url, "found_platform": platform, "found_slug": slug, "jobs_listed": listed}
+
+
+def listed_jobs(*titles):
+    return [{"name": "x", "title": t, "kind": "it"} for t in titles]
+
+
+NOTHING_KNOWN = (set(), set(), set())
+
+
+@pytest.mark.parametrize("title,ad", [
+    ("Fullstack Java Developer (m/f/d)", True), ("Senior Konzeption (m|w|d), hybrid", True),
+    ("Python entwickler m w d", True), ("Data Platform Engineer (all genders)", True),
+    ("Paid Social Manager (alle Geschlechter)", True), ("Softwareentwickler (gn)", True),
+    ("Enterprise Architecture", False), ("Developer Forum", False), ("Data Engineering & Analyse", False),
+    ("Wie wir Kund:innen begeistern", False),
+])
+def test_titles_written_like_job_ads(title, ad):
+    assert bool(select_sites.AD_TITLE.search(title)) is ad
+
+
+@pytest.mark.parametrize("title,it", [
+    ("Fullstack C# Developer (m/f/d)", True), ("Data Platform Engineer (all genders)", True),
+    ("Service Mitarbeiter (m/w/d)", False),  # only the ad could tell, and a first look opens none
+    ("Ladendetektive (m/w/d) in Siegen und Umgebung", False),
+    ("Senior Systemadministrator / IT-Architekt (m/w/d)", False),  # IT, but a kind the owner lists apart
+])
+def test_only_sure_it_titles_count(title, it):
+    assert select_sites.sure_it(title) is it
+
+
+@pytest.mark.parametrize("check,jobs,kind,verdict,reason", [
+    (check_row("Acme", status="NO JOBS FOUND"), [], "", "no", "no jobs found"),
+    (check_row("Acme", method="ATS feed (personio)", platform="personio", slug="acme.de"),
+     listed_jobs("Backend Developer (m/w/d)"), "", "add", "real job list (feed)"),
+    (check_row("Acme", method="JSON-LD on page"), listed_jobs("Go Developer"), "", "add",
+     "real job list (structured data)"),
+    (check_row("Acme"), listed_jobs("Frontend Developer (m/w/d)", "Koch (m/w/d)", "Über uns"), "", "add",
+     "real job list (ad titles)"),
+    (check_row("Acme"), listed_jobs("Software Engineering", "Developer Forum"), "", "review",
+     "links found, but the titles do not look like job ads"),  # menu entries of a software firm
+    (check_row("Acme"), listed_jobs("Koch (m/w/d)", "Software Engineering"), "", "no",
+     "real job list (ad titles), no IT job in scope now"),  # the IT title is a menu entry, not an ad
+    (check_row("Acme"), listed_jobs("Koch (m/w/d)"), "software_development", "add", "real job list (ad titles), IT firm"),
+    (check_row("Acme"), listed_jobs("Java Developer (m/w/d)"), "employment_agency", "review",
+     "public body, school, care or staffing firm by its name or the map's category"),
+    (check_row("Stadtwerke Musterstadt"), listed_jobs("Java Developer (m/w/d)"), "", "review",
+     "public body, school, care or staffing firm by its name or the map's category"),
+])
+def test_what_is_added_from_a_site_read(check, jobs, kind, verdict, reason):
+    assert select_sites.judge(check, jobs, NOTHING_KNOWN, kind) == (verdict, reason)
+
+
+def test_an_employer_attempt1_reads_already_is_known():
+    feed = check_row("Acme", method="ATS feed (personio)", platform="personio", slug="acme.com")
+    jobs = listed_jobs("Backend Developer (m/w/d)")
+    assert select_sites.judge(feed, jobs, ({("personio", "acme")}, set(), set())) == \
+        ("known", "attempt-1 reads it already (same account)")
+    assert select_sites.judge(check_row("Acme"), jobs, (set(), {"acme.example"}, set()))[0] == "known"
+    assert select_sites.judge(check_row("Acme GmbH"), jobs, (set(), set(), {"acme"}))[1].endswith("(same name)")
+    # a job system's host is no employer's own website: another firm on it is no match
+    on_hrworks = check_row("Acme", list_url="https://jobapplication.hrworks.de/de?companyId=abc", website="https://acme.example/")
+    assert select_sites.judge(on_hrworks, jobs, (set(), {"hrworks.de"}, set()))[0] == "add"
+
+
+def test_rows_for_attempt1_from_the_sites_read():
+    checks = [check_row("Acme Software Gmbh", method="ATS feed (personio)", platform="personio", slug="acme.de",
+                        list_url="https://acme.example/karriere"),
+              check_row("Acme Akademie", method="ATS feed (personio)", platform="personio", slug="acme.de",
+                        website="https://akademie.example/", list_url="https://akademie.example/jobs"),
+              check_row("Blech GmbH", method="sitemap", list_url="https://blech.example", website="https://blech.example/kontakt"),
+              check_row("Suche AG", method="site search", list_url="https://suche.example/?s={kw}", website="https://suche.example/"),
+              check_row("Leer GmbH", status="NO JOBS FOUND", website="https://leer.example/")]
+    jobs = {"Acme Software Gmbh": listed_jobs("Backend Developer (m/w/d)", "Data Engineer (m/w/d)"),
+            "Acme Akademie": listed_jobs("Backend Developer (m/w/d)"),
+            "Blech GmbH": listed_jobs("Sps programmierer m w d", "Schlosser m w d"),
+            "Suche AG": listed_jobs("Java Developer (m/w/d)")}
+    leads = {"Acme Software Gmbh": {"kind": "software_development", "address": "Domstraße 1", "place": "Köln"}}
+    rows, review, stats = select_sites.select(checks, jobs, leads, NOTHING_KNOWN, {"blech-gmbh"}, "map-18dec",
+                                              "Map search 18dec")
+    assert [(r["site_id"], r["name"], r["careers_url"], r["platform"], r["slug"]) for r in rows] == [
+        ("acme-software-gmbh", "Acme Software GmbH", "https://acme.example/karriere", "personio", "acme.de"),
+        ("blech-gmbh-2", "Blech GmbH", "https://blech.example", "", ""),  # the id is taken in attempt-1
+        ("suche-ag", "Suche AG", "https://suche.example/", "", "")]  # a search address is no place to start
+    assert rows[0]["company_ids"] == "map:acme-software-gmbh" and rows[0]["source"] == "map-18dec"
+    assert rows[0]["notes"] == "Map search 18dec: software development, Domstraße 1, Köln; 2 IT jobs listed"
+    assert [(r["name"], r["verdict"]) for r in review] == [
+        ("Acme Software Gmbh", "add"), ("Acme Akademie", "no"), ("Blech GmbH", "add"), ("Suche AG", "add"),
+        ("Leer GmbH", "no")]
+    assert review[1]["reason"] == "same job list as another site of this run"
+    assert stats["add"] == 3
+
+
+def test_tidy_name_puts_the_legal_form_right():
+    assert select_sites.tidy_name("Glasfaserplus Gmbh") == "Glasfaserplus GmbH"
+    assert select_sites.tidy_name("Humance Ag") == "Humance AG"
+    assert select_sites.tidy_name("Serie A Gmbh (serie-a.example)") == "Serie A GmbH"
+    assert select_sites.tidy_name("eg solutions") == "eg solutions"
