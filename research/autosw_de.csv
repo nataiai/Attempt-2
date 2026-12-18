@@ -1,0 +1,107 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+McLaren Automotive,Woking,GB,sports car maker with vehicle software and electronics,mclaren.com,https://mclarencareers.mclaren.com/,own,,68,28,0,28,added,uk_nl
+tracetronic GmbH,Dresden,DE,automotive test automation software (ecu.test),tracetronic.com,https://tracetronic.de/jobs/stellenangebote,own,tracetronic.de,12,6,6,2,added,gaps
+Gordon Murray Automotive,Dunsfold,GB,sports car maker with vehicle electronics and software,gordonmurrayautomotive.com,https://www.gordonmurrayautomotive.com/careers,unknown,,3,3,0,3,added,uk_nl
+Bentley Motors,Crewe,GB,luxury carmaker with vehicle software and electronics,bentleymotors.com,https://careers.bentleymotors.com/,successfactors,Bentley,2,2,0,2,added,uk_nl
+Dynisma,Bristol,GB,driving simulators and motion software for carmakers,dynisma.com,https://www.dynisma.com/careers,own,,3,2,0,0,added,gaps
+MicroNova AG,Vierkirchen,DE,automotive HiL test systems and IT services,micronova.de,https://micronova.de,unknown,,10,2,0,1,added,gaps
+Torc Europe GmbH,Stuttgart,DE,autonomous truck driving software,torc.ai,https://job-boards.greenhouse.io/torcrobotics,greenhouse,torcrobotics,33,2,0,2,added,gaps
+Lightyear,Helmond,NL,solar electric car maker with vehicle software,lightyear.one,https://careers.lightyear.one/,own,careers.lightyear.one,3,1,1,1,added,uk_nl
+Panasonic Automotive Systems Europe GmbH,Langen (Hessen),DE,infotainment and cockpit engineering,automotive.panasonic.com,https://eu.automotive.panasonic.com/career,own,eu.automotive.panasonic.com,0,0,0,0,added,gaps
+Rolls-Royce Motor Cars,Goodwood,GB,luxury carmaker with vehicle software and electronics,rolls-roycemotorcars.com,https://www.rolls-roycemotorcars.com/careers,other,Goodwood,0,0,0,0,added,uk_nl
+Thatcham Research,Milton Keynes,GB,vehicle safety and ADAS testing and assessment,thatcham.org,https://www.thatcham.org/about/careers/,own,,0,0,0,0,added,uk_nl
+XPENG Munich R&D centre,Munich,DE,"European R&D centre of a Chinese EV maker (ADAS, infotainment, vehicle integration)",xpeng.com,https://job-boards.greenhouse.io/xpengmotors,greenhouse,xpengmotors,14,0,0,0,added,gaps
+AB Dynamics,Bradford-on-Avon,GB,"vehicle test systems, driving simulators and simulation software",abdynamics.com,https://www.abdynamics.com/careers/vacancies/,own,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Apex.AI,Munich,DE,safety-certified middleware and SDK for software-defined vehicles,apex.ai,,,,,,,,already in attempt-1,gaps
+Applied Intuition GmbH,Munich,DE,Simulation and vehicle software tooling,appliedintuition.com,,,,,,,,already in attempt-1,auto_de
+Aptiv Germany,Wuppertal,DE,"Vehicle architecture, electrics and software",aptiv.com,https://www.aptiv.com/en/careers,other,aptivcareers,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",auto_de
+ASAP Gruppe (ASAP Holding GmbH),Gaimersheim,DE,"automotive E/E, software, test and validation engineering services",asap.de,https://www.asap.de/karriere,unknown,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Aston Martin Lagonda,Gaydon,GB,luxury car maker with vehicle electronics and software,astonmartin.com,https://www.astonmartin.com/en/careers,,,,,,,blocked,uk_nl
+Audi AG,Ingolstadt,DE,carmaker with software and digital teams,audi.com,https://careers.audi.com/,own,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Aumovio SE,Frankfurt am Main,DE,"ADAS, vehicle software and electronics",aumovio.com,https://www.aumovio.com/en/career/job-openings.html,other,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",auto_de
+AVL Deutschland GmbH,Stuttgart,DE,Powertrain and vehicle test and simulation software,avl.com,,,,,,,,already in attempt-1,auto_de
+b-plus GmbH,Deggendorf,DE,ADAS data logging and automated-driving development,b-plus.com,https://b-plus.de/,,,,,,,already in attempt-1,gaps
+Bertrandt AG,Ehningen,DE,Engineering services incl. automotive software,bertrandt.com,,,,,,,,already in attempt-1,auto_de
+BMW Car IT GmbH,Munich,DE,Software and IT for BMW vehicles and connected services,bmwgroup.com,https://www.bmwgroup.jobs/de,successfactors,bmwag,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",auto_de
+BTC Embedded Systems AG,Oldenburg,DE,test and verification software for safety-critical automotive embedded software,btc-embedded.com,https://btc-embedded-systems-ag.jobs.personio.de/,personio,btc-embedded-systems-ag.de,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+CACS Copernicus Autonomous Control Systems GmbH,Ludwigsfelde,DE,automated valet parking and infrastructure-guided driving software,kopernikusauto.com,https://kopernikusauto.com/,,,,,,,already in attempt-1,gaps
+Cariad SE,Ingolstadt,DE,Vehicle software and E/E architecture for the Volkswagen Group,cariad.technology,,,,,,,,already in attempt-1,auto_de
+Cerence GmbH,Aachen,DE,in-car voice assistant and conversational AI software,cerence.com,https://cerence.com/careers,unknown,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Claytex,Rugby,GB,vehicle simulation software (VRXPERIENCE),claytex.com,,none,,,,,,no careers page,uk_nl
+Cognizant Mobility GmbH,Munich,DE,"automotive E/E, car IT, embedded software and testing",cognizant-mobility.com,https://career.cognizant-mobility.com/en,own,jobs.cognizant-mobility.com,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Cosworth,Northampton,GB,engine and vehicle electronics and control software,cosworth.com,,,,,,,,already in attempt-1,uk_nl
+DAF Trucks,Eindhoven,NL,truck maker with vehicle software and electronics,daftrucks.com,https://www.daf.com/nl-nl/werken-bij-daf/vacatures,own,daf.com,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",uk_nl
+Daimler Truck AG,Leinfelden-Echterdingen,DE,Commercial vehicle software and digital units,daimlertruck.com,https://www.daimlertruck.com/karriere,other,CX_1001,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",auto_de
+Driveblocks GmbH,Karlsruhe,DE,Autonomous driving software stack,driveblocks.com,,,,,,,,already in attempt-1,auto_de
+dSPACE GmbH,Paderborn,DE,Hardware-in-the-loop simulation and ECU development tools,dspace.com,,,,,,,,already in attempt-1,auto_de
+e.solutions GmbH,Ingolstadt,DE,infotainment and cockpit software,esolutions.de,,,,,,,,already in attempt-1,gaps
+EDAG Engineering GmbH,Fulda,DE,Engineering services incl. vehicle software,edag.com,,,,,,,,already in attempt-1,auto_de
+Elektrobit Automotive GmbH,Erlangen,DE,"Embedded software, middleware and tools for vehicles",elektrobit.com,https://www.elektrobit.com/careers/,other,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",auto_de
+Elli (Volkswagen Group Charging GmbH),Berlin,DE,EV charging and energy software,elli.eco,https://jobs.volkswagen-group.com/Elli/?locale=en_US,other,Elli,,,,,"held back: reads the Volkswagen group board (mostly other brands), not Elli's own list",gaps
+ETAS GmbH,Stuttgart,DE,Embedded software and tools for automotive ECUs,etas.com,https://www.etas.com/en/about-etas/careers-at-etas/careers/overview/,,,,,,,no careers page,auto_de
+Fernride GmbH,Berlin,DE,Teleoperation software for trucks and vehicles,fernride.com,,,,,,,,already in attempt-1,auto_de
+FEV Group GmbH,Aachen,DE,"Powertrain engineering, software and test automation",fev.com,,,,,,,,already in attempt-1,auto_de
+Ford of Britain (Dunton technical centre),Basildon,GB,carmaker engineering and vehicle software,ford.co.uk,,,,,,,,already in attempt-1,uk_nl
+Ford-Werke GmbH,Cologne,DE,Vehicle engineering incl. software and electrics for Ford Europe,ford.de,https://www.careers.ford.com/en/home.html,other,,,,,,"held back: reads the Ford board, already read by row ford-motor-company-uk",auto_de
+Garmin Würzburg GmbH,Würzburg,DE,R&D centre incl. automotive OEM infotainment and navigation software,garmin.com,https://www.garmin.com/de-de/careers/,unknown,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Harman Becker Automotive Systems GmbH,Karlsbad,DE,Infotainment and connected-car software,harman.com,,,,,,,,site down,auto_de
+Hella GmbH & Co. KGaA,Lippstadt,DE,"Lighting, sensors and vehicle electronics with software",hella.com,,,,,,,,already in attempt-1,auto_de
+Hella Gutmann Solutions GmbH,Mössingen,DE,Automotive diagnostics and workshop software,hella-gutmann.com,https://www.hella-gutmann.com/de/karriere/stellenangebote,,,,,,,no careers page,auto_de
+HERE Technologies GmbH,Berlin,DE,"Maps, location and automotive mapping software",here.com,,none,,,,,,no careers page,auto_de
+High Mobility GmbH,Berlin,DE,connected-car data API and marketplace,high-mobility.com,https://careers.high-mobility.com/jobs,teamtailor,careers.high-mobility.com,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+holoride GmbH,Munich,DE,In-car entertainment software and XR,holoride.com,https://holoride.jobs.personio.de/,personio,holoride.de,,,,,blocked,auto_de
+Honda Research Institute Europe GmbH,Offenbach am Main,DE,AI and driver-assistance research for Honda,honda-ri.de,https://www.honda-ri.de/,none,,,,,,no careers page,gaps
+HORIBA MIRA,Nuneaton,GB,"automotive test, simulation and validation software",horiba-mira.com,https://careers.horiba-mira.com/,own,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",uk_nl
+Hubject GmbH,Berlin,DE,EV charging roaming and connected-vehicle platform,hubject.com,,,,,,,,already in attempt-1,auto_de
+Hyundai Motor Europe Technical Center GmbH,Rüsselsheim,DE,European R&D centre incl. vehicle software,hyundai.com,,,,,,,,no careers page,auto_de
+IAV GmbH,Berlin,DE,"Engineering services, software and testing for vehicles",iav.com,,,,,,,,already in attempt-1,auto_de
+in-tech GmbH,Garching bei München,DE,automotive electronics and software engineering services,in-tech.com,https://www.in-tech.com/,own,in-tech.com,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+IPG Automotive GmbH,Karlsruhe,DE,Vehicle dynamics simulation and driver-assistance test software,ipg-automotive.com,,,,,,,,already in attempt-1,auto_de
+ITK Engineering GmbH,Rülzheim,DE,embedded and automotive software engineering services,itk-engineering.de,https://www.itk-engineering.de/karriere/,own,itk-engineering.de,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Jaguar Land Rover,"Whitley, Coventry",GB,carmaker vehicle software and electrical engineering,jaguarlandrover.com,,,,,,,,already in attempt-1,uk_nl
+JOYNEXT GmbH,Dresden,DE,"connected infotainment, telematics and gateway systems",joynext.com,,,,,,,,already in attempt-1,gaps
+Kostal Automobil Elektrik GmbH & Co. KG,Lüdenscheid,DE,Automotive electronics and software,kostal.com,,,,,,,,already in attempt-1,auto_de
+KPIT Technologies GmbH,Munich,DE,"automotive software engineering (SDV, ADAS, AUTOSAR, electrification)",kpit.com,https://www.kpit.com/careers,unknown,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Lotus Cars,Hethel,GB,sports-car maker with electronics and software teams,lotuscars.com,https://careers.lotuscars.com/,,,,,,,already in attempt-1,gaps
+Magna Electronics (Germany),Sailauf,DE,ADAS camera and embedded software development,magna.com,https://wd3.myworkdaysite.com/en-US/recruiting/magna/Magna,workday,magna/wd3/Magna,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+MAN Truck & Bus SE,Munich,DE,truck and bus maker with software and digital teams,man.eu,https://man.eu/,,,,,,,already in attempt-1,gaps
+MBition GmbH,Berlin,DE,In-car software and operating systems for Mercedes-Benz,mbition.io,,,,,,,,already in attempt-1,auto_de
+Mercedes-Benz Tech Innovation GmbH,Ulm,DE,Software and technology innovation unit,mercedes-benz.com,https://jobs.mercedes-benz.com,other,,,,,,"held back: reads the Mercedes-Benz board, already read by row mercedes-benz",auto_de
+Mercedes-Benz.io GmbH,Berlin,DE,"Digital services, apps and cloud platforms for Mercedes-Benz",mercedes-benz.io,,,,,,,,already in attempt-1,auto_de
+MHP Management- und IT-Beratung GmbH,Ludwigsburg,DE,automotive IT and digital consultancy,mhp.com,https://mhp.com/de/karriere,own,jobs.mhp.com,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Mobileye Germany,Munich,DE,ADAS and autonomous driving software,mobileye.com,,,,,,,,already in attempt-1,auto_de
+MOIA GmbH,Hamburg,DE,Autonomous ride-pooling and driving software,moia.io,,,,,,,,already in attempt-1,auto_de
+MOTOR Ai GmbH,Berlin,DE,Level 4 autonomous driving software startup,motor-ai.com,https://motor-ai.com/,,,,,,,already in attempt-1,gaps
+NavInfo Europe,Eindhoven,NL,automotive map compilation and ADAS data,navinfo.eu,https://navinfo.eu/,none,,,,,,blocked,gaps
+Neusoft Technology Solutions GmbH,Hamburg,DE,automotive navigation software (One Core),neusoft.com,,unknown,,,,,,no careers page,gaps
+Nissan Technical Centre Europe,Cranfield,GB,carmaker European R&D and engineering centre,nissan.co.uk,,,,,,,,already in attempt-1,uk_nl
+Opel Automobile GmbH,Rüsselsheim am Main,DE,"Stellantis engineering centre (ADAS, STLA Brain software, virtual development)",opel.de,https://www.opel.de/,none,,,,,,blocked,gaps
+OpenSynergy GmbH,Berlin,DE,automotive Bluetooth software stacks,opensynergy.com,,,,,,,,already in attempt-1,gaps
+Oxa (formerly Oxbotica),Oxford,GB,autonomous vehicle software for fleets and shuttles,oxa.tech,https://oxa.tech/careers/,own,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",uk_nl
+Peregrine Technologies,Berlin,DE,AI perception software for vehicle and fleet cameras,peregrine.ai,https://peregrine.ai/,none,,,,,,no careers page,gaps
+Porsche Digital GmbH,Ludwigsburg,DE,Digital products and software for Porsche,porsche.com,,,,,,,,already in attempt-1,auto_de
+Porsche Engineering Group GmbH,Weissach,DE,Engineering services incl. vehicle software and E/E,porsche-engineering.com,,,,,,,,site down,auto_de
+Prodrive,Banbury,GB,"motorsport and automotive engineering, electronics and software",prodrive.com,,,,,,,,already in attempt-1,uk_nl
+QNX Software Systems GmbH,Ottobrunn,DE,Real-time operating systems for vehicles,qnx.com,https://bb.wd3.myworkdayjobs.com/QNX,workday,bb/wd3/QNX,,,,,blocked,auto_de
+Qorix GmbH,Munich,DE,AUTOSAR and SDV middleware,qorix.ai,,unknown,,,,,,no careers page,gaps
+rFpro,Bedford,GB,driving simulation software for ADAS and AV testing,rfpro.com,https://rfpro.com/careers/,own,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",uk_nl
+Ricardo,Shoreham-by-Sea,GB,engineering consultancy for vehicle software and powertrain,ricardo.com,https://careers.ricardo.com/vacancies,own,,,,,,blocked,uk_nl
+Robert Bosch GmbH (Mobility software),Gerlingen,DE,"Mobility software, ADAS and vehicle computers",bosch.com,https://www.bosch.com/careers/,,,,,,,blocked,auto_de
+Schaeffler AG,Herzogenaurach,DE,Mechatronics and digital/software units for mobility,schaeffler.com,https://www.schaeffler.com/en/careers/,other,,400,53,,,added,auto_de
+Siemens Digital Industries Software (Simcenter PreScan),Helmond,NL,ADAS and AV simulation software,siemens.com,,,,,,,,already in attempt-1,uk_nl
+Softing Automotive Electronics GmbH,Haar,DE,Automotive network and diagnostic tools,softing.com,,,,,,,,already in attempt-1,auto_de
+Tata Technologies UK,Coventry,GB,engineering services for automotive software and digital engineering,tatatechnologies.com,https://tatatechnologies.com/careers,unknown,,,,,,blocked,uk_nl
+Technica Engineering GmbH,Munich,DE,"automotive Ethernet tools, E/E prototyping and validation",technica-engineering.de,,,,,,,,already in attempt-1,gaps
+Tesla Germany (Grünheide),Grünheide,DE,EV manufacturing with software engineering teams near Berlin,tesla.com,,,,,,,,blocked,auto_de
+TomTom Development Germany GmbH,Berlin,DE,Automotive maps and navigation software,tomtom.com,,,,,,,,already in attempt-1,auto_de
+Traton SE,Munich,DE,Commercial vehicle group with software and digital units,traton.com,,,,,,,,already in attempt-1,auto_de
+TWT GmbH Science & Innovation,Gilching,DE,Simulation and test software for automotive and aerospace,twt-gmbh.de,https://www.twt-gmbh.de/karriere.html,own,,,,,,site down,auto_de
+Valeo Schalter und Sensoren GmbH,Bietigheim-Bissingen,DE,ADAS sensors and perception software,valeo.com,https://valeo.wd3.myworkdayjobs.com/en-EN/valeo_jobs,workday,valeo/wd3/valeo_jobs,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",auto_de
+Valtech Mobility GmbH,Munich,DE,connected-car cloud and backend software,valtech-mobility.de,https://job-boards.eu.greenhouse.io/valtechmobility,greenhouse,valtechmobility,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Vay Technology GmbH,Berlin,DE,Remote driving and teledriving platform,vay.io,,,,,,,,already in attempt-1,auto_de
+Vector Informatik GmbH,Stuttgart,DE,"Automotive embedded software, testing and development tools",vector.com,https://jobs.vector.com/de/,other,,,,,,blocked,auto_de
+Visteon Electronics Germany GmbH,Karlsruhe,DE,cockpit electronics and software technical centre,visteon.com,https://www.visteon.com/careers,unknown,,,,,,"held back: reads staff-story, product, job-area or news pages, not jobs",gaps
+Volkswagen AG,Wolfsburg,DE,carmaker with group IT and vehicle software teams,volkswagen-group.com,https://jobs.volkswagen-group.com/,other,,,,,,already in attempt-1,gaps
+Waymo (London site),London,GB,autonomous driving software; London engineering site and Oxford hub,waymo.com,https://careers.withwaymo.com/,,,,,,,already in attempt-1,gaps
+Wayve,London,GB,AI self-driving software licensed to carmakers,wayve.ai,,,,,,,,already in attempt-1,uk_nl
+ZF Friedrichshafen AG,Friedrichshafen,DE,"Chassis, driveline and ADAS software and electronics",zf.com,,,,,,,,already in attempt-1,auto_de
