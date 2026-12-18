@@ -100,6 +100,7 @@ Gaps in attempt-1 that this check found:
 | [`research/consult_de.csv`](research/consult_de.csv) | 326 IT consultancies, banks' and insurers' tech hubs, asset managers, exchanges and trading firms (202 in Germany, 86 UK, 38 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/public_de.csv`](research/public_de.csv) | 381 public-sector IT employers and utilities: federal and state IT service providers, government digital services, grid operators, utilities, public transport and broadcasters (222 in Germany, 103 UK, 56 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/mfg_de.csv`](research/mfg_de.csv) | 466 manufacturers, automotive suppliers and logistics companies with their own IT and digital teams (335 in Germany, 80 UK, 51 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
+| [`research/martech_de.csv`](research/martech_de.csv) | 161 marketing-tech, adtech, customer-data and analytics software companies (97 in Germany, 51 UK, 13 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/cc_accounts.json`](research/cc_accounts.json) | The job-board accounts found in Common Crawl, per job system. |
 | [`discovery/`](discovery) | The scripts that produced the files. See [How to rerun](#how-to-rerun). |
 
