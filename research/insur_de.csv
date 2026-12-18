@@ -1,0 +1,180 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+RSA Insurance,London,GB,commercial and personal insurer,rsainsurance.co.uk,https://careers.intactinsurance.co.uk/home,own,,26,18,0,18,added,gaps
+Athora Netherlands,The Hague,NL,"Life insurer, NL business",athora.com,https://athora.recruitee.com/,recruitee,athora,32,16,0,1,added,uk_nl
+ARAG,Duesseldorf,DE,legal expenses insurer with in-house IT,arag.de,https://www.arag-karriere.de/,own,arag-karriere.de,47,15,15,2,added,gaps
+Acturis,London,GB,"software for brokers, insurers and MGAs",acturis.com,https://careers.acturis.com/,recruitee,unconfirmed (careers.acturis.com is Recruitee-powered),17,12,0,12,added,gaps
+LVM IT,Muenster,DE,insurer IT unit: IT of LVM group,lvm.de,https://karriere.lvm.de,own,lvm,273,12,12,0,added,ins_de
+DAS Rechtsbijstand,Amsterdam,NL,legal expenses insurer,das.nl,https://www.das.nl/over-ons/werken-bij-das/vacatures,own,,21,9,0,0,added,gaps
+Hannover Re,Hannover,DE,reinsurer with IT and data teams,hannover-re.com,https://www.hannover-re.com/en/career/,own,,30,8,4,4,added,gaps
+Keylane,Amsterdam,NL,Core software for insurers and pension providers,keylane.com,https://careers.keylane.com/,own,,9,7,0,4,added,uk_nl
+Phoenics.IT (BG Phoenics),Hannover,DE,IT provider for the statutory accident insurers (Berufsgenossenschaften),bg-phoenics.de,https://jobs.bg-phoenics.de/,successfactors,bgphoenicsP2,10,7,7,0,added,gaps
+WERTGARANTIE Group,Hannover,DE,device and bike insurer with in-house software development,wertgarantie.de,https://wertgarantie-group.com/karriere/,own,,21,7,7,0,added,gaps
+Admiral Group,Cardiff,GB,Motor and home insurer with in-house tech,admiral.com,https://www.admiraljobs.co.uk/Jobs,other,admiraljobs.co.uk,9,6,0,6,added,uk_nl
+Tech11,Germany (city not confirmed),DE,"insurance software: insurance platform for property, health and liability insurers (API and microservices)",tech11.com,https://tech11.jobs.personio.de/,personio,tech11.de,8,6,5,0,added,ins_de
+Ardonagh Group,London,GB,Insurance broker and platform group,ardonagh.com,https://careers.ardonagh.com/,own,,26,5,0,5,added,uk_nl
+Smart InsurTech,Berlin,DE,insurance platform SMART INSUR for brokers and insurers,smartinsurtech.de,https://karriere.hypoport.de/jobs/?firmID=17,other,karriere.hypoport.de,8,5,0,0,added,gaps
+DAK-Gesundheit,Hamburg,DE,statutory health insurer with in-house IT,dak.de,https://www.dak.de/karriere_62872,own,,8,4,4,0,added,gaps
+HDI Systeme AG,Hannover,DE,insurer IT unit: IT service provider for the HDI group (Talanx),hdi.de,https://careers.hdi.group/en/your_career_opportunities/job_board,own,,10,4,4,0,added,ins_de
+KKH Kaufmaennische Krankenkasse,Hannover,DE,statutory health insurer with in-house IT,kkh.de,https://www.kkh.de/karriere,own,,11,4,4,0,added,gaps
+Simplesurance,Berlin,DE,insurtech: embedded insurance for e-commerce and device/product protection,simplesurance.de,https://job-boards.greenhouse.io/simplesurance,greenhouse,simplesurance,6,4,2,4,added,ins_de
+Baobab Risk Solutions,Berlin,DE,cyber insurance MGA with own tech,baobab.io,https://baobabinsurancegmbh.recruitee.com/,recruitee,baobabinsurancegmbh,5,3,2,1,added,gaps
+ControlExpert,Leinfelden-Echterdingen,DE,insurtech: claims-software and automotive damage assessment platform for insurers,controlexpert.com,https://www.controlexpert.com/de-en/career,softgarden,controlexpert,7,3,3,2,added,ins_de
+MORGEN & MORGEN,Hofheim am Taunus,DE,insurance analytics and comparison software for brokers and insurers,morgenundmorgen.com,https://karriere.morgenundmorgen.com/,other,karriere.morgenundmorgen.com,4,3,0,0,added,gaps
+CarGarantie,Freiburg im Breisgau,DE,car warranty and repair-cost insurer,cargarantie.com,https://www.cargarantie.com/karriere/stellenangebote.html,other,cargarantie-portal,6,2,2,2,added,gaps
+Menzis,Arnhem,NL,Health insurer,menzis.nl,https://www.cooperatiemenzis.nl/werkenbij,own,,2,2,0,0,added,uk_nl
+NFU Mutual,Stratford-upon-Avon,GB,mutual insurer with large in-house IT,nfumutual.co.uk,https://careers.nfumutual.co.uk/,own,careers.nfumutual.co.uk,10,2,0,2,added,gaps
+Zorg en Zekerheid,'s-Hertogenbosch,NL,Health insurer,zorgenzekerheid.nl,https://zorgenzekerheid.recruitee.com/,recruitee,zorgenzekerheid,5,2,0,0,added,uk_nl
+CDL,Stockport,GB,insurance retail software,cdl.co.uk,https://www.cdl.co.uk/careers/vacancies.html,pinpoint,cdlsoftware,1,1,0,1,added,gaps
+DEMV Systems,Hamburg,DE,broker management software,demv-systems.de,https://jobs.demv-systems.de,recruitee,demvsystems,5,1,1,0,added,gaps
+IDEAL Versicherung,Berlin,DE,life insurer with in-house IT and digital teams,ideal-versicherung.de,https://www.ideal-versicherung.de/Unternehmen/Karriere/Stellenangebote,own,,4,1,0,0,added,gaps
+Applied Systems UK,London,GB,Agency and broker management software,appliedsystems.com,https://www1.appliedsystems.com/en-uk/about-us/jobs/,icims,uk-appliedsystems,1,0,0,0,added,uk_nl
+Ascot Group,London,GB,Specialty insurer and Lloyd's syndicate,ascotgroup.com,https://www.ascotgroup.com/careers/,own,,0,0,0,0,added,uk_nl
+Aviva,London,GB,"Composite insurer, digital and tech units",aviva.com,https://www.aviva.com/careers/job-search/,own,,0,0,0,0,added,uk_nl
+Concirrus,London,GB,Data and pricing analytics for commercial insurance,concirrus.com,https://www.concirrus.com/careers,own,,0,0,0,0,added,uk_nl
+CZ,Tilburg,NL,Health insurer,cz.nl,https://www.cz.nl/werkenbij,own,,0,0,0,0,added,uk_nl
+esure,Bristol,GB,Motor and home direct insurer,esure.com,https://careers.smartrecruiters.com/esureGroup,smartrecruiters,esureGroup,0,0,0,0,added,uk_nl
+Faktor Zehn,Berlin,DE,"insurance software: open-source core-system suite for property, health and liability insurers",faktorzehn.de,https://www.faktorzehn.com/de/karriere/jobs/,own,,0,0,0,0,added,ins_de
+Getsafe,Heidelberg,DE,"insurtech: digital insurer and insurance app (household, liability, etc.)",getsafe.com,https://getsafe.jobs.personio.de/,personio,getsafe.de,5,0,0,0,added,ins_de
+Guidewire UK,London,GB,"Core insurance platform vendor, UK office",guidewire.com,https://careers.guidewire.com/location/london,lever,guidewire,0,0,0,0,added,uk_nl
+Hastings Direct,Bexhill-on-Sea,GB,Motor insurer and direct seller,hastingsdirect.com,https://www.hastingsdirect.com,own,,0,0,0,0,added,uk_nl
+INTER Versicherungsgruppe,Mannheim,DE,insurer with in-house IT,inter.de,https://www.inter.de/ueber-uns/karriere-im-vertrieb/,own,,3,0,0,0,added,gaps
+Klaverblad Verzekeringen,Zoetermeer,NL,mutual insurer,klaverblad.nl,https://werkenbijklaverblad.nl/,own,,0,0,0,0,added,gaps
+LV= Liverpool Victoria,Bournemouth,GB,Mutual insurer and friendly society,lv.com,https://jobs.lv.com,own,,0,0,0,0,added,uk_nl
+Markel International,London,GB,"Specialty insurer, London operation",markel.com,https://www.markel.com/about-us/careers/early-careers/international,own,,0,0,0,0,added,uk_nl
+Markerstudy Group,Chelmsford,GB,general insurance and MGA group with tech teams,markerstudygroup.com,https://markerstudygroup.talosats-careers.com/all-vacancies,other,markerstudygroup,3,0,0,0,added,gaps
+Open GI,Milton Keynes,GB,broker and insurer software,opengi.co.uk,https://opengi.co.uk/company/join-our-team/,own,,0,0,0,0,added,gaps
+Rothesay,London,GB,pension risk insurer,rothesay.com,https://job-boards.greenhouse.io/rothesaylife,greenhouse,rothesaylife,3,0,0,0,added,gaps
+Sapiens Germany,Hamburg,DE,insurance software vendor,sapiens.com,https://careers.sapiens.com/,other,careers.sapiens.com,0,0,0,0,added,gaps
+Send,London,GB,underwriting platform for commercial and specialty insurers,send.technology,https://www.send.technology/careers/,greenhouse,"send (EU board, boards.eu.greenhouse.io)",0,0,0,0,added,gaps
+SV Informatik,Mannheim,DE,insurer's own IT company (SV SparkassenVersicherung),sv-informatik.de,https://www.sv-informatik.de/karriere.html,own,,2,0,0,0,added,gaps
+Verti Versicherung,Teltow,DE,digital motor direct insurer,verti.de,https://www.verti.de/karriere,own,,0,0,0,0,added,gaps
+Wrisk,London,GB,Digital commercial insurance platform,wrisk.com,https://www.wrisk.com/careers,own,,0,0,0,0,added,uk_nl
+YuLife,London,GB,group life and benefits insurtech,yulife.com,https://yulife.teamtailor.com/jobs,teamtailor,yulife,1,0,0,0,added,gaps
+a.s.r.,Utrecht,NL,Insurer with digital units,asr.nl,https://www.werkenbijasr.nl/,own,,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",uk_nl
+Achmea,Apeldoorn,NL,Insurer with Achmea IT and digital units,achmea.nl,https://werkenbijachmea.nl,own,,,,,,already in attempt-1,uk_nl
+adesso insurance solutions,Dortmund,DE,core insurance software (in|sure Ecosphere),adesso.de,,,,,,,,already in attempt-1,gaps
+Aegon UK,Edinburgh,GB,pensions and investment platform insurer,aegon.co.uk,https://transamerica.wd5.myworkdayjobs.com/AUK_JobSite,workday,transamerica/wd5/AUK_JobSite,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",gaps
+Ageas UK,Bristol,GB,"General insurer, UK business unit",ageas.co.uk,https://ageas.co.uk,none,,,,,,already in attempt-1,uk_nl
+Allianz Direct,Munich,DE,"digital direct insurer (motor, home, travel)",allianzdirect.de,https://www.allianzdirect.de/karriere/,own,,,,,,"held back: reads Allianz's whole board, already read as allianz",gaps
+Allianz Nederland,Rotterdam,NL,insurer with IT teams,allianz.nl,https://careers.allianz.com/Netherlands/?locale=nl_NL,own,,,,,,already in attempt-1,gaps
+Allianz Technology,Unterfoehring,DE,insurer's internal IT and engineering hub,allianz.com,,,,,,,,already in attempt-1,gaps
+Allianz UK,Guildford,GB,"General insurer, UK business unit",allianz.co.uk,https://careers.allianz.com,own,,,,,,already in attempt-1,uk_nl
+Alte Leipziger IT,Oberursel,DE,insurer IT unit: IT of Alte Leipziger group,alte-leipziger.de,,,,,,,,already in attempt-1,ins_de
+andsafe,Muenster,DE,digital insurer,andsafe.de,https://www.andsafe.de/karriere,none,,,,,,blocked,gaps
+Animal Friends Insurance,Bath,GB,pet insurer with in-house tech,animalfriends.co.uk,https://www.animalfriends.co.uk/careers/,own,,,,,,blocked,gaps
+ANWB Verzekeringen,The Hague,NL,Motoring association insurance arm,anwb.nl,https://www.werkenbijanwb.nl,own,,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",uk_nl
+AOK Systems,Bonn,DE,core software house for the AOK health insurers,aok-systems.de,,,,,,,,already in attempt-1,gaps
+Artificial,London,GB,specialty insurance technology,artificial.io,,,,,,,,already in attempt-1,gaps
+Atradius,Amsterdam,NL,trade credit insurer,atradius.com,https://www.atradius.com/careers.html,own,,,,,,no careers page,gaps
+AXA Deutschland IT,Koeln,DE,insurer IT unit: IT of AXA Deutschland,axa.de,,,,,,,,already in attempt-1,ins_de
+AXA UK,London,GB,"General and health insurer, UK unit",axa.co.uk,https://axa.co.uk,none,,,,,,blocked,uk_nl
+BARMER,Wuppertal,DE,statutory health insurer with in-house IT,barmer.de,,,,,,,,already in attempt-1,gaps
+Beazley,London,GB,Specialty insurer with digital underwriting,beazley.com,,,,,,,,already in attempt-1,uk_nl
+BITMARCK,Essen,DE,IT provider for statutory health insurers,bitmarck.de,,,,,,,,already in attempt-1,gaps
+blau direkt,Luebeck,DE,broker pool and technology platform for brokers (Ameise etc.),blaudirekt.de,,,,,,,,already in attempt-1,gaps
+Brit Insurance,London,GB,Lloyd's specialty insurer (owner of Ki),britinsurance.com,https://www.britinsurance.com/careers,none,,,,,,blocked,gaps
+Bupa,London,GB,health insurer with large tech teams,bupa.co.uk,,,,,,,,already in attempt-1,gaps
+By Miles,London,GB,Pay-per-mile car insurance,bymiles.co.uk,https://apply.workable.com/bymiles/,workable,bymiles,,,,,ok (workable),uk_nl
+Canopius,London,GB,Lloyd's specialty insurer,canopius.com,https://jobs.canopius.com,none,,,,,,blocked,gaps
+Charles Taylor InsureTech,London,GB,Insurance claims and core software for insurers,charlestaylor.com,https://www.charlestaylor.com/en/careers/vacancies/,own,,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",uk_nl
+Chaucer Group,London,GB,specialty insurer and reinsurer,chaucergroup.com,,,,,,,,no careers page,gaps
+Clark,Frankfurt am Main,DE,insurtech: digital insurance broker and platform (SME and private),clark.de,,,,,,,,already in attempt-1,ins_de
+Concordia Versicherungen,Hannover,DE,insurer with in-house IT,concordia.de,,,,,,,,already in attempt-1,gaps
+Continentale IT,Dortmund,DE,insurer IT unit: IT of Continentale group,continentale.de,,,,,,,,already in attempt-1,ins_de
+Convex Insurance,London,GB,specialty insurer and reinsurer,convexin.com,https://convexin.pinpointhq.com/,other,convexin,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",gaps
+Covea Insurance,Halifax,GB,UK insurer (Covea group),coveainsurance.co.uk,https://coveainsurance.wd3.myworkdayjobs.com/covea_external,workday,coveainsurance/wd3/covea_external,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",gaps
+Cuvva,London,GB,Short-term on-demand car insurance,cuvva.com,https://cuvva.com/careers,workable,cuvva,,,,,ok (workable),uk_nl
+Cytora,London,GB,Risk-intelligence SaaS for insurance underwriting,cytora.com,,,,,,,,already in attempt-1,uk_nl
+Darag,Hamburg,DE,insurtech and legal insurance platform provider,darag.com,,none,,,,,,no careers page,ins_de
+De Goudse,Gouda,NL,insurer,goudse.nl,https://www.goudse.nl/algemeen/over-de-goudse/werken-bij-de-goudse,own,,,,,,blocked,gaps
+Debeka IT,Koblenz,DE,insurer IT unit: IT of Debeka group,debeka.de,,,,,,,,already in attempt-1,ins_de
+DELA,Eindhoven,NL,cooperative funeral insurer with in-house IT,dela.nl,,,,,,,,blocked,gaps
+Deutsche Familienversicherung,Frankfurt am Main,DE,digital insurer,deutsche-familienversicherung.de,https://dfvag.jobs.personio.de/,personio,dfvag.de,,,,,already in attempt-1,gaps
+Deutsche Rück,Duesseldorf,DE,reinsurer,deutscherueck.de,,,,,,,,not looked up,gaps
+DEVK IT,Koeln,DE,insurer IT unit: IT of DEVK group,devk.de,,,,,,,,already in attempt-1,ins_de
+die Bayerische,Munich,DE,insurer with in-house IT,diebayerische.de,,,,,,,,already in attempt-1,gaps
+Duck Creek Technologies UK,London,GB,"Core insurance software vendor, UK office",duckcreek.com,https://duckcreek.com/careers,own,,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",uk_nl
+EMIL Group,Berlin,DE,insurance software suite,emil.de,https://emil-group-gmbh.jobs.personio.de/,personio,emil-group-gmbh.de,,,,,already in attempt-1,gaps
+Feather,Berlin,DE,insurtech for expats,feather-insurance.com,,,,,,,,already in attempt-1,gaps
+Finanzchef24,Munich,DE,digital SME insurance platform,finanzchef24.de,,none,,,,,,blocked,gaps
+Friendsurance,Berlin,DE,digital bancassurance platform,friendsurance.de,,none,,,,,,blocked,gaps
+Gen Re,Cologne,DE,reinsurer with IT and data teams,genre.com,https://www.genre.com/us/careers,other,genre,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",gaps
+Generali Deutschland,Munich,DE,insurer's IT and digital teams (incl. CosmosDirekt),generali.de,,,,,,,,already in attempt-1,gaps
+"getolo (dentolo, petolo, vitolo)",Berlin,DE,"digital dental, pet and health insurtech",getolo.com,https://apply.workable.com/getolo/,workable,getolo,,,,,ok (workable),gaps
+gkv informatik,Wuppertal,DE,IT provider for statutory health insurers,gkvi.de,,,,,,,,already in attempt-1,gaps
+Gothaer Systems / Gothaer IT,Koeln,DE,insurer IT unit: in-house IT of Gothaer group,gothaer.de,,,,,,,,already in attempt-1,ins_de
+HanseMerkur,Hamburg,DE,health and travel insurer with in-house IT,hansemerkur.de,,,,,,,,already in attempt-1,gaps
+Hepster,Berlin,DE,insurtech: digital insurance broker and insurance tech platform,hepster.com,,,,,,,,already in attempt-1,ins_de
+Hiscox,London,GB,Specialty insurer with digital platforms,hiscox.com,https://www.hiscoxgroup.com/careers,own,,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",uk_nl
+Howden Group,London,GB,Insurance broker with digital units,howdengroup.com,https://www.howdengroup.com/uk-en/join-our-team-howden-careers,own,,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",uk_nl
+HUK-COBURG IT,Coburg,DE,insurer IT unit: in-house software development and operations,huk.de,,,,,,,,already in attempt-1,ins_de
+hyperexponential,London,GB,pricing and underwriting software for insurers,hyperexponential.com,,,,,,,,already in attempt-1,gaps
+Inigo,London,GB,data-led Lloyd's specialty insurer,inigoinsurance.com,,none,,,,,,no careers page,gaps
+Insify,Amsterdam,NL,online SME insurtech (NL and DE),insify.com,,,,,,,,already in attempt-1,gaps
+INSTANDA,London,GB,no-code policy administration platform,instanda.com,,none,,,,,,no careers page,gaps
+ITERGO Informationstechnologie GmbH,Duesseldorf,DE,insurer IT unit: IT service provider for the ERGO group,itergo.com,,,,,,,,not looked up,ins_de
+ITSG,Rodgau,DE,IT for statutory health insurance data exchange,itsg.de,,,,,,,,already in attempt-1,gaps
+Itzehoer Versicherungen,Itzehoe,DE,motor and property insurer with in-house IT,itzehoer.de,https://www.itzehoer.de/karriere/offene-stellen/,own,,,,,,held back: mostly insurance-agency and sales jobs that the IT title filter lets through,gaps
+ivv GmbH,Hannover,DE,"IT company of the public insurers (VGH, OESA and others)",ivv.de,,,,,,,,already in attempt-1,gaps
+JDC Group,Wiesbaden,DE,insurance advisory and broker platform,jdcgroup.de,https://www.jdcgroup.de/karriere,none,,,,,,blocked,gaps
+Just Group,Reigate,GB,retirement income insurer,justgroupplc.co.uk,,none,,,,,,blocked,gaps
+Ki Insurance,London,GB,Digital specialty MGA and insurtech,ki-insurance.com,https://ki-insurance.com/careers,workable,ki-insurance,,,,,ok (workable),uk_nl
+kubus IT,Munich,DE,IT provider of AOK Bayern and AOK PLUS,kubus-it.de,https://www.kubus-it.de/karriere,none,,,,,,blocked,gaps
+Legal & General,London,GB,"Life, pensions and general insurance",legalandgeneral.com,,,,,,,,already in attempt-1,uk_nl
+Lemonade NL,Amsterdam,NL,"Digital insurer, Amsterdam tech presence",lemonade.com,,none,,,,,,no careers page,uk_nl
+Liberty Specialty Markets UK,London,GB,"Specialty insurer, London market",libertyspecialtymarkets.com,,none,,,,,,no careers page,uk_nl
+Lloyd's of London,London,GB,Specialty insurance market,lloyds.com,https://www.lloyds.com/about-lloyds/careersv2/search-and-apply,own,,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",uk_nl
+LV 1871,Munich,DE,life insurer with IT teams,lv1871.de,,,,,,,,already in attempt-1,gaps
+M&G,London,GB,insurer and asset manager,mandg.com,https://group.mandg.com/careers,,,,,,,blocked,gaps
+Majesco UK,London,GB,"Core insurance software vendor, UK office",majesco.com,https://www.majesco.com/careers/,own,,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",uk_nl
+ManyPets,London,GB,Pet insurance,manypets.com,,,,,,,,already in attempt-1,uk_nl
+Marshmallow,London,GB,"Digital insurer (car, home, health)",marshmallow.com,,,,,,,,already in attempt-1,uk_nl
+Mecklenburgische Versicherung,Hannover,DE,insurer with in-house IT,mecklenburgische.de,,,,,,,,already in attempt-1,gaps
+MS Amlin,London,GB,commercial insurer and reinsurer,msamlin.com,,,,,,,,no careers page,gaps
+msg life / msg insur:it,Ismaning,DE,"insurance software: core systems for life, composite and health insurance (insur:it)",msg.group,https://www.msg.group/en/career/open-jobs/,own,,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",ins_de
+Munich Re,Munich,DE,reinsurer with tech and data teams,munichre.com,,,,,,,,already in attempt-1,gaps
+Neodigital,Neunkirchen,DE,digital insurer,neodigital.de,,,,,,,,already in attempt-1,gaps
+NN Group,The Hague,NL,Insurer and pensions group with tech hub,nn-group.com,https://nn-group.com,none,,,,,,already in attempt-1,uk_nl
+Nuernberger IT,Nuernberg,DE,insurer IT unit: IT of Nuernberger group,nuernberger.de,,,,,,,,already in attempt-1,ins_de
+Ottonova,Munich,DE,insurtech: digital private health insurer,ottonova.de,,,,,,,,already in attempt-1,ins_de
+Pension Insurance Corporation,London,GB,pension risk insurer,pensioncorporation.com,https://www.pensioncorporation.com/careers,own,,,,,,no careers page,gaps
+Policen Direkt,Hamburg,DE,insurtech: digital insurance broker and policy platform,policendirekt.de,,none,,,,,,no careers page,ins_de
+Policy Expert,London,GB,"digital home, pet and motor insurer",policyexpert.co.uk,,,,,,,,already in attempt-1,gaps
+Provinzial IT,Duesseldorf,DE,insurer IT unit: IT service provider for Provinzial insurers,provinzial.com,,,,,,,,already in attempt-1,ins_de
+QBE European Operations,London,GB,commercial insurer and reinsurer,qbeeurope.com,https://www.qbeeurope.com/careers,,,,,,,blocked,gaps
+R+V IT,Wiesbaden,DE,insurer IT unit: IT of R+V group,ruv.de,,,,,,,,already in attempt-1,ins_de
+RheinLand Versicherungsgruppe,Neuss,DE,insurer group (incl. Rhion) with in-house IT,rheinland-versicherungsgruppe.de,https://karriere.rheinland-versicherungsgruppe.de/alle-stellen,own,,,,,,site down,gaps
+ROLAND Rechtsschutz,Cologne,DE,legal expenses insurer with in-house IT,roland-rechtsschutz.de,https://www.roland-rechtsschutz.de/unternehmen/karriere/,own,,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",gaps
+Royal London,London,GB,mutual life and pensions insurer,royallondon.com,,,,,,,,already in attempt-1,gaps
+SAP Fioneer,Walldorf,DE,banking and insurance core software,sapfioneer.com,https://apply.workable.com/fioneer/,workable,fioneer,,,,,ok (workable),gaps
+SDK Sueddeutsche Krankenversicherung,Fellbach,DE,health insurer with in-house IT,sdk.de,,,,,,,,already in attempt-1,gaps
+Signal Iduna IT,Dortmund,DE,insurer IT unit: IT of Signal Iduna group,signal-iduna.de,,,,,,,,already in attempt-1,ins_de
+Simply Business,London,GB,Online SME insurance broker,simplybusiness.co.uk,https://www.simplybusiness.co.uk/about-us/careers/jobs/,lever,simplybusiness,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",uk_nl
+Sprout.ai,London,GB,AI claims and document automation for insurers,sprout.ai,https://jobs.techstars.com/companies/sprout-ai,other,sprout-ai,,,,,held back: careers link is an investor's job board listing other companies' jobs (aggregator),uk_nl
+SSP,Halifax,GB,insurance software vendor,ssp-worldwide.com,https://ssp-worldwide.com/careers-with-ssp,own,,,,,,no careers page,gaps
+Standard Life plc,London,GB,long-term savings and retirement insurer,standardlifeplc.com,,,,,,,,already in attempt-1,gaps
+Stuttgarter Lebensversicherung,Stuttgart,DE,life insurer with IT teams,stuttgarter.de,,,,,,,,already in attempt-1,gaps
+Superscript,London,GB,Underwriting platform for SME insurance,superscript.com,https://talent.seedcamp.com/companies/superscript,other,superscript,,,,,held back: careers link is an investor's job board listing other companies' jobs (aggregator),uk_nl
+SV SparkassenVersicherung,Stuttgart,DE,public insurer of the Sparkassen group,sparkassenversicherung.de,,,,,,,,already in attempt-1,gaps
+Swiss Life Deutschland,Garching bei Muenchen,DE,life insurer with IT teams,swisslife.de,https://www.swisslife.de/,none,,,,,,blocked,gaps
+Swiss Re Deutschland,Munich,DE,reinsurer's German hub,swissre.com,,,,,,,,already in attempt-1,gaps
+Techniker Krankenkasse,Hamburg,DE,statutory health insurer with large in-house IT,tk.de,https://www.tk.de/karriere,own,tk.de,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",gaps
+Thinksurance,Frankfurt am Main,DE,B2B commercial insurance platform,thinksurance.de,,,,,,,,already in attempt-1,gaps
+Tokio Marine Kiln,London,GB,Lloyd's specialty insurer,tmkiln.com,https://www.tmkiln.com/careers/,none,,,,,,blocked,gaps
+Tractable,London,GB,AI for vehicle and property claims,tractable.ai,,,,,,,,already in attempt-1,uk_nl
+uniVersa Versicherungen,Nuernberg,DE,insurer with in-house IT,universa.de,https://karriere.universa.de/,softgarden,universa,,,,,"held back: reads programme, analyst, product, service or staff-story pages, not jobs",gaps
+Univé,Zwolle,NL,Regional mutual insurer,unive.nl,,,,,,,,not looked up,uk_nl
+Versicherungskammer Bayern,Munich,DE,public insurer group with in-house IT,vkb.de,https://www.vkb.de/,none,,,,,,blocked,gaps
+VGH Versicherungen,Hannover,DE,public insurer (IT via ivv),vgh.de,,,,,,,,already in attempt-1,gaps
+VGZ,'s-Hertogenbosch,NL,Health insurer,vgz.nl,,none,,,,,,no careers page,uk_nl
+VHV IT,Hannover,DE,insurer IT unit: IT of VHV group,vhv.de,,,,,,,,already in attempt-1,ins_de
+Vitality,London,GB,health and life insurer,vitality.co.uk,https://www.vitality.co.uk/careers/,,,,,,,blocked,gaps
+Volkswohl Bund,Dortmund,DE,insurer with IT teams,volkswohl-bund.de,,,,,,,,already in attempt-1,gaps
+wefox,Berlin,DE,insurtech: digital insurance platform and broker group,wefox.com,,,,,,,,already in attempt-1,ins_de
+Wetterheld,Hamburg,DE,insurtech: insurance for climate and weather risk,wetterheld.de,,none,,,,,,site down,ins_de
+WGV Versicherung,Stuttgart,DE,insurer with in-house IT,wgv.de,,,,,,,,already in attempt-1,gaps
+Wuerttembergische Versicherung (W&W),Stuttgart,DE,insurer of the W&W group with IT teams (incl. digital brand Adam Riese),wuerttembergische.de,,,,,,,,already in attempt-1,gaps
+WWK Versicherungen,Munich,DE,insurer with in-house IT,wwk.de,,,,,,,,already in attempt-1,gaps
+Zego,London,GB,Telematics car insurance for gig-economy drivers and fleets,zego.com,,,,,,,,already in attempt-1,uk_nl
+Zurich Deutschland IT,Frankfurt am Main,DE,insurer IT unit: IT of Zurich Deutschland,zurich.de,,,,,,,,already in attempt-1,ins_de
+Zurich UK,Swindon,GB,"General insurer, UK business unit",zurich.co.uk,,,,,,,,already in attempt-1,uk_nl

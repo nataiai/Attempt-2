@@ -115,6 +115,7 @@ Gaps in attempt-1 that this check found:
 | [`research/consumer_de.csv`](research/consumer_de.csv) | 74 consumer-app companies (32 UK, 31 in Germany, 6 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/logistics_de.csv`](research/logistics_de.csv) | 96 logistics, freight and supply-chain tech companies (49 in Germany, 28 UK, 17 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/hubs_de.csv`](research/hubs_de.csv) | 113 R&D centres and software offices of foreign companies (64 in Germany, 42 UK, 7 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
+| [`research/insur_de.csv`](research/insur_de.csv) | 179 insurtech, insurance-software and insurer IT companies (92 in Germany, 68 UK, 19 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/cc_accounts.json`](research/cc_accounts.json) | The job-board accounts found in Common Crawl, per job system. |
 | [`discovery/`](discovery) | The scripts that produced the files. See [How to rerun](#how-to-rerun). |
 
