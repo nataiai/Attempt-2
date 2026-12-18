@@ -113,6 +113,7 @@ Gaps in attempt-1 that this check found:
 | [`research/intl_de.csv`](research/intl_de.csv) | 234 international organisations, EU agencies and NGOs (92 in Germany, 83 UK, 59 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/saas_de.csv`](research/saas_de.csv) | 213 B2B and enterprise software companies (115 in Germany, 61 UK, 35 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/consumer_de.csv`](research/consumer_de.csv) | 74 consumer-app companies (32 UK, 31 in Germany, 6 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
+| [`research/logistics_de.csv`](research/logistics_de.csv) | 96 logistics, freight and supply-chain tech companies (49 in Germany, 28 UK, 17 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/cc_accounts.json`](research/cc_accounts.json) | The job-board accounts found in Common Crawl, per job system. |
 | [`discovery/`](discovery) | The scripts that produced the files. See [How to rerun](#how-to-rerun). |
 
