@@ -1,0 +1,114 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+Audi Revolut F1 Team UK Technology Centre,Bicester,GB,F1 technology centre of Audi (Germany),audif1.com,https://audi-formula-racing.jobs.personio.com/,personio,audi-formula-racing.com,17,10,0,6,added,gaps
+Hyundai Motorsport GmbH,Alzenau,DE,motorsport engineering centre of Hyundai (Korea),motorsport.hyundai.com,https://motorsporthyundai.career.softgarden.de,softgarden,motorsporthyundai,23,8,0,0,added,gaps
+Autoliv South Germany,Dachau,DE,airbag and safety-electronics development centre of Autoliv (Sweden),autoliv.com,https://careergermany.autoliv.com,own,,10,4,3,1,added,gaps
+BorgWarner Germany,Kirchheimbolanden,DE,powertrain and e-mobility engineering sites of BorgWarner (US); also Darmstadt (ex-Akasol),borgwarner.com,https://www.borgwarner.com/careers/job-search,own,,11,4,0,4,added,gaps
+Allstate Northern Ireland,Belfast,GB,technology capability centre of Allstate (US),allstateni.com,https://allstate.jobs/job-search-results/?compliment[]=United%20Kingdom,other,allstate.jobs,0,0,0,0,added,gaps
+GARDENA (Husqvarna Group),Ulm,DE,product and smart-garden R&D site of Husqvarna Group (Sweden),gardena.com,https://www.husqvarnagroup.com/,own,,0,0,0,0,added,gaps
+LEVC (London EV Company),Coventry,GB,EV maker and engineering centre owned by Geely (China),levc.com,https://joinus.levccareers.com/jobs,teamtailor,joinus.levccareers.com,2,0,0,0,added,gaps
+NIO GmbH,Munich,DE,global design and European product centre of NIO (China),nio.com,https://www.nio.com/careers/jobs,lever,nio-usa,5,0,0,0,added,gaps
+Adobe,Hamburg,DE,Software development,adobe.com,https://careers.adobe.com/us/en/search-results,workday,adobe/wd5/external_experienced,139,6,,,added,hubs_de
+Airbus UK,Bristol,GB,aerospace and software engineering,airbus.com,,,,,,,,already in attempt-1,uk_nl
+Akamai Technologies,Munich,DE,CDN and security engineering,akamai.com,https://www.akamai.com/careers,other,CX_1 (jobs.akamai.com),,,,,held back: job list not read (rendered by script or a job system the collector does not read),hubs_de
+Amazon Development Center Germany,Berlin,DE,Software development centre,amazon.de,https://amazon.jobs,n/a,,,,,,already in attempt-1,hubs_de
+AMD,Dresden,DE,Chip design and software development,amd.com,https://www.amd.com/en/corporate/careers,own,,,,,,blocked,hubs_de
+Analog Devices,Munich,DE,Chip design and software engineering,analog.com,https://analog.com,n/a,,,,,,already in attempt-1,hubs_de
+Apple,Munich,DE,"European Silicon Design Center, largest engineering hub in Europe",apple.com,https://jobs.apple.com,n/a,,,,,,already in attempt-1,hubs_de
+Aptiv,Wuppertal,DE,Automotive software and electronics engineering,aptiv.com,,,,,,,,not looked up,hubs_de
+Atlassian,Amsterdam,NL,developer tools engineering,atlassian.com,https://www.atlassian.com/company/careers/all-jobs,own,,,,,,held back: job links give no location; the first page is mostly US and Canada graduate jobs,uk_nl
+Bloomberg,London,GB,financial data and software engineering,bloomberg.com,https://www.bloomberg.com/careers,own,,,,,,blocked,uk_nl
+Bolt,Berlin,DE,Mobility software,bolt.eu,https://bolt.eu/en/careers/positions/,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",hubs_de
+ByteDance (TikTok),London,GB,short-video platform engineering,tiktok.com,https://careers.bytedance.com/,none,,,,,,site down,uk_nl
+Cadillac Formula 1 Team,Silverstone,GB,F1 engineering base of a US team (TWG/GM),cadillacf1team.com,https://careers.cadillacf1team.com/,workable,cadillacf1team,,,,,ok (workable),gaps
+Canon Medical Research Europe,Edinburgh,GB,medical-imaging AI and software R&D hub of Canon (Japan),research.eu.medical.canon,,,,,,,,blocked,gaps
+Capital One UK,London,GB,banking technology engineering,capitalone.co.uk,https://capitalone.wd12.myworkdayjobs.com/en-GB/Capital_One,workday,capitalone/wd12/Capital_One,266,35,,,added,uk_nl
+Citadel Securities,London,GB,trading technology engineering,citadelsecurities.com,https://www.citadelsecurities.com/careers/,own,,,,,,blocked,uk_nl
+Cloudflare,Munich,DE,Network and security engineering,cloudflare.com,https://www.cloudflare.com,n/a,,,,,,already in attempt-1,hubs_de
+Collins Aerospace (Rockwell Collins Deutschland),Heidelberg,DE,avionics software and hardware R&D site of RTX (US),collinsaerospace.com,https://www.collinsaerospace.com/careers,own,,,,,,blocked,gaps
+Dassault Systèmes Deutschland (SIMULIA),Gilching,DE,simulation software R&D (Simpack) of Dassault Systèmes (France),3ds.com,https://www.3ds.com/careers,own,,400,138,,,added,gaps
+Databricks,Amsterdam,NL,data and AI platform engineering,databricks.com,,none,,,,,,already in attempt-1,uk_nl
+Datadog,Berlin,DE,Monitoring software,datadoghq.com,https://www.datadoghq.com,n/a,,,,,,already in attempt-1,hubs_de
+DENSO Automotive Deutschland,Eching,DE,automotive R&D and engineering centre of DENSO (Japan),denso.com,https://careers.smartrecruiters.com/DENSOINTERNATIONALEUROPE,smartrecruiters,DENSOINTERNATIONALEUROPE,17,5,,,added,gaps
+DRW,London,GB,US trading firm; London technology office,drw.com,https://www.drw.com/careers,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",gaps
+Ericsson Germany,Aachen,DE,Telecom R&D,ericsson.com,,none,,,,,,already in attempt-1,hubs_de
+Expedia Group,London,GB,travel technology engineering,expedia.co.uk,https://www.expedia.co.uk/jobs,own,,,,,,blocked,uk_nl
+Ford-Werke,Cologne,DE,Ford European R&D and engineering,ford.de,https://careers.ford.com,n/a,,,,,,already in attempt-1,hubs_de
+Garmin Würzburg,Würzburg,DE,European development centre of Garmin (Switzerland/US); automotive software also in Garching,garmin.com,,,,,,,,not looked up,gaps
+Goldman Sachs Engineering,London,GB,financial technology engineering,goldmansachs.com,https://higher.gs.com/,own,,,,,,blocked,uk_nl
+Google,Munich,DE,Engineering and privacy/safety engineering hub,google.com,https://www.google.com/about/careers/applications/,own,,,,,,held back: job list not read (rendered by script or a job system the collector does not read),hubs_de
+Google DeepMind,London,GB,AI research and engineering,deepmind.google,,none,,,,,,already in attempt-1,uk_nl
+Haas F1 Team UK,Banbury,GB,F1 engineering base of a US team; has an IT job area,haasf1team.com,https://www.haasf1team.com/careers,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",gaps
+Harman Becker Automotive Systems,Karlsbad,DE,Automotive infotainment software,harman.com,https://www.harman.com/careers,own,,,,,,blocked,hubs_de
+HERE Technologies,Berlin,DE,Mapping and location software,here.com,,own,,,,,,blocked,hubs_de
+Honda R&D Europe (Deutschland),Offenbach,DE,Automotive R&D,honda.com,https://www.honda-rd.de/,own,,,,,,blocked,hubs_de
+Huawei Technologies Deutschland,Munich,DE,Research centre,huawei.com,https://career.huawei.com/,own,,,,,,held back: job list not read (rendered by script or a job system the collector does not read),hubs_de
+Hudson River Trading,London,GB,trading technology engineering,hudsonrivertrading.com,,,,,,,,blocked,uk_nl
+Hyundai Motor Europe Technical Center,Rüsselsheim,DE,Automotive R&D centre,hyundai.com,,own,,,,,,blocked,hubs_de
+IBM Deutschland R&D,Böblingen,DE,"German R&D lab (computer science, EE, physics, design)",ibm.com,https://www.ibm.com/careers/search,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",hubs_de
+Intel Deutschland,Munich,DE,Chip design and software office,intel.de,https://jobs.intel.com/,own,,,,,,blocked,hubs_de
+Jaguar Land Rover,Coventry,GB,vehicle and software engineering,jaguarlandrover.com,,none,,,,,,already in attempt-1,uk_nl
+Jane Street,London,GB,trading technology engineering,janestreet.com,,,,,,,,already in attempt-1,uk_nl
+Jeppesen ForeFlight (Jeppesen GmbH),Neu-Isenburg,DE,aviation software and data development site,jeppesenforeflight.com,https://www.jeppesenforeflight.com/careers,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",gaps
+JetBrains,Munich,DE,Developer tools,jetbrains.com,https://www.jetbrains.com,n/a,,,,,,already in attempt-1,hubs_de
+JPMorgan Chase Technology,London,GB,financial technology engineering,jpmorgan.com,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions,other,jpmc/CX_1001,,,,,held back: job list not read (rendered by script or a job system the collector does not read),uk_nl
+Jump Trading,London,GB,US trading firm; London engineering and research,jumptrading.com,https://www.jumptrading.com/careers,greenhouse,talent_community,58,16,,,added,gaps
+Keysight Technologies Deutschland,Böblingen,DE,Test and measurement R&D,keysight.com,,none,,,,,,already in attempt-1,hubs_de
+Klarna,Berlin,DE,Payments software,klarna.com,https://jobs.deel.com/job-boards/klarna,other,klarna,96,31,,,added,hubs_de
+Liberty IT,Belfast,GB,technology company of Liberty Mutual (US),liberty-it.co.uk,https://careerslit-libertymutual.icims.com/jobs/search?ss=1&searchRelation=keyword_all,icims,careerslit-libertymutual,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",gaps
+Magna,Germany (multiple sites),DE,Automotive engineering,magna.com,https://www.magna.com/careers/open-positions,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",hubs_de
+Mastercard Technology,London,GB,payments technology engineering,mastercard.co.uk,https://careers.mastercard.com/us/en/london-united-kingdom,own,,112,14,,,added,uk_nl
+Mazda Motor Europe R&D Centre,Oberursel,DE,"European R&D centre of Mazda (Japan); ADAS, HMI, vehicle development",mazda.eu,https://www.mazda.eu/karriere,own,,,,,,blocked,gaps
+Meta,Amsterdam,NL,engineering and ads/product teams,meta.com,https://www.metacareers.com/,own,,,,,,already in attempt-1,uk_nl
+Microsoft Deutschland,Munich,DE,"German headquarters, engineering and sales",microsoft.com,https://careers.microsoft.com/v2/global/en/search,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",hubs_de
+Miro,Amsterdam,NL,collaborative whiteboard software engineering,miro.com,,none,,,,,,already in attempt-1,uk_nl
+Mobileye,Munich,DE,ADAS and radar-chip R&D site of Mobileye (Israel/US),mobileye.com,,,,,,,,already in attempt-1,gaps
+Morgan Stanley Technology,London,GB,financial technology engineering,morganstanley.com,https://www.morganstanley.com/careers,own,,,,,,blocked,uk_nl
+Mozilla,Berlin,DE,browser and open-source engineering of Mozilla (US),mozilla.org,,,,,,,,already in attempt-1,gaps
+National Instruments,Munich,DE,Test and automation software,ni.com,https://www.ni.com/en/about-ni/careers.html,none,,,,,,closed,hubs_de
+NEC Laboratories Europe,Heidelberg,DE,AI and networking research lab of NEC (Japan),neclab.eu,https://jobs.neclab.eu,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",gaps
+Netflix,Amsterdam,NL,"streaming partner engineering, playback and payments APIs, analytics engineering",netflix.com,https://jobs.netflix.com,none,,,,,,blocked,uk_nl
+Nissan Technical Centre Europe,Cranfield,GB,vehicle engineering and design,nissan.co.uk,,none,,,,,,already in attempt-1,uk_nl
+Nokia Deutschland,Ulm,DE,Telecom R&D,nokia.com,https://careers.nokia.com/,other,CX_1 (jobs.nokia.com),,,,,held back: job list not read (rendered by script or a job system the collector does not read),hubs_de
+NVIDIA,Munich,DE,AI and software engineering office,nvidia.com,https://nvidia.com,n/a,,,,,,already in attempt-1,hubs_de
+OpenText Germany,Grasbrunn (Munich),DE,software development site of OpenText (Canada); its largest European location,opentext.com,https://careers.opentext.com/,own,,136,31,,,added,gaps
+Oracle UK,Reading,GB,database and cloud engineering,oracle.com,https://careers.oracle.com,own,,,,,,blocked,uk_nl
+Palantir,London,GB,data analytics platform engineering,palantir.com,,none,,,,,,already in attempt-1,uk_nl
+Panasonic Automotive Systems Europe,Langen,DE,automotive electronics engineering centre of Panasonic (Japan),automotive.panasonic.com,https://eu.automotive.panasonic.com/career,own,,,,,,held back: job list not read (rendered by script or a job system the collector does not read),gaps
+PayPal,Berlin,DE,Payments software engineering,paypal.com,,none,,,,,,already in attempt-1,hubs_de
+Philips Research Hamburg,Hamburg,DE,Medical technology R&D,philips.com,,none,,,,,,already in attempt-1,hubs_de
+Polestar UK R&D,Coventry,GB,EV R&D centre of Polestar (Sweden/Geely),polestar.com,https://polestar.teamtailor.com/jobs,teamtailor,polestar,15,2,,,added,gaps
+PTC Germany,Munich,DE,"software R&D of PTC (US), incl. Codebeamer (ex-Intland, Stuttgart) and pure-systems",ptc.com,,none,,,,,,blocked,gaps
+Qcells (Hanwha Q CELLS),Thalheim (Bitterfeld-Wolfen),DE,solar-cell R&D and innovation centre of Hanwha (Korea); data and software roles,qcells.eu,https://8170263504.karriereportal.cloud/,other,8170263504,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",gaps
+Qualcomm Deutschland,Nuremberg,DE,Chip and wireless engineering,qualcomm.com,https://www.qualcomm.com/company/careers,own,,,,,,held back: job list not read (rendered by script or a job system the collector does not read),hubs_de
+Rapid7 Belfast,Belfast,GB,security software engineering hub of Rapid7 (US),rapid7.com,https://careers.rapid7.com/,own,,48,26,,,added,gaps
+Revolut,Berlin,DE,Fintech engineering,revolut.com,https://www.revolut.com/careers/,own,,,,,,blocked,hubs_de
+Royal Enfield UK Technology Centre,Bruntingthorpe (Leicestershire),GB,motorcycle R&D centre of Eicher Motors (India),royalenfield.com,,none,,,,,,no careers page,gaps
+Salesforce,Munich,DE,Cloud software engineering,salesforce.com,,none,,,,,,already in attempt-1,hubs_de
+SAP Labs UK,London,GB,enterprise software engineering,sap.com,https://jobs.sap.com,own,,5,4,,,added,uk_nl
+ServiceNow,Berlin,DE,Enterprise software engineering,servicenow.com,https://careers.servicenow.com/jobs,other,servicenow.avature.net,,,,,already in attempt-1,hubs_de
+Shopify,Berlin,DE,E-commerce software engineering,shopify.com,https://www.shopify.com/careers,own,,121,33,,,added,hubs_de
+Siemens UK,Chippenham,GB,rail and digital industry engineering,siemens.co.uk,,,,,,,,already in attempt-1,uk_nl
+Snap,London,GB,camera and social app engineering,snap.com,https://careers.snap.com/jobs,workday,snapchat/wd1/snap,,,,,held back: job links give no location; the list is mostly US jobs,uk_nl
+Snowflake,Amsterdam,NL,cloud data platform engineering,snowflake.com,,none,,,,,,already in attempt-1,uk_nl
+Sony Europe Stuttgart Laboratory,Stuttgart,DE,R&D laboratory,sony.de,https://www.sony.de/,own,,,,,,blocked,hubs_de
+Spotify,Berlin,DE,Music streaming engineering,spotify.com,,none,,,,,,already in attempt-1,hubs_de
+Stellantis (Opel),Rüsselsheim,DE,Opel engineering and development,stellantis.com,https://www.stellantis.com/en/careers,own,,,,,,blocked,hubs_de
+Stripe,London,GB,payments engineering,stripe.com,,none,,,,,,already in attempt-1,uk_nl
+Tesla Giga Berlin-Brandenburg,Grünheide,DE,Factory with engineering and software roles,tesla.com,https://www.tesla.com/careers,own,,,,,,blocked,hubs_de
+Texas Instruments Deutschland,Freising,DE,Analog chip design,ti.com,https://www.ti.com,n/a,,,,,,already in attempt-1,hubs_de
+Thales UK,Crawley,GB,defence and digital systems engineering,thalesgroup.com,https://careers.thalesgroup.com,own,,700,382,,,added,uk_nl
+The Walt Disney Company (Disney Entertainment & ESPN Technology),London,GB,"streaming and identity engineering hub of Disney (US), Hammersmith",thewaltdisneycompany.com,https://disneycareers.com/,other,disneycareers.com,347,8,,,added,gaps
+Thermo Fisher Scientific,Bremen,DE,Life sciences R&D,thermofisher.com,,none,,,,,,already in attempt-1,hubs_de
+TomTom,Berlin,DE,Mapping and navigation software,tomtom.com,https://www.tomtom.com,n/a,,,,,,already in attempt-1,hubs_de
+Toshiba Research Europe,Cambridge,GB,research lab (quantum and networking),toshiba.eu,https://careers.toshiba.eu/Home/Job,own,,,,,,held back: job list not read (rendered by script or a job system the collector does not read),uk_nl
+Tower Research Capital,London,GB,US trading firm; London engineering office,tower-research.com,https://tower-research.com/careers/,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",gaps
+Toyota Connected Europe,London,GB,connected-car software company of Toyota (Japan),toyotaconnected.eu,,,,,,,,blocked,gaps
+TOYOTA RACING GmbH,Cologne,DE,"motorsport engineering centre of Toyota (Japan); software, cloud, simulation teams",toyota-racing.com,,own,,,,,,blocked,gaps
+Twilio,London,GB,communications API engineering,twilio.com,,none,,,,,,already in attempt-1,uk_nl
+Two Sigma,London,GB,quantitative research and engineering,twosigma.com,https://careers.twosigma.com,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",uk_nl
+u-blox Berlin,Berlin,DE,"positioning and wireless R&D of u-blox (Switzerland); also Hannover, Chemnitz",u-blox.com,,none,,,,,,no careers page,gaps
+Uber,Amsterdam,NL,"ride-hailing and delivery engineering, EMEA HQ (Tripolis-Park)",uber.com,https://jobs.uber.com/en/jobs/,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",uk_nl
+Valeo,Germany (multiple sites),DE,Automotive electronics engineering,valeo.com,https://valeo.wd3.myworkdayjobs.com/en-EN/valeo_jobs,workday,valeo/wd3/valeo_jobs,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",hubs_de
+Visa Europe Technology,London,GB,payments technology engineering,visa.co.uk,https://www.visa.co.uk/careers/,own,,,,,,blocked,uk_nl
+Visteon Electronics Germany,Karlsruhe,DE,cockpit-electronics technology centre of Visteon (US),visteon.com,https://www.visteon.com/careers/country/germany.html,own,,,,,,"held back: reads job-area, staff-story, analyst, location or news pages, not jobs",gaps
+Woven by Toyota (London),London,GB,vehicle software (Arene) engineering centre of Toyota (Japan),woven.toyota,https://www.woven.toyota/en/careers/,own,,168,59,,,added,gaps
