@@ -93,6 +93,7 @@ Gaps in attempt-1 that this check found:
 | [`research/ai_de.csv`](research/ai_de.csv) | 257 AI and machine-learning companies (171 in Germany, 70 UK, 16 NL; Dec 2026 search: AI landscape lists, research hubs, investor portfolios), with careers page, job system, the IT jobs attempt-1's collector read, and whether the company was added. |
 | [`research/games_de.csv`](research/games_de.csv) | 500 game companies (408 in Germany, 66 UK, 26 NL; Dec 2026 search: game.de members, gamedevmap city maps, games.nrw, gamecity Hamburg, Dutch Games Association, Computerspielpreis winners), with careers page, job system, the IT jobs attempt-1's collector read, and whether the company was added. |
 | [`research/quantum_de.csv`](research/quantum_de.csv) | 59 quantum-technology companies in Germany (Dec 2026 search: ecosystem lists, startup news, company imprints), with careers page, job system and the IT jobs attempt-1's collector read. Large corporations with quantum teams are left out. |
+| [`research/cyber_de.csv`](research/cyber_de.csv) | 205 cybersecurity companies: security vendors, consultancies, pentest firms and research labs (116 in Germany, 51 UK, 17 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/cc_accounts.json`](research/cc_accounts.json) | The job-board accounts found in Common Crawl, per job system. |
 | [`discovery/`](discovery) | The scripts that produced the files. See [How to rerun](#how-to-rerun). |
 

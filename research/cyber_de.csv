@@ -1,0 +1,206 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+HiSolutions,Berlin,DE,security consulting,hisolutions.com,https://karriere.hisolutions.com/,softgarden,hisolutions1,117,29,0,0,added,sec_de
+Acronis International GmbH,Schaffhausen,CH,Backup and cyber protection,acronis.com,https://www.acronis.com/en/careers/,own,,46,24,0,0,added,sec_mix
+Infodas,Köln,DE,secure communications and cyber defence,infodas.de,https://www.infodas.com/de/karriere/stellenangebote/,softgarden,infodas,20,13,13,1,added,sec_de
+Orange Cyberdefense Deutschland GmbH,Munich,DE,Managed security and SOC services,orangecyberdefense.com,https://jobs.orangecyberdefense.com/de/jobs,teamtailor,jobs.orangecyberdefense.com,32,13,1,6,added,sec_mix
+Nomios Group,Zoeterwoude,NL,"security and network integrator, SOC/MSSP",nomios.com,https://jobs.nomios.com/,recruitee,jobs.nomios.com,23,12,4,7,added,gaps
+Utimaco,Oberursel,DE,"HSMs, key management, lawful interception",utimaco.com,https://utimaco.com/careers,own,,22,12,0,6,added,sec_de
+NCC Group,Manchester,GB,"Security consulting, testing, managed services",nccgroup.com,https://nccgroup.pinpointhq.com/postings.json,pinpoint,nccgroup,71,10,0,9,added,uk_nl
+SRC Security Research & Consulting GmbH,Bonn,DE,Security research and consulting,src-gmbh.de,https://www.src-gmbh.de/karriere/professionals/,own,,14,8,8,3,added,sec_mix
+Arqit,London,GB,Quantum-safe encryption,arqit.uk,https://job-boards.eu.greenhouse.io/arqitlimited,greenhouse,arqitlimited,11,7,0,7,added,uk_nl
+Fraunhofer AISEC,Garching bei München,DE,security research institute,aisec.fraunhofer.de,https://www.aisec.fraunhofer.de/de/jobs.html,other,,9,7,0,4,added,sec_de
+Mimecast,London,GB,Email and collaboration security,mimecast.com,https://careers.mimecast.com/,own,,54,7,0,7,added,uk_nl
+NCP engineering,Nürnberg,DE,VPN and zero-trust remote access software,ncp-e.com,https://www.ncp-e.com/de/unternehmen/karriere/stellenangebote,own,,7,7,0,0,added,gaps
+r-tec IT Security,Wuppertal,DE,"pentesting, incident response and security consulting",r-tec.net,https://r-tec.net/karriere-jobs.html,own,,10,7,0,0,added,gaps
+Wibu-Systems,Karlsruhe,DE,software protection and licensing,wibu.com,https://jobs.wibu.com/en,hrworks,jobs.wibu.com,8,7,7,0,added,sec_de
+Securepoint,Lüneburg,DE,UTM firewalls and VPN,securepoint.de,https://www.securepoint.de/ueber-securepoint/karriere/jobs,own,,17,6,6,0,added,sec_de
+Crypto Quantique,London,GB,IoT device security,cryptoquantique.com,https://www.cryptoquantique.com/careers,own,cryptoquantique.com,5,5,0,5,added,gaps
+Governikus,Bremen,DE,eID and secure e-government software,governikus.de,https://governikus.jobs.personio.de/xml?language=de,personio,governikus.de,12,5,5,0,added,gaps
+Hadrian,Amsterdam,NL,offensive security and attack surface platform,hadrian.io,https://careers.hadrian.io/,teamtailor,careers.hadrian.io,14,5,0,5,added,gaps
+Nozomi Networks,San Francisco,US,OT/IoT network monitoring,nozominetworks.com,https://www.nozominetworks.com/company/careers,greenhouse,nozominetworks,29,5,0,5,added,sec_mix
+SySS,Tübingen,DE,penetration testing,syss.de,https://www.syss.de/karriere,own,,9,5,0,0,added,sec_de
+Nect,Berlin,DE,identity verification and payments security,nect.com,https://nect.career.softgarden.de/,softgarden,nect,14,4,0,0,added,sec_de
+Northwave,Utrecht,NL,"Security testing, SOC, consulting",northwave-cybersecurity.com,https://careers.northwave-cybersecurity.com/,recruitee,northwave,21,4,0,2,added,uk_nl
+ON2IT,Amsterdam (unverified),NL,OT and industrial control security,on2it.net,https://on2it.net/careers/,recruitee,on2it,9,4,0,4,added,uk_nl
+Bundesdruckerei,Berlin,DE,government ID and security printing,bundesdruckerei.de,https://jobs.bundesdruckerei.de/,own,,3,3,3,0,added,sec_de
+cirosec,Heilbronn,DE,penetration testing and security consulting,cirosec.de,https://cirosec.de/karriere/,own,,13,3,0,2,added,sec_de
+Dragos,Hanover,US,OT threat intelligence and defence,dragos.com,https://www.dragos.com/careers,greenhouse,dragos,66,3,1,3,added,sec_mix
+Keepit A/S,Copenhagen,DK,Cloud backup for SaaS,keepit.com,https://careers.keepit.com/,teamtailor,careers.keepit.com,10,3,1,3,added,sec_mix
+SEC Consult Services GmbH,Vienna,AT,Penetration testing and research,sec-consult.com,https://www.sec-consult.com/de/karriere/,own,,6,3,0,0,added,sec_mix
+Upstream Security,Tel Aviv,IL,Connected vehicle and fleet cybersecurity,upstream.auto,https://upstream.io/careers/,own,upstream.io,5,3,0,3,added,sec_mix
+Befine Solutions (Cryptshare),Bonn,DE,secure file transfer,cryptshare.com,https://pointsharp.jobs.personio.de/,personio,pointsharp.de,9,2,1,2,added,sec_de
+Cyberus Technology,Dresden,DE,secure embedded OS (seL4),cyberus-technology.de,https://www.cyberus-technology.de/careers,own,,2,2,0,2,added,sec_de
+DEFION Security,Zoetermeer,NL,offensive security and security consulting,defion.security,https://defion.security/en/careers/,own,defion.security,9,2,0,2,added,gaps
+ERNW,Heidelberg,DE,security research and penetration testing,ernw.de,https://ernw.jobs.personio.com/,personio,ernw.com,5,2,2,0,added,sec_de
+iC Consult Group,Oberhaching (München),DE,identity and access management consultancy,ic-consult.com,https://careers.ic-consult.com/de/jobs/,own,,9,2,0,2,added,gaps
+Immersive Labs,Bristol,GB,Cyber skills and training platform,immersivelabs.com,https://jobs.ashbyhq.com/immersivelabs,ashby,immersivelabs,6,2,0,2,added,uk_nl
+iProov,London,GB,Biometric identity verification,iproov.com,https://jobs.gohire.io/iproov-fzoa1liw,other,iproov-fzoa1liw,5,2,0,2,added,uk_nl
+JUMPSEC,London,GB,"MDR, pentesting and security consulting",jumpsec.com,https://www.jumpsec.com/careers,own,jumpsec.com,3,2,0,2,added,gaps
+Nexor,Nottingham,GB,secure information exchange for defence and government,nexor.com,https://www.nexor.com/about/careers,own,nexor.com,8,2,0,2,added,gaps
+OneTrust,London,GB,"Privacy, security and governance software",onetrust.com,https://www.onetrust.com/careers/,own,,9,2,0,2,added,uk_nl
+Reversec,London,GB,offensive security consultancy,reversec.com,https://reversec.teamtailor.com/,teamtailor,reversec,4,2,0,2,added,gaps
+Secfix,unverified,DE,compliance automation,secfix.de,https://jobs.ashbyhq.com/secfix,ashby,secfix,18,2,2,1,added,sec_de
+usd AG,Frankfurt am Main,DE,security consulting and products,usd.de,https://usd-ag.jobs.personio.de/,personio,usd-ag.de,8,2,2,0,added,sec_de
+8com,Neustadt an der Weinstraße,DE,cyber defence center and security services,8com.de,https://8com.de/warum-8com/karriere,own,,3,1,0,0,added,gaps
+Authada,Berlin,DE,identity and eID services,authada.de,https://authada.de/karriere/,own,,2,1,0,0,added,sec_de
+Becrypt,London,GB,secure endpoint and government security products,becrypt.com,https://www.becrypt.com/careers,own,becrypt.com,3,1,0,1,added,gaps
+CyberCube,London,GB,Cyber risk modelling for insurers,cybercube.com,https://www.cybcube.com/careers/,own,,6,1,0,1,added,uk_nl
+DCSO Deutsche Cyber-Sicherheitsorganisation,Berlin,DE,"managed detection, threat intelligence and security services",dcso.de,https://dcso.de/talente/stellenangebote/,own,,1,1,0,0,added,gaps
+DERMALOG Identification Systems,Hamburg,DE,biometric identification,dermalog.com,https://www.dermalog.com/career/jobs,own,,1,1,1,0,added,gaps
+Kertos,München,DE,security and privacy compliance automation,kertos.io,https://jobs.ashbyhq.com/kertos,ashby,kertos,6,1,1,1,added,gaps
+Max Planck Institute for Security and Privacy (MPI-SP),Bochum,DE,security research institute,mpi-sp.org,https://www.mpi-sp.org/6178/further-job-offers,own,,2,1,0,0,added,gaps
+Research Institute CODE (Universität der Bundeswehr München),Neubiberg,DE,cyber defence research institute,unibw.de/code,https://www.unibw.de/code/karriere/karriere,own,unibw.de/code,1,1,0,0,added,gaps
+Risk Ledger,London,GB,supply chain security,riskledger.com,https://www.riskledger.com/careers,own,riskledger.com,8,1,0,1,added,gaps
+S-RM,London,GB,cyber security and corporate intelligence consultancy,s-rminform.com,https://www.s-rminform.com/careers/open-positions,own,s-rminform.com,2,1,0,1,added,gaps
+SCHUTZWERK,Ulm,DE,"pentesting, red teaming and embedded security consultancy",schutzwerk.com,https://www.schutzwerk.com/freie-stellen/,own,,1,1,1,0,added,gaps
+SECJUR,Hamburg,DE,"security compliance automation (ISO 27001, NIS2, TISAX)",secjur.com,https://secjur-gmbh.jobs.personio.com/,personio,secjur-gmbh.com,4,1,1,0,added,gaps
+Securify,Amsterdam (unverified),NL,Security testing and consulting,securify.nl,https://securifybv.recruitee.com/,recruitee,securifybv,1,1,0,0,added,uk_nl
+suresecure,Düsseldorf,DE,managed SOC and incident response,suresecure.de,https://suresecure.de/uber-uns/karriere,own,,3,1,0,0,added,gaps
+Threema GmbH,Pfäffikon,CH,End-to-end encrypted messaging,threema.ch,https://new.career.threema.com/,teamtailor,new.career.threema.com,1,1,0,1,added,sec_mix
+Trustonic,Cambridge,GB,Trusted execution environment security,trustonic.com,https://careers.smartrecruiters.com/Trustonic,smartrecruiters,Trustonic,5,1,0,1,added,uk_nl
+achelos,Paderborn,DE,"smartcard, PKI and security test tools",achelos.de,https://www.achelos.de/de/karriere/offene-stellenangebote/,own,,3,0,0,0,added,gaps
+atsec information security,München,DE,"security evaluation lab and consultancy (Common Criteria, FIPS); German-US firm",atsec.com,https://atsec.com/career/,own,,0,0,0,0,added,gaps
+Aware7,unverified,DE,email and data security (awareness and archiving),aware7.com,https://a7.de/karriere/,own,,1,0,0,0,added,sec_de
+Brainloop,München,DE,secure data rooms and collaboration,brainloop.com,https://brainloop.com/de-de/job-list/,greenhouse,brainloop,0,0,0,0,added,sec_de
+Claroty,New York,US,OT/IoT security platform,claroty.com,https://www.claroty.com/careers,other,,0,0,0,0,added,sec_mix
+Compumatica,Ede (unverified),NL,Data leak prevention and network security,compumatica.com,https://join.compumatica.com/,other,join.compumatica.com,0,0,0,0,added,uk_nl
+Cryptomathic,Aarhus,DK,Key management and crypto services for banks,cryptomathic.com,https://www.cryptomathic.com/careers,other,cryptomathic_tr,0,0,0,0,added,sec_mix
+Cybellum,Tel Aviv,IL,Product cybersecurity for automotive and IoT,cybellum.com,https://cybellum.com/careers/,none,,0,0,0,0,added,sec_mix
+CybSafe,London (unverified),GB,Security awareness and behaviour analytics,cybsafe.com,https://cybsafe.bamboohr.com/careers,bamboohr,cybsafe,0,0,0,0,added,uk_nl
+Cyjax,Edinburgh (unverified),GB,Threat intelligence,cyjax.com,https://cyjax.com/careers,own,,0,0,0,0,added,uk_nl
+DriveLock,München,DE,endpoint security and device control,drivelock.com,https://www.drivelock.com/de/jobs-karriere,own,,1,0,0,0,added,sec_de
+enclaive,Berlin,DE,confidential computing,enclaive.io,https://www.enclaive.io/careers,own,,1,0,0,0,added,gaps
+Enginsight,unverified,DE,cyber risk monitoring and asset management,enginsight.com,https://enginsight.com/de/jobs/,own,,2,0,0,0,added,sec_de
+eperi,Darmstadt,DE,cloud data encryption gateway,eperi.com,https://eperi.com/de/inside-eperi/karriere/,own,,0,0,0,0,added,sec_de
+ESET Deutschland GmbH,Jena,DE,Endpoint security (German office),eset.com,https://www.eset.com/us/about/careers/,workday,jobs.eset.com/en-US/ESET_External,0,0,0,0,added,sec_mix
+Fox-IT,Delft,NL,"Forensics, threat intelligence, security services",fox-it.com,https://nccgroup.pinpointhq.com/,other,nccgroup,0,0,0,0,added,uk_nl
+"Horst Görtz Institute for IT Security (HGI, Ruhr-Universität Bochum)",Bochum,DE,university security research institute,hgi.rub.de,https://casa.rub.de/jobs,other,,3,0,0,0,added,gaps
+Hunt & Hackett,Den Haag,NL,"MDR, incident response and threat intelligence",huntandhackett.com,https://www.huntandhackett.com/jobs,own,huntandhackett.com,0,0,0,0,added,gaps
+ISEC7,Hamburg,DE,"mobile and endpoint security, UEM",isec7.com,https://www.isec7.com/en/about-us/careers,own,,0,0,0,0,added,gaps
+ITC Secure,London,GB,managed security services and consulting,itcsecure.com,https://itcsecure.bamboohr.com/jobs/,bamboohr,itcsecure,1,0,0,0,added,gaps
+Karamba Security,Ramat Gan,IL,Automotive ECU security,karambasecurity.com,https://www.karambasecurity.com/careers,none,,0,0,0,0,added,sec_mix
+Kernkonzept,Dresden,DE,secure microkernel operating systems (L4Re),kernkonzept.com,https://www.kernkonzept.com/career/,own,,1,0,0,0,added,gaps
+MetaCompliance,Derry,GB,security awareness and human risk management,metacompliance.com,https://www.metacompliance.com/careers,own,metacompliance.com,0,0,0,0,added,gaps
+Mindgard,London,GB,AI security and red teaming,mindgard.ai,https://mindgard.ai/careers,none,,0,0,0,0,added,gaps
+Net at Work GmbH (NoSpamProxy),Paderborn,DE,Email security and encryption,nospamproxy.de,https://nospamproxy-gmbh.jobs.personio.com/,personio,nospamproxy-gmbh.com,3,0,0,0,added,sec_mix
+Nitrokey,Berlin,DE,hardware security keys and open-source encryption,nitrokey.com,https://www.nitrokey.com/de/karriere,own,,0,0,0,0,added,sec_de
+Orpheus Cyber,London,GB,cyber threat intelligence,orpheus-cyber.com,https://orpheus-cyber.com/cyber-security-jobs-careers/,none,,1,0,0,0,added,gaps
+Panaseer,London,GB,Continuous security controls analytics,panaseer.com,https://careers.panaseer.com/jobs,teamtailor,careers.panaseer.com,0,0,0,0,added,uk_nl
+Pen Test Partners,UK (city unverified),GB,Penetration testing,pentestpartners.com,https://www.pentestpartners.com/about-us/careers/,own,,1,0,0,0,added,uk_nl
+PHYSEC,Ilmenau,DE,physical-layer security,physec.de,https://www.physec.de/physec/karriere/stellenausschreibungen/,own,,1,0,0,0,added,sec_de
+Push Security,London,GB,browser-based identity security,pushsecurity.com,https://pushsecurity.com/careers,own,pushsecurity.com,3,0,0,0,added,gaps
+QuoIntelligence,Frankfurt am Main,DE,cyber threat intelligence,quointelligence.eu,https://jobs.quointelligence.eu/jobs,teamtailor,jobs.quointelligence.eu,1,0,0,0,added,gaps
+Red Sift,London,GB,"Email and domain security, cloud security",redsift.com,https://careers.redsift.com/jobs,teamtailor,careers.redsift.com,2,0,0,0,added,uk_nl
+Rhebo,Leipzig,DE,OT and industrial network security,rhebo.com,https://join.com/companies/rhebo,join,rhebo,0,0,0,0,added,sec_de
+Searchlight Cyber,Portsmouth,GB,dark-web intelligence and attack surface management,slcyber.io,https://searchlight.bamboohr.com/careers,bamboohr,searchlight,0,0,0,0,added,gaps
+Securosys SA,Zurich,CH,HSM and cloud key management,securosys.com,https://www.securosys.com/en/career,own,,0,0,0,0,added,sec_mix
+secuvera,Gäufelden,DE,pentesting and security evaluation consultancy,secuvera.de,https://www.secuvera.de/karriere,own,,1,0,0,0,added,gaps
+SGS Brightsight,Delft,NL,security evaluation lab and certification,brightsight.com,https://www.brightsight.com/careers,own,brightsight.com,0,0,0,0,added,gaps
+Skymatic (Cryptomator),Hamburg,DE,client-side cloud encryption,cryptomator.org,https://skymatic.de/jobs/,own,,0,0,0,0,added,sec_de
+Tenzir,Berlin,DE,security data pipelines,tenzir.com,https://tenzir.com/company/careers,own,,0,0,0,0,added,sec_de
+Tresorit AG,Zurich,CH,End-to-end encrypted cloud storage,tresorit.com,https://tresorit.com/careers,other,tresorit,0,0,0,0,added,sec_mix
+Unosecur,Berlin,DE,cloud identity threat detection and response,unosecur.com,https://www.unosecur.com/careers,reczee,unosecur,4,0,0,0,added,sec_de
+Veridos,München,DE,identity documents and ID systems,veridos.com,https://www.veridos.com/en/careers/,own,,1,0,0,0,added,sec_de
+Verimi,Berlin,DE,digital identity and ID wallet,verimi.de,https://verimi.de/karriere/,none,,0,0,0,0,added,gaps
+Zerocopter,Amsterdam,NL,Crowd-sourced security testing and bug bounty,zerocopter.com,https://zerocopter.com/zerocopter/careers-at-zerocopter,own,zerocopter,1,0,0,0,added,uk_nl
+Zivver,Amsterdam (unverified),NL,Secure email and data protection,zivver.com,https://www.zivver.com/careers-at-zivver,other,kiteworks,0,0,0,0,added,uk_nl
+Eviden Cybersecurity (Atos),Munich,DE,Cybersecurity services and HSMs,eviden.com,https://www.eviden.com/en/careers,other,,310,185,6,68,held back: 310 jobs listed from an own page: check it is one company,sec_mix
+ATHENE,Darmstadt,DE,cybersecurity research centre,athene-center.de,https://www.athene-center.de/karriere,other,,329,165,0,20,held back: 329 jobs listed from an own page: check it is one company,sec_de
+Fraunhofer FKIE,Bonn,DE,cyber defence research institute,fkie.fraunhofer.de,https://www.fkie.fraunhofer.de/de/karriere.html,other,,329,165,0,22,held back: 329 jobs listed from an own page: check it is one company,gaps
+Fraunhofer SIT,Darmstadt,DE,security research institute,sit.fraunhofer.de,https://jobs.fraunhofer.de/search/?optionsFacetsDD_customfield4=SIT+-+Sichere+Informationstechnologie,other,SIT - Sichere Informationstechnologie,329,165,0,20,held back: 329 jobs listed from an own page: check it is one company,sec_de
+ETAS GmbH,Stuttgart,DE,Automotive embedded software and security,etas.com,https://www.etas.com/en/about-etas/careers-at-etas/careers/job-offers-worldwide/,other,ETAS,482,73,14,51,held back: 482 jobs listed from an own page: check it is one company,sec_mix
+Ory Corp,Berlin,DE,Open-source identity and access management,ory.sh,https://www.ory.sh/jobs,personio,ory.de,5,3,0,0,"held back: 3 of 3 shown jobs are on other sites, e.g. https://www.ory.com/jobs",sec_mix
+Allgeier CyRis GmbH,Munich,DE,Cybersecurity consulting and managed services,allgeier.com,https://www.allgeier-cyris.de/karriere/,own,,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",sec_mix
+AppCheck,Leeds,GB,vulnerability scanning,appcheck-ng.com,https://www.appcheck-ng.com/careers/,rippling,appcheck-limited,,,,,blocked,gaps
+Armis,San Francisco,US,Asset and OT/IoT security,armis.com,https://www.armis.com/careers,,,,,,,blocked,sec_mix
+AV-TEST,Magdeburg,DE,security software testing institute,av-test.org,https://www.av-test.org/de/institut/jobs/,greenhouse,sitsgroup,,,,,already in attempt-1,gaps
+Avira,Tettnang,DE,consumer and business security software,avira.com,https://www.avira.com/de/company-careers,own,,,,,,blocked,sec_de
+BlueVoyant UK,London (unverified),GB,"Managed detection and response, UK arm",bluevoyant.com,https://www.bluevoyant.com/careers,own,,,,,,blocked,uk_nl
+Bridewell,London (unverified),GB,SOC and managed security,bridewellconsulting.com,https://apply.workable.com/bridewell,workable,bridewell,,,,,ok (workable),uk_nl
+Callsign,London,GB,Identity and fraud prevention,callsign.com,https://apply.workable.com/callsign,workable,callsign,,,,,ok (workable),uk_nl
+CISPA Helmholtz Center for Information Security,Saarbrücken,DE,security research centre,cispa.de,,,,,,,,already in attempt-1,sec_de
+Code Intelligence,Bonn,DE,fuzzing and software testing,code-intelligence.com,https://code-intelligence.com,own,,,,,,blocked,sec_de
+comforte AG,Wiesbaden,DE,data security and tokenization software,comforte.com,https://comforte.com/company/career,other,,,,,,blocked,gaps
+Comsecuris GmbH,Berlin,DE,Automotive and embedded security research,comsecuris.com,,none,,,,,,no careers page,sec_mix
+Corero Network Security,Marlow,GB,DDoS protection,corero.com,https://careers.corero.com/,teamtailor,careers.corero.com,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",gaps
+CryptoNext Security,Paris,FR,Post-quantum cryptography library,cryptonext-security.com,https://apply.workable.com/cryptonext-security/,workable,cryptonext-security,,,,,ok (workable),sec_mix
+Cure53,Berlin,DE,security audits and code review,cure53.de,,none,,,,,,no careers page,sec_de
+Cyberagentur (Agentur für Innovation in der Cybersicherheit),Halle (Saale),DE,federal cybersecurity research agency,cyberagentur.de,https://www.cyberagentur.de/karriere/stellenangebote/,own,cyberagentur.de,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",gaps
+CyberSmart,UK (city unverified),GB,Cyber security for SMEs,cybersmart.co.uk,https://cybersmart.recruit.charliehr.com/careers,other,cybersmart,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",uk_nl
+Darktrace,London,GB,"AI cyber defence, network detection",darktrace.com,https://www.darktrace.com/de/careers,workday,darktrace/wd3/DarktaceExternal,,,,,blocked,uk_nl
+DataGuard,München,DE,information security and privacy compliance platform,dataguard.com,,,,,,,,already in attempt-1,gaps
+Deutsche Telekom Security,Bonn,DE,managed security services,telekom.com,,none,,,,,,already in attempt-1,sec_de
+EclecticIQ,Rotterdam (unverified),NL,Threat intelligence platform,eclecticiq.com,https://eclecticiq.bamboohr.com/careers/list,bamboohr,eclecticiq,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",uk_nl
+Edgeless Systems,Bochum,DE,confidential computing software,edgeless.systems,,,,,,,,already in attempt-1,gaps
+esatus AG,Langen (Hessen),DE,IAM and digital identity,esatus.com,,none,,,,,,no careers page,gaps
+Eye Security,Rotterdam (unverified),NL,Attack surface management and MDR,eye.security,,none,,,,,,blocked,uk_nl
+Featurespace,Cambridge,GB,"Fraud prevention, adaptive ML",featurespace.com,,,,,,,,already in attempt-1,uk_nl
+Forescout Technologies,San Jose,US,Device and OT security,forescout.com,https://www.forescout.com/company/careers/,none,,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",sec_mix
+FTAPI Software,München,DE,secure file and data exchange,ftapi.com,,,,,,,,already in attempt-1,gaps
+G DATA CyberDefense,Bochum,DE,endpoint security and antivirus,gdata.de,,none,,,,,,already in attempt-1,sec_de
+GB Group (GBG),Chester,GB,Identity verification and location data,gbgplc.com,https://apply.workable.com/gbg,workable,gbg,,,,,blocked (workable),uk_nl
+genua,Kirchheim bei München,DE,high-assurance firewalls and network security,genua.de,https://jobs.genua.de/search,successfactors,jobs.genua.de,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",sec_de
+Giesecke+Devrient,München,DE,"secure banknotes, SIM and identity technology",gi-de.com,,,,,,,,already in attempt-1,sec_de
+Glasswall,UK (city unverified),GB,File sanitisation (content disarm),glasswall.com,https://careers.glasswall.com/,own,,,,,,blocked,uk_nl
+Greenbone,Osnabrück,DE,vulnerability management (OpenVAS),greenbone.net,,none,,,,,,already in attempt-1,sec_de
+Hack The Box,London,GB,Cyber training and ranges,hackthebox.com,https://apply.workable.com/hack-the-box-ltd,workable,hack-the-box-ltd,,,,,ok (workable),uk_nl
+Hackmanit,Bochum,DE,penetration testing and security research,hackmanit.de,,none,,,,,,site down,sec_de
+Hanko GmbH,Berlin,DE,Passkey and passwordless authentication,hanko.io,,none,,,,,,no careers page,sec_mix
+Hensoldt,Taufkirchen,DE,defence electronics incl. cyber and sensors,hensoldt.net,,,,,,,,already in attempt-1,sec_de
+Hornetsecurity,Hannover,DE,cloud email security and backup,hornetsecurity.com,,none,,,,,,already in attempt-1,sec_de
+IDnow,München,DE,identity verification,idnow.io,,,,,,,,already in attempt-1,sec_de
+Intruder,Southampton,GB,Vulnerability scanning,intruder.io,https://intruder.io/careers,own,,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",uk_nl
+Irdeto,Hoofddorp (unverified),NL,Device and content security,irdeto.com,https://irdeto.com/careers,other,,,,,,already in attempt-1,uk_nl
+KASTEL Security Research Labs (KIT),Karlsruhe,DE,security research center,kastel-labs.de,https://kastel-labs.de/career/,own,,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",gaps
+Kigen,London,GB,eSIM and IoT device security,kigen.co,https://kigen.com/company/careers/open-positions/,own,,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",uk_nl
+KOBIL,Worms,DE,mobile identity and authentication security,kobil.com,,none,,,,,,no careers page,gaps
+Kudelski Security,Cheseaux-sur-Lausanne,CH,Security services and IoT security,kudelskisecurity.com,https://www.kudelskisecurity.com/company/career,other,nagra,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",sec_mix
+Limes Security,unverified,DE,automotive and embedded security,limes-security.com,,none,,,,,,site down,sec_de
+Link11,Frankfurt am Main,DE,DDoS protection and web security,link11.com,,none,,,,,,already in attempt-1,sec_de
+Maltego Technologies,München,DE,OSINT and cyber investigations platform,maltego.com,https://maltego.jobs.personio.de/?language=en,personio,maltego.de,,,,,already in attempt-1,gaps
+Materna Virtual Solution,München,DE,secure mobile communications (SecurePIM),virtual-solution.com,,,,,,,,already in attempt-1,gaps
+Mondoo,Berlin,DE,vulnerability and exposure management,mondoo.com,,,,,,,,not looked up,gaps
+MTG AG,Darmstadt,DE,PKI and cryptographic key management,mtg.de,https://mtg-ag.jobs.personio.de/?language=de,personio,mtg-ag.de,,,,,already in attempt-1,gaps
+Myra Security,München,DE,managed DDoS protection and WAF,myrasecurity.com,https://myra.jobs.personio.de/,personio,myra.de,,,,,already in attempt-1,sec_de
+Neodyme,Garching bei München,DE,"security audits, pentests and research",neodyme.io,,none,,,,,,no careers page,gaps
+Netacea,London,GB,Bot and fraud detection,netacea.com,https://netacea.com/careers,workable,netacea-1,,,,,ok (workable),uk_nl
+NetBird,Berlin,DE,open-source zero-trust networking and VPN,netbird.io,,,,,,,,already in attempt-1,gaps
+Netcraft,Bath,GB,Anti-phishing and brand protection,netcraft.com,,,,,,,,already in attempt-1,uk_nl
+Nextron Systems,Frankfurt am Main,DE,threat detection and compromise assessment software (THOR),nextron-systems.com,https://www.nextron-systems.com/jobs/,other,,,,,,blocked,gaps
+NSIDE Attack Logic,München,DE,"red teaming, phishing and pentests",unverified,,none,,,,,,no careers page,sec_de
+ondeso,Regensburg,DE,OT endpoint security and management,ondeso.com,https://www.ondeso.com/unternehmen/karriere/stellenangebote,own,,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",gaps
+ONEKEY,Düsseldorf,DE,"product and firmware security, CRA compliance platform",onekey.com,https://onekey.com/careers,other,,,,,,blocked,gaps
+Perseus Technologies,Berlin,DE,fraud and cyber threat prevention,perseus-tech.com,https://www.perseus-tech.com,own,,,,,,blocked,sec_de
+Phoenix Contact Cyber Security,Blomberg,DE,OT security products and services,phoenixcontact.com,https://www.phoenixcontact.com/de-de/karriere,own,,,,,,blocked,sec_de
+PlaxidityX (formerly Argus Cyber Security),Tel Aviv,IL,Automotive cybersecurity,plaxidityx.com,https://plaxidityx.com/company/careers/,own,,,,,,blocked,sec_mix
+PortSwigger,UK (city unverified),GB,Web security testing (Burp Suite),portswigger.net,https://apply.workable.com/portswigger,workable,portswigger,,,,,ok (workable),uk_nl
+PQShield Ltd,Oxford,GB,Post-quantum cryptography IP and software,pqshield.com,,none,,,,,,already in attempt-1,sec_mix
+procilon,Taucha (Leipzig),DE,"PKI, encryption and identity software",procilon.com,,none,,,,,,blocked,gaps
+QinetiQ,Farnborough,GB,Defence technology and cyber,qinetiq.com,,,,,,,,already in attempt-1,uk_nl
+Quorum Cyber,London,GB,SOC and threat detection,quorumcyber.com,https://www.quorumcyber.com/careers,own,,,,,,blocked,uk_nl
+Recurity Labs,Berlin,DE,security research and pentesting,recurity-labs.com,,none,,,,,,no careers page,sec_de
+Redteam Pentesting,Aachen,DE,penetration testing,redteam-pentesting.de,,none,,,,,,no careers page,sec_de
+Retarus GmbH,Munich,DE,Email security and messaging services,retarus.com,https://www.retarus.com/careers/,other,retarus-learning,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",sec_mix
+Risk Ident,Hamburg,DE,fraud prevention software,riskident.com,,,,,,,,already in attempt-1,gaps
+Rohde & Schwarz Cybersecurity,München,DE,network encryption and secure communications,rohde-schwarz.com,,none,,,,,,already in attempt-1,sec_de
+Roke,Romsey,GB,Defence and cyber engineering,roke.co.uk,https://www.roke.co.uk/careers/current-roles/,own,,,,,,blocked,uk_nl
+SECUINFRA,Berlin,DE,"incident response, forensics and SOC services",secuinfra.com,https://secuinfra.jobs.personio.de/?language=de,personio,secuinfra.de,,,,,already in attempt-1,gaps
+secunet Security Networks,Essen,DE,"government and critical infrastructure security, crypto",secunet.com,,none,,,,,,already in attempt-1,sec_de
+SenseOn,London,GB,AI security operations platform,senseon.io,https://senseon.io/careers,none,,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",gaps
+Snyk,London,GB,"Developer security (SCA, SAST, container)",snyk.io,,,,,,,,already in attempt-1,uk_nl
+Sophos GmbH,Wiesbaden,DE,"Endpoint, network and managed security",sophos.com,,none,,,,,,already in attempt-1,sec_mix
+SoSafe,Berlin,DE,security awareness training and phishing simulation,sosafe.de,,none,,,,,,already in attempt-1,sec_de
+SureCloud,Reading,GB,GRC software,surecloud.com,,none,,,,,,no careers page,gaps
+Tesorion,UK? no: Netherlands (city unverified),NL,Cybersecurity services,tesorion.nl,https://www.tesorion.nl/vacatures,other,,,,,,blocked,uk_nl
+ThreatFabric,Amsterdam,NL,Mobile banking threat intelligence,threatfabric.com,https://www.threatfabric.com/jobs,own,,,,,,blocked,uk_nl
+TrustLayer,Basingstoke,GB,"email, web and cloud security",trustlayer.co.uk,https://trustlayer.co.uk/careers/,own,trustlayer.co.uk,,,,,blocked,gaps
+TrustSpace,Berlin,DE,ISMS software and information security consulting,trustspace.io,,none,,,,,,no careers page,gaps
+Tuta (Tutanota),Hannover,DE,end-to-end encrypted email,tuta.com,,none,,,,,,already in attempt-1,sec_de
+TXOne Networks,Taipei,TW,OT endpoint and network security,txone.com,,none,,,,,,no careers page,sec_mix
+TÜV Informationstechnik (TÜVIT),Essen,DE,"security evaluation, testing and certification",tuvit.de,https://tuvit.de/de/karriere/,own,,,,,,"held back: the jobs read are menu, product, blog or report links; the real job list loads by script or sits elsewhere",gaps
+VicOne,Taipei,TW,Automotive cybersecurity,vicone.com,,none,,,,,,no careers page,sec_mix
+VMRay,Bochum,DE,malware sandbox and phishing analysis software,vmray.com,,none,,,,,,blocked,gaps
+WebID Solutions,Berlin,DE,online identity verification,webid-solutions.com,https://webid-solutions.career.softgarden.de/,softgarden,webid-solutions,,,,,already in attempt-1,gaps
+Wire Swiss GmbH,Zurich,CH,Secure messaging and collaboration,wire.com,,none,,,,,,already in attempt-1,sec_mix
+Yoti,London,GB,Digital identity and age verification,yoti.com,,,,,,,,already in attempt-1,uk_nl
+Zertificon Solutions,Berlin,DE,email and file encryption,zertificon.com,,,,,,,,already in attempt-1,gaps
