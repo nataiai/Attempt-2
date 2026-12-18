@@ -1,0 +1,185 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+tomedo (Zollsoft),unverified,DE,practice software,zollsoft.de,https://zollsoft.jobs.personio.de/,personio,zollsoft.de,66,38,36,0,added,medtech_sw
+Agfa HealthCare Deutschland,Bonn,DE,radiology and clinical imaging IT,agfahealthcare.com,https://careers.agfa.com/search/?optionsFacetsDD_customfield4=HealthCare,successfactors,careers.agfa.com,67,24,0,19,added,medtech_sw
+Baxter Deutschland,Unterschleißheim,DE,infusion and renal care products,baxter.de,https://jobs.baxter.com/,workday,baxter/wd1/baxter,259,20,3,17,added,medtech_sw
+Getinge (Maquet),Rastatt,DE,"intensive-care, cardiopulmonary and surgical devices; German R&D sites",getinge.com,https://careers.getinge.com/,other,,145,19,5,12,added,gaps
+Philips,Amsterdam,NL,medical devices and health-tech software (large group),philips.com,https://www.careers.philips.com/global/en/search-results,other,careers.philips.com,191,16,3,14,added,uk_nl
+WS Audiology,Erlangen,DE,"hearing aids (Signia, Widex); large R&D site in Erlangen",wsa.com,https://careers.wsa.com/jobs,teamtailor,careers.wsa.com,100,16,2,14,added,gaps
+AOK Systems,Bonn,DE,core software for statutory health insurers (AOK),aok-systems.de,https://karriere.aok-systems.de/de/jobs,other,karriere.aok-systems.de,20,15,15,0,added,gaps
+Eucalyptus,Berlin,DE,digital health and telehealth provider,eucalyptus.health,https://www.eucalyptus.health/careers,own,,37,14,1,13,added,digital_health_de
+Erbe Elektromedizin,Tübingen,DE,electrosurgery and argon devices,erbe-med.com,https://en.erbegroup.com/en-en/career/jobs/,own,,54,11,0,4,added,medtech_sw
+gematik,Berlin,DE,"national digital health agency (telematics infrastructure, e-prescription, ePA)",gematik.de,https://www.gematik.de/stellenangebote,own,,30,10,10,0,added,gaps
+Karl Storz,Tuttlingen,DE,endoscopy and OR integration software,karlstorz.com,https://career.karlstorz.com/,successfactors,career2.successfactors.eu,44,10,3,8,added,medtech_sw
+KLS Martin Group,Tuttlingen,DE,"surgical instruments, lasers and 3D surgical planning",klsmartin.com,https://www.klsmartin.com/de/karriere/stellenangebote/,own,,32,10,0,0,added,gaps
+Clinisys,Woking,GB,laboratory information systems (LIS/LIMS),clinisys.com,https://careers.clinisys.com/jobs,teamtailor,careers.clinisys.com,39,9,0,7,added,gaps
+Dentsply Sirona Deutschland,Bensheim,DE,dental imaging and CAD/CAM software,dentsplysirona.com,https://www.dentsplysirona.com/en-us/why-ds/careers-/job-opportunities.html,successfactors,careers.dentsplysirona.com,144,9,2,7,added,medtech_sw
+Flo Health,London,GB,women's health tracking app,flo.health,https://flo.health/careers-listing,greenhouse,flohealth,39,9,0,9,added,uk_nl
+Abbott Deutschland,Wiesbaden,DE,"diagnostics, devices and glucose monitoring",abbott.de,https://www.jobs.abbott/us/en,workday,abbott/wd5/abbottcareers,154,8,0,8,added,medtech_sw
+Löwenstein Medical,Bad Ems,DE,ventilation and sleep-therapy devices,loewensteinmedical.com,https://www.loewensteinmedical.com/de-de/karriere/stellenangebote/,own,,14,8,0,0,added,gaps
+opta data,Essen,DE,billing and software for healthcare providers,optadata.de,https://karriere.optadata.de/search,other,optadata,29,8,8,0,added,gaps
+TPP (The Phoenix Partnership),Leeds,GB,clinical IT systems for UK healthcare,tpp-uk.com,https://tpp-careers.com/roles,own,,10,8,0,8,added,uk_nl
+PHARMATECHNIK,Starnberg,DE,software for pharmacies and practices,pharmatechnik.de,https://pharmatechnik-karriere.softgarden.io/de/vacancies,softgarden,pharmatechnik-karriere,32,7,7,0,added,gaps
+Numan,London,GB,men's health telehealth,numan.com,https://jobs.eu.lever.co/numan,lever,numan,12,6,0,6,added,uk_nl
+Proximie,London,GB,operating-room connectivity and surgical data platform,proximie.com,https://proximie.com/careers,own,proximie.com,12,6,0,5,added,gaps
+KaVo Dental,Biberach an der Riß,DE,dental treatment units and instruments,kavo.com,https://www.kavo.com/de-de/karriere/stellenangebote-bei-kavo-dental,own,,18,5,3,3,added,gaps
+solutio,Holzgerlingen,DE,dental practice management software (charly),solutio.de,https://karriere.solutio.de/,own,,6,5,5,0,added,gaps
+Fresenius,Bad Homburg,DE,medtech and care provider,fresenius.com,https://karriere.fresenius.de/en-US,own,,20,4,3,0,added,digital_health_de
+Oviva,London,GB,nutrition and metabolic therapy platform with German DiGA,oviva.com,https://oviva.com/global/en/career/,ashby,oviva,31,4,1,3,added,digital_health_de
+Sanday,Utrecht,NL,primary-care software (GP information systems),sanday.com,https://werkenbij.sanday.com/,recruitee,sanday,6,4,0,0,added,gaps
+Caspar Health,Berlin,DE,"digital rehab, aftercare and prevention platform",caspar-health.de,https://goreha.jobs.personio.de/,personio,goreha.de,4,3,3,1,added,gaps
+NOVENTI Health,Munich,DE,billing and software for pharmacies and health professions,noventi.de,https://www.noventi.de/karriere/jobboerse/,own,,11,3,2,0,added,gaps
+Cambridge Cognition,Cambridge,GB,digital cognitive assessments and eCOA for CNS trials,cambridgecognition.com,https://careers.cambridgecognition.com/jobs,teamtailor,careers.cambridgecognition.com,5,2,0,2,added,gaps
+DAMPSOFT,Damp,DE,dental practice software,dampsoft.de,https://www.dampsoft.de/unternehmen/karriere,own,,8,2,0,0,added,gaps
+gkv informatik,Wuppertal,DE,IT service provider for statutory health insurers,gkvi.de,https://www.gkvi.de/karriere,own,,4,2,0,0,added,gaps
+Limbic,London,GB,AI conversational mental health support,limbic.ai,https://jobs.ashbyhq.com/limbic,ashby,limbic,7,2,0,2,added,uk_nl
+Owkin,London,GB,AI for clinical research and biology,owkin.com,https://jobs.ashbyhq.com/owkin,ashby,owkin,7,2,2,2,added,uk_nl
+Richard Wolf,Knittlingen,DE,endoscopy and surgical systems,richard-wolf.com,https://jobs.richard-wolf.com/RW,successfactors,RW,14,2,0,0,added,medtech_sw
+Vektis,Zeist,NL,healthcare data and business intelligence,vektis.nl,https://werkenbij.vektis.nl/,own,,2,2,0,0,added,gaps
+DocCheck,Cologne,DE,medical information portal and data,doccheck.com,https://karriere.doccheck.com/en/our-jobs/,own,,11,1,1,0,added,medtech_sw
+Doccla,London,GB,virtual wards and remote patient monitoring,doccla.com,https://careers.doccla.com/jobs,teamtailor,careers.doccla.com,5,1,0,1,added,gaps
+OCULUS Optikgeräte,Wetzlar,DE,ophthalmic diagnostic devices,oculus.de,https://www.oculus.de/karriere,own,,18,1,0,0,added,gaps
+Optellum,Oxford,GB,AI lung cancer decision support,optellum.com,https://optellum.com/careers,own,,2,1,0,1,added,uk_nl
+Optos,Dunfermline,GB,ultra-widefield retinal imaging devices,optos.com,https://careers.optos.com/,own,optos.com,10,1,0,1,added,gaps
+Otto Bock,Duderstadt,DE,"prosthetics, orthotics, digital mobility",ottobock.com,https://jobs.ottobock.com/,successfactors,,25,1,1,0,added,medtech_sw
+Preventicus,Jena,DE,AI stroke screening,preventicus.com,https://www.preventicus.com/ueber-preventicus/jobs/,own,,3,1,1,0,added,medtech_sw
+PTW,Freiburg im Breisgau,DE,dosimetry for radiotherapy and diagnostic imaging,ptwdosimetry.com,https://www.ptwdosimetry.com/en/about/career-ptw/current-job-vacancies,personio,ptw-freiburg-gmbh.de,4,1,1,0,added,gaps
+SCHWIND eye-tech-solutions,Kleinostheim,DE,excimer and femtosecond lasers for eye surgery,eye-tech-solutions.com,https://www.eye-tech-solutions.com/de/unternehmen/jobs-und-karriere,own,,3,1,0,0,added,gaps
+TeleClinic,Munich,DE,telemedicine clinic,teleclinic.com,https://jobs.teleclinic.com/de/,other,jobs.teleclinic.com,4,1,0,0,added,digital_health_de
+Tiplu,Hamburg,DE,"AI software for hospital coding, medical controlling and interoperability",tiplu.de,https://www.tiplu.de/jobs/,own,,4,1,0,0,added,gaps
+VISUS Health IT,Bochum,DE,PACS and medical image/data management (JiveX),visus.com,https://www.visus.com/karriere.html,own,,2,1,0,0,added,gaps
+Vivira Health Lab,Berlin,DE,digital therapy apps (DiGA),vivira.de,https://vivira.com/karriere,personio,vivira.de,7,1,1,0,added,digital_health_de
+ADG (Apotheken-Dienstleistungsgesellschaft),Mannheim,DE,pharmacy software and hardware,adg.de,https://www.adg.de/unternehmen/karriere/stellenangebote,own,,0,0,0,0,added,gaps
+Berlin Heart,Berlin,DE,ventricular assist devices,berlinheart.de,https://www.berlinheart.de/karriere,other,berlin-heart,0,0,0,0,added,gaps
+Birdie,London,GB,home-care management software,birdie.care,https://www.birdie.care/join-us,ashby,birdie,3,0,0,0,added,gaps
+Castor EDC,Amsterdam,NL,electronic data capture for clinical research,castoredc.com,https://careers.castoredc.com/,other,castoredc,0,0,0,0,added,uk_nl
+Climedo Health,Freiburg im Breisgau,DE,eClinical and clinical trial software,climedo.de,https://climedo.de/karriere/,personio,climedo.de,3,0,0,0,added,digital_health_de
+Clue (BioWink),Berlin,DE,period and health tracking app,helloclue.com,https://helloclue.com/careers,own,,0,0,0,0,added,digital_health_de
+Delft Imaging,'s-Hertogenbosch,NL,X-ray systems and AI TB screening (CAD4TB),delftimaging.com,https://delftimaging.com/careers/,own,delftimaging.com,0,0,0,0,added,gaps
+Dürr Dental,Bietigheim-Bissingen,DE,dental equipment and imaging software,duerrdental.com,https://www.duerrdental.com/de/DE/karriere/stellenangebote/,other,duerr-dental,6,0,0,0,added,gaps
+elea health,Hamburg,DE,AI workflow and documentation system for pathology and clinics,elea.health,https://www.elea.health/careers,own,,0,0,0,0,added,gaps
+Elekta GmbH,Hamburg,DE,radiotherapy and treatment-planning software,elekta.com,https://www.elekta.com/careers/,workday,elekta/wd3/<site not read>,0,0,0,0,added,medtech_sw
+Enlivio Health,Leeds,GB,GP clinical systems and health data (EMIS products),enliviohealth.com,https://www.enliviohealth.com/about-us/careers,own,enliviohealth.com,0,0,0,0,added,gaps
+Fernarzt.com,Berlin,DE,telemedicine provider,fernarzt.com,https://fernarzt.jobs.personio.de/,personio,fernarzt.de,0,0,0,0,added,gaps
+Floy,Munich,DE,AI for radiology (opportunistic screening on CT/MRI),floy.com,https://floy.jobs.personio.com/,personio,floy.com,4,0,0,0,added,gaps
+gesund.de,Munich,DE,e-prescription and local-pharmacy app platform,gesund.de,https://gesundde.jobs.personio.de/,personio,gesundde.de,2,0,0,0,added,gaps
+HealthHero,London,GB,digital-first clinic (telehealth GP and mental-health services),healthhero.com,https://www.healthhero.com/careers,own,healthhero.com,1,0,0,0,added,gaps
+Heartbeat Medical,Berlin,DE,patient-reported outcomes and real-world evidence software,heartbeat-med.com,https://heartbeat-med.jobs.personio.de/,personio,heartbeat-med.de,1,0,0,0,added,gaps
+ID Berlin (ID Information und Dokumentation im Gesundheitswesen),Berlin,DE,"clinical coding, medical controlling and medication software",id-berlin.de,https://www.id-berlin.de/unternehmen/karriere/,own,,0,0,0,0,added,gaps
+IMS MAXIMS,Milton Keynes,GB,open-source EPR and patient administration software,imsmaxims.com,https://www.imsmaxims.com/careers,own,imsmaxims.com,0,0,0,0,added,gaps
+Insight Health,Waldems,DE,healthcare market data and analytics,insight-health.de,https://www.insight-health.de/deu_de/ueber-uns/karriere.html,own,,0,0,0,0,added,gaps
+Jameda,Munich,DE,doctor search and review portal,jameda.de,https://www.docplanner.com/career/,own,,7,0,0,0,added,digital_health_de
+Kranus Health,Munich,DE,urology DiGA maker,kranushealth.com,https://www.kranushealth.com/de/ueber-kranus/karriere/,own,,6,0,0,0,added,gaps
+Lecturio,Leipzig,DE,medical and nursing education platform,lecturio.com,https://www.lecturio.com/jobs/,personio,lecturio.de,0,0,0,0,added,gaps
+Lindera,Berlin,DE,fall-risk AI,lindera.de,https://lindera.zohorecruit.eu/jobs/Stellenangebote,other,lindera,0,0,0,0,added,medtech_sw
+MEDIFOX DAN,Hildesheim,DE,software for care providers and therapists,medifoxdan.de,https://www.medifoxdan.de/karriere,workday,resmed/wd3/Resmed_External_Careers,1,0,0,0,added,gaps
+MeVis Medical Solutions,Bremen,DE,medical imaging software,mevis.de,https://www.mevis.de/unternehmen/karriere,own,,2,0,0,0,added,digital_health_de
+Minddistrict,Amsterdam,NL,e-mental-health platform for care providers,minddistrict.com,https://minddistrict.homerun.co/,other,minddistrict,0,0,0,0,added,gaps
+Nervecentre Software,Wokingham,GB,EPR and mobile clinical software,nervecentresoftware.com,https://nervecentresoftware.com/careers/,own,nervecentresoftware.com,0,0,0,0,added,gaps
+OptiMedis,Hamburg,DE,"population-health management, health-data analytics and research",optimedis.de,https://optimedis.de/karriere/,own,,0,0,0,0,added,gaps
+Patchwork Health,London,GB,"NHS workforce, rostering and staff-bank software",patchwork.health,https://careers.patchwork.health/,own,patchwork.health,0,0,0,0,added,gaps
+Perspectum,Oxford,GB,quantitative MRI software for diagnosis and drug development,perspectum.com,https://careers.perspectum.com/,own,perspectum.com,1,0,0,0,added,gaps
+Pie Medical Imaging,Maastricht,NL,"cardiovascular imaging software (CAAS, 3mensio)",piemedicalimaging.com,https://piemedicalimaging.com/careers,own,piemedicalimaging.com,0,0,0,0,added,gaps
+Samedi,Berlin,DE,practice software and patient booking,samedi.de,https://careers.samedi.com/,personio,samedi.de,1,0,0,0,added,digital_health_de
+Selfapy,Berlin,DE,online therapy courses (DiGA),selfapy.de,https://www.selfapy.com/ueber-uns/karriere,own,,0,0,0,0,added,digital_health_de
+Sidekick Health Germany,Hamburg,DE,"DiGA maker (zanadio, PINK! Coach)",sidekickhealth.com,https://sidekickhealth.jobs.personio.com/,personio,sidekickhealth.com,2,0,0,0,added,gaps
+Smartpatient,Munich,DE,MyTherapy medication app and patient-support platform for pharma,smartpatient.eu,https://careers.smartpatient.eu/,recruitee,smartpatient,0,0,0,0,added,gaps
+Smith & Nephew GmbH,Hamburg,DE,wound care and orthopaedics,smith-nephew.com,https://www.smith-nephew.com/en/careers,workday,smithnephew/wd5/External,0,0,0,0,added,medtech_sw
+STRATEC,Birkenfeld,DE,automated diagnostic analyzer systems and software,stratec.com,https://www.stratec.com/career/germany/jobs,other,jobs.stratec.com,0,0,0,0,added,gaps
+T2med,Kiel,DE,doctor's practice software,t2med.de,https://entwicklung.t2med.de/#jobs,own,,1,0,0,0,added,gaps
+Temedica,Munich,DE,health-data insights and patient engagement software for pharma,temedica.com,https://temedica.jobs.personio.de/,personio,temedica.de,0,0,0,0,added,gaps
+Thriva,London,GB,at-home blood testing and health platform,thriva.co,https://thrivalimited.recruit.charliehr.com/careers,other,thrivalimited,0,0,0,0,added,uk_nl
+Thryve,Berlin,DE,health data aggregation API,thryve.health,https://thryvehealth.recruitee.com/,recruitee,thryvehealth,0,0,0,0,added,digital_health_de
+ulrich medical,Ulm,DE,spine implants and contrast-media injectors,ulrichmedical.com,https://www.ulrichmedical.com/de/karriere/stellenangebote,own,,1,0,0,0,added,gaps
+Unmind,London,GB,workplace mental-health platform,unmind.com,https://unmind.com/unmind-careers,ashby,unmind,1,0,0,0,added,gaps
+Wellster Healthtech Group,Munich,DE,"telemedicine platforms (GoSpring, GoLighter, MySummer)",wellsterhealth.com,https://wellsterhealth.com/career,recruitee,wellsterhealthtechgroup,3,0,0,0,added,gaps
+Wysa,London,GB,AI mental-health app,wysa.com,https://www.wysa.com/careers,own,wysa.com,0,0,0,0,added,gaps
+Leica Microsystems,Wetzlar,DE,microscopy and digital pathology,leica-microsystems.com,https://jobs.danaher.com/global/en/leica-microsystems,other,leica-microsystems,373,44,2,42,held back: 373 jobs listed from an own page: check it is one company,medtech_sw
+GE HealthCare Deutschland,Solingen,DE,"imaging, monitoring and digital health software",gehealthcare.com,https://careers.gehealthcare.com/global/en,other,gehealthcare,375,42,1,28,held back: 375 jobs listed from an own page: check it is one company,medtech_sw
+WEINMANN Emergency,Hamburg,DE,emergency ventilation and defibrillation devices,weinmann-emergency.com,https://www.weinmann-emergency.com/career/job-offers,own,,9,3,3,0,"held back: 3 of 3 shown jobs are on other sites, e.g. https://short.sg/j/68178216",gaps
+Accurx,London,GB,clinical messaging and workflow software for NHS GP practices,accurx.com,,,,,,,,already in attempt-1,uk_nl
+Ada Health,Berlin,DE,AI symptom checker and health assistant,ada.com,,known,,,,,,already in attempt-1,digital_health_de
+Aignostics,Berlin,DE,AI for digital pathology,aignostics.com,,known,,,,,,already in attempt-1,digital_health_de
+alcedis,unverified,DE,clinical-trial software,alcedis.de,,,,,,,,site down,medtech_sw
+AMBOSS,Berlin,DE,medical knowledge platform,amboss.com,,,,,,,,already in attempt-1,medtech_sw
+Ambu GmbH,Bad Nauheim,DE,single-use endoscopy devices,ambu.com,,,,,,,,blocked,medtech_sw
+Arcturis,Oxford,GB,real-world health data for drug development,arcturisdata.com,,none,,,,,,already in attempt-1,gaps
+Arthrex,Munich,DE,orthopaedic devices; German HQ and R&D in Munich,arthrex.com,,,,,,,,already in attempt-1,gaps
+Avelios Medical,Munich,DE,hospital information system (AI-native clinical platform),avelios.com,,,,,,,,already in attempt-1,gaps
+B. Braun,Melsungen,DE,medtech and hospital products,bbraun.com,,known,,,,,,already in attempt-1,digital_health_de
+BD (Becton Dickinson) Deutschland,Heidelberg,DE,medical supplies and diagnostics,bd.com,,workday,bdx/wd1/external_career_site_germany,,,,,already in attempt-1,medtech_sw
+Biotronik,Berlin,DE,cardiac devices and remote monitoring,biotronik.com,https://www.biotronik.com/en-us/careers/careers-biotronik,successfactors,career012.successfactors.eu company=C0001096615P,,,,,blocked,digital_health_de
+BITMARCK,Essen,DE,IT service provider for statutory health insurers,bitmarck.de,,,,,,,,already in attempt-1,gaps
+Bloomwell Group,Frankfurt am Main,DE,telemedicine platform for medical cannabis,bloomwell.de,,none,,,,,,already in attempt-1,gaps
+Brainlab,Munich,DE,surgical navigation and medical software,brainlab.com,,known,,,,,,already in attempt-1,digital_health_de
+Brainomix,Oxford,GB,AI stroke imaging analysis,brainomix.com,https://apply.workable.com/brainomix-2/,workable,brainomix-2,,,,,ok (workable),uk_nl
+Carl Zeiss Meditec,Jena,DE,"ophthalmic and surgical devices, digital workflows",zeiss.com,https://www.zeiss.com/career,own,,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",medtech_sw
+ChipSoft,Amsterdam,NL,hospital electronic health record software,chipsoft.nl,,none,,,,,,blocked,uk_nl
+Clinomic,Aachen,DE,"ICU and anaesthesia data platform (monaOS PDMS/AIMS, AI)",clinomic.ai,,none,,,,,,already in attempt-1,gaps
+CMR Surgical,Cambridge,GB,surgical robots (Versius),cmrsurgical.com,,,,,,,,already in attempt-1,gaps
+Cochlear Deutschland,Hannover,DE,hearing implants,cochlear.com,https://www.cochlear.com/us/en/corporate/careers,none,,,,,,no careers page,medtech_sw
+CompuGroup Medical (CGM),Koblenz,DE,practice and hospital IT software,cgm.com,,known,,,,,,already in attempt-1,digital_health_de
+Connext (Vivendi),Paderborn,DE,software for elderly care and social services,connext.de,https://karriere.connext.de/entwicklung/,own,,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Creo Medical,Chepstow,GB,surgical energy devices for endoscopy,creomedical.com,https://www.creomedical.com/en/careers,none,,,,,,no careers page,gaps
+Data4Life,Potsdam,DE,nonprofit health-data platform for research,data4life.care,,,,,,,,already in attempt-1,gaps
+Dedalus Deutschland,Hannover,DE,hospital information systems,dedalus.com,,,,,,,,already in attempt-1,medtech_sw
+deepc,Munich,DE,radiology AI platform,deepc.ai,https://deepc.ai/careers,none,,,,,,no careers page,digital_health_de
+DeepHealth,Amsterdam,NL,AI radiology and screening software,deephealth.com,,none,,,,,,already in attempt-1,gaps
+Doc Cirrus,Berlin,DE,cloud practice-management software for doctors,doc-cirrus.com,https://www.doc-cirrus.com/ueber-doc-cirrus/jobs/,personio,doc-cirrus-gmbh.de,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Doctolib,Berlin,DE,booking and telemedicine platform for practices,doctolib.de,,known,,,,,,already in attempt-1,digital_health_de
+Doctor Care Anywhere,Bristol,GB,online GP and telehealth,doctorcareanywhere.com,https://doctorcareanywhere.com/careers,workable,482466,,,,,ok (workable),uk_nl
+Draegerwerk,Lübeck,DE,medical technology,draeger.com,https://www.draeger.com/,unknown,,,,,,blocked,digital_health_de
+DrDoctor,London,GB,patient engagement platform for the NHS,drdoctor.co.uk,https://drdoctor.co.uk/careers,none,,,,,,blocked,gaps
+Elsevier Health,Amsterdam,NL,clinical content and health information software,elsevier.com,https://relx.wd3.myworkdayjobs.com/ElsevierJobs,workday,relx/wd3/ElsevierJobs,,,,,already in attempt-1,uk_nl
+Fresenius Medical Care,Bad Homburg,DE,dialysis devices and digital care software,freseniusmedicalcare.com,https://jobs.freseniusmedicalcare.com/,workday,freseniusmedicalcare/wd3/fme,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",medtech_sw
+Gaia AG,Hamburg,DE,digital health and DiGA,gaia-ag.de,https://www.gaia-ag.de/de/karriere.html,other,gaiafamily,,,,,blocked,medtech_sw
+Genomics England,London,GB,national genomic data and research service,genomicsengland.co.uk,https://www.genomicsengland.co.uk/careers/open-positions,own,genomicsengland.co.uk,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Heidelberg Engineering,Heidelberg,DE,ophthalmic imaging (OCT) devices and software,heidelbergengineering.com,,none,,,,,,blocked,gaps
+HeliosX,London,GB,"online clinic platforms (ZipHealth, MedExpress)",heliosx.com,,none,,,,,,no careers page,gaps
+HelloBetter,Frankfurt am Main,DE,digital mental health programmes (DiGA),hellobetter.de,https://www.hellobetter.de/,unknown,,,,,,blocked,digital_health_de
+Heraeus Medical,Wehrheim,DE,bone cement and medical materials,heraeus-medical.com,,,,,,,,blocked,medtech_sw
+Huma Therapeutics,London,GB,remote patient monitoring and digital health platform,huma.com,https://www.huma.com/careers,other,careers.huma.com,,,,,blocked,uk_nl
+ImFusion,Munich,DE,medical imaging software and R&D for medtech,imfusion.com,,none,,,,,,already in attempt-1,gaps
+Induction Healthcare,London,GB,"patient portal, appointment and clinical apps",inductionhealthcare.com,,none,,,,,,blocked,gaps
+Instem,Stone,GB,"software for drug research, development and clinical trials",instem.com,https://www.instem.com/careers/,none,,,,,,no careers page,gaps
+Jacobian,Munich,DE,"radiology reporting software (structured reporting, speech, AI)",jacobian.com,https://www.jacobian.com/careers,workable,jacobian,,,,,ok (workable),gaps
+Johnson & Johnson MedTech Deutschland,Norderstedt,DE,surgical devices and digital surgery,jnjmedtech.com,,,,,,,,blocked,medtech_sw
+Kaia Health,Munich,DE,digital musculoskeletal therapy app (DiGA),kaiahealth.com,https://swordhealth.com/company/careers,unknown,,,,,,blocked,digital_health_de
+Kooth,London,GB,digital mental-health services platform,kooth.com,,,,,,,,blocked,gaps
+Kry UK,London,GB,digital healthcare provider for NHS and insurers,kry.co.uk,https://kryhealthcare.teamtailor.com/jobs,teamtailor,kryhealthcare,,,,,held back: the board lists only clinical jobs in France,gaps
+Luscii,Amsterdam,NL,remote patient monitoring platform,luscii.com,,,,,,,,already in attempt-1,uk_nl
+m.Doc,Cologne,DE,patient portal and smart-hospital platform,mdoc.one,https://cgm.wd3.myworkdayjobs.com/de-DE/cgm,workday,cgm/wd3/cgm,,,,,already in attempt-1,gaps
+medatixx,unverified,DE,practice software,medatixx.de,,,,,,,,already in attempt-1,medtech_sw
+medavis,Karlsruhe,DE,radiology information system (RIS) software,medavis.com,https://www.medavis.com/,none,,,,,,blocked,gaps
+Mediaire,Berlin,DE,AI for MRI brain imaging,mediaire.de,,known,,,,,,already in attempt-1,digital_health_de
+Medtronic GmbH,Meerbusch,DE,medical devices and digital health,medtronic.com,https://www.medtronic.com/en-us/our-company/careers.html,workday,medtronic/wd1/MedtronicCareers,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",medtech_sw
+Meierhofer AG,unverified,DE,hospital information systems,meierhofer.de,,,,,,,,already in attempt-1,medtech_sw
+Mesalvo,Mannheim,DE,hospital information systems and clinical software,mesalvo.com,https://mesalvo.wd103.myworkdayjobs.com/de-DE/Mesalvo,workday,mesalvo/wd103/Mesalvo,,,,,blocked,gaps
+Mindpeak,Hamburg,DE,AI digital pathology,mindpeak.ai,,none,,,,,,already in attempt-1,gaps
+Nedap Healthcare,Groenlo,NL,care and healthcare software,nedap.com,https://www.nedap.com/en/careers/vacancies,own,,,,,,held back: the same Nedap board as nedap (semiconductor search),uk_nl
+Nelly,Berlin,DE,"patient intake, forms and payments software for practices",getnelly.de,https://www.getnelly.de/jobs,ashby,nelly,,,,,already in attempt-1,gaps
+NEXUS AG,unverified,DE,hospital and healthcare IT,nexus-ag.de,,,,,,,,already in attempt-1,medtech_sw
+nilo.health,Munich,DE,employee mental-health platform,nilohealth.com,,none,,,,,,blocked,gaps
+Olympus Deutschland,Hamburg,DE,endoscopy and medical imaging,olympus.de,,,,,,,,site down,medtech_sw
+Oracle Health Deutschland,Munich,DE,EHR software (formerly Cerner),oracle.com,,,,,,,,blocked,medtech_sw
+Pacmed,Amsterdam,NL,clinical AI decision support for hospitals,pacmed.ai,,,,,,,,already in attempt-1,uk_nl
+Patients Know Best,London,GB,personal health record platform (social enterprise),patientsknowbest.com,https://patientsknowbest.com/careers/,workable,patients,,,,,blocked (workable),gaps
+Peppy,London,GB,"employee health-benefit app (menopause, fertility, men's health)",peppy.health,,none,,,,,,no careers page,gaps
+Qiagen,Hilden,DE,molecular diagnostics and bioinformatics software,qiagen.com,https://www.qiagen.com/us/careers,workday,qiagen/wd502/QIAGEN,,,,,already in attempt-1,medtech_sw
+Recare,Berlin,DE,AI platform linking hospitals with care and rehab facilities (discharge management),recareai.com,https://recareai.com/karriere,other,24900,,,,,blocked,gaps
+Roche Diagnostics Deutschland,Mannheim,DE,"diagnostics, lab software and digital pathology",roche.de,https://careers.roche.com/global/en/germany,workday,roche/wd3/roche-ext,,,,,already in attempt-1,medtech_sw
+Second Nature,London,GB,digital weight-loss programme,secondnature.io,https://apply.workable.com/secondnature/,workable,secondnature,,,,,blocked (workable),gaps
+Siemens Healthineers,Erlangen,DE,medtech and imaging,siemens-healthineers.com,,known,,,,,,already in attempt-1,digital_health_de
+Skin Analytics,Cardiff,GB,AI skin cancer detection (medical device software),skin-analytics.com,,,,,,,,already in attempt-1,uk_nl
+Stryker GmbH,Duisburg,DE,"orthopaedic, surgical and digital OR systems",stryker.com,,,,,,,,already in attempt-1,medtech_sw
+System C,Maidstone,GB,EPR and social-care software,systemc.com,https://www.systemc.com/about-us/careers/,own,,,,,,"held back: the jobs read are menu, product, news or staff-story links; the real job list loads by script or sits elsewhere",gaps
+Terumo Deutschland,Eschborn,DE,cardiovascular and interventional devices,terumo.de,,,,,,,,site down,medtech_sw
+Thieme Group,Stuttgart,DE,medical publisher with digital learning and clinical solutions,thieme.com,https://careers.thieme.com/job-offers.html,own,,,,,,already in attempt-1,gaps
+Thirona,Nijmegen,NL,AI lung imaging analysis,thirona.eu,,,,,,,,already in attempt-1,uk_nl
+Topicus,Deventer,NL,"healthcare software (also finance, education, social sector)",topicus.nl,,none,,,,,,no careers page,gaps
+Ultromics,Oxford,GB,AI echocardiography analysis,ultromics.com,,,,,,,,already in attempt-1,uk_nl
+Vara,Berlin,DE,AI software for breast-cancer screening (mammography),vara.ai,,,,,,,,already in attempt-1,gaps
+Vision RT,London,GB,surface-guided radiotherapy systems,visionrt.com,,none,,,,,,no careers page,gaps
+x-tention Informationstechnologie,unverified,DE,radiology and hospital IT,x-tention.de,https://www.x-tention.de/de/karriere,none,,,,,,no careers page,medtech_sw
+Zava,Berlin,DE,online doctor and prescription service,zava.com,,unknown,,,,,,blocked,digital_health_de
+Ziehm Imaging,Nuremberg,DE,mobile C-arm X-ray imaging,ziehm.com,https://www.ziehm.com/en/us/career/,none,,,,,,no careers page,medtech_sw
+ZorgDomein,Utrecht,NL,referral and care-coordination platform,zorgdomein.nl,,none,,,,,,no careers page,gaps
