@@ -1,0 +1,344 @@
+name,city,country,kind,website,careers_url,platform,slug,jobs_listed,jobs_shown,shown_in_de,highlight,status,found_via
+Netherlands Cancer Institute (NKI-AVL),Amsterdam,NL,"cancer research, bioinformatics",nki.nl,https://www.nki.nl/careers-study/vacancies/,own,,42,23,0,1,added,res_intl
+National Physical Laboratory,Teddington,GB,"national measurement institute, data and software",npl.co.uk,https://www.npl.co.uk/careers,other,npl,9,6,0,6,added,res_intl
+Hartwig Medical Foundation,Amsterdam,NL,genomic data infrastructure (foundation),hartwigmedicalfoundation.org,https://hartwigmedicalfoundation.org/vacancies/,own,,6,5,0,5,added,gaps
+IPN – Leibniz Institute for Science and Mathematics Education,Kiel,DE,Leibniz institute,leibniz-ipn.de,https://www.leibniz-ipn.de/de/das-ipn/ueber-uns/karriere/stellenangebote,own,,25,5,0,0,added,gaps
+Helmholtz-Zentrum Berlin (HZB),Berlin,DE,"energy and materials research, large photon sources",helmholtz-berlin.de,https://www.helmholtz-berlin.de/jobskarriere/jetzt-bewerben/stellenangebote/index_de.html,umantis,recruitingapp-5181,9,4,0,0,added,res_de
+Helmholtz-Zentrum Dresden-Rossendorf (HZDR),Dresden,DE,"physics, materials, radiation research",hzdr.de,https://www.hzdr.de/db/!JobList?pNid=490,own,,14,4,4,2,added,res_de
+European Southern Observatory (ESO),Garching,DE,international astronomy observatory and data archive,eso.org,https://recruitment.eso.org/,own,,9,3,0,3,added,res_de
+Max Planck Institute for Biogeochemistry,Jena,DE,biogeochemistry and Earth system data,bgc-jena.mpg.de,https://www.bgc-jena.mpg.de/jobs,own,bgc-jena.mpg.de,6,3,0,1,added,res_de
+ASTRON,Dwingeloo,NL,radio astronomy research and data,astron.nl,https://www.astron.nl/internships/,own,astron.nl,3,2,0,2,added,res_intl
+British Geological Survey,"Keyworth, Nottingham",GB,"geoscience research, data and IT",bgs.ac.uk,https://www.bgs.ac.uk/about-bgs/working-with-us/,own,bgs.ac.uk,5,2,0,2,added,res_intl
+Deutsches Elektronen-Synchrotron DESY,Hamburg,DE,particle physics and photon science accelerators,desy.de,https://v22.desy.de/index_ger.html,own,,16,2,0,0,added,res_de
+INM – Leibniz Institute for New Materials,Saarbrücken,DE,Leibniz institute,leibniz-inm.de,https://www.leibniz-inm.de/stellenangebote/,softgarden,leibniz-inm,5,2,2,0,added,gaps
+Leibniz Centre for Contemporary History Potsdam (ZZF),Potsdam,DE,Leibniz institute,zzf-potsdam.de,https://zzf-potsdam.de/chancen/stellenangebote,own,,3,2,0,0,added,gaps
+Leibniz-Institut für Atmosphärenphysik (IAP),Kühlungsborn,DE,atmospheric physics,iap-kborn.de,https://www.iap-kborn.de/karriere/stellenausschreibungen,own,,3,2,0,2,added,res_de
+Leibniz-Institut für Naturstoff-Forschung (HKI),Jena,DE,natural product research and bioinformatics,leibniz-hki.de,https://www.leibniz-hki.de/en/job-offers.html,own,,6,2,0,0,added,res_de
+MARIN (Maritime Research Institute Netherlands),Wageningen,NL,"maritime research, simulation software",marin.nl,https://www.marin.nl/en/vacancies,own,,7,2,0,0,added,res_intl
+Max Planck Institute for Multidisciplinary Sciences (MPI-NAT),Göttingen,DE,Max Planck institute,mpinat.mpg.de,https://www.mpinat.mpg.de/de/jobs,own,,7,2,0,2,added,gaps
+Advanced Research Center for Nanolithography (ARCNL),Amsterdam,NL,NWO-I institute,arcnl.nl,https://www.arcnl.nl/careers/vacancies/,other,,2,1,0,0,added,gaps
+AMOLF,Amsterdam,NL,"physics research, computing",amolf.nl,https://www.amolf.nl/careers/vacancy-overview/,own,,2,1,0,0,added,res_intl
+ELIXIR,Hinxton,GB,European life science data infrastructure,elixir-europe.org,https://elixir-europe.org/about-us/vacancies,workday,"embl (EMBL Workday site, account not confirmed)",1,1,0,1,added,res_intl
+Federal Institute for Drugs and Medical Devices (BfArM),Bonn,DE,federal research institute,bfarm.de,https://www.bfarm.de/DE/Das-BfArM/Karriere-im-BfArM/Stellenangebote/_node.html,own,,7,1,1,0,added,gaps
+Federal Institute for Population Research (BiB),Wiesbaden,DE,federal research institute,bib.bund.de,https://www.bib.bund.de/DE/Institut/Stellenangebote/Stellenangebote.html,own,,4,1,0,0,added,gaps
+FIZ Karlsruhe – Leibniz Institute for Information Infrastructure,Eggenstein-Leopoldshafen,DE,scientific information infrastructure and data services,fiz-karlsruhe.de,https://www.fiz-karlsruhe.de/ueber-uns/unsere-stellenangebote,own,fiz-karlsruhe.de,1,1,0,1,added,res_de
+German Centre for Integration and Migration Research (DeZIM),Berlin,DE,federally funded research institute,dezim-institut.de,https://www.dezim-institut.de/jobs/,own,,2,1,0,0,added,gaps
+German Climate Computing Centre (DKRZ),Hamburg,DE,climate HPC and data archive,dkrz.de,https://www.dkrz.de/de/about/stellenangebote,softgarden,dkrz (dkrz.softgarden.io),1,1,1,0,added,res_de
+GSI Helmholtzzentrum für Schwerionenforschung,Darmstadt,DE,heavy-ion physics and accelerators,gsi.de,https://www.gsi.de/jobskarriere/stellenangebote,own,,10,1,0,1,added,res_de
+IfADo – Leibniz Research Centre for Working Environment and Human Factors,Dortmund,DE,Leibniz institute,ifado.de,https://ifado.de/de/karriere/aktuelle-stellen,own,,1,1,1,0,added,gaps
+Leibniz Centre for Tropical Marine Research (ZMT),Bremen,DE,tropical marine research,leibniz-zmt.de,https://www.leibniz-zmt.de/de/stellenangebote.html,own,,3,1,0,0,added,res_de
+Leibniz-Institut für Europäische Geschichte (IEG),Mainz,DE,history research and digital humanities,ieg-mainz.de,https://bewerbung.ieg-mainz.de/tcy47,other,bewerbung.ieg-mainz.de,1,1,1,0,added,res_de
+Leibniz-Institut für Friedensforschung (PRIF),Frankfurt am Main,DE,peace research,hsfk.de,https://www.prif.org/karriere,own,,3,1,0,1,added,res_de
+Leibniz-Institut für Wissensmedien (IWM),Tübingen,DE,knowledge media research,iwm-tuebingen.de,https://www.iwm-tuebingen.de/karriere/jobs,own,,3,1,0,1,added,res_de
+LIfBi – Leibniz Institute for Educational Trajectories,Bamberg,DE,Leibniz institute (runs the NEPS research data centre),lifbi.de,https://jobs.lifbi.de/de,own,jobs.lifbi.de,8,1,1,0,added,gaps
+Max Planck Institute for Biology Tübingen,Tübingen,DE,Max Planck institute,bio.mpg.de,https://www.bio.mpg.de/124765/open-positions1,own,,1,1,0,0,added,gaps
+"Max Planck Institute for Plasma Physics, Garching",Garching,DE,fusion research and plasma simulation,ipp.mpg.de,https://karriere.plasmaphysics.de/search,own,karriere.plasmaphysics.de,1,1,1,0,added,res_de
+Max Planck Institute of Microstructure Physics,Halle (Saale),DE,Max Planck institute,mpi-halle.mpg.de,https://www.mpi-halle.mpg.de/stellenangebote,own,,1,1,1,0,added,gaps
+Max Rubner-Institut (MRI),Karlsruhe,DE,federal research institute,mri.bund.de,https://karriere.mri.bund.de/,own,,4,1,1,0,added,gaps
+NAKO e.V. (German National Cohort),Heidelberg,DE,research data infrastructure (national cohort study),nako.de,https://nako.de/stellenangebote/,own,,6,1,1,0,added,gaps
+Schloss Dagstuhl – Leibniz Center for Informatics,Wadern,DE,Leibniz institute (runs the dblp computer science bibliography),dagstuhl.de,https://www.dagstuhl.de/de/institute/jobs,own,,2,1,0,0,added,gaps
+SURF,Utrecht,NL,national ICT and research computing cooperative,surf.nl,https://werkenbij.surf.nl/en/vacancies/,own,werkenbij.surf.nl,3,1,0,1,added,res_intl
+WZB Berlin Social Science Center,Berlin,DE,Leibniz institute,wzb.eu,https://www.wzb.eu/de/jobs,other,wzb,2,1,1,0,added,gaps
+Ada Lovelace Institute,London,GB,AI and data policy research,adalovelaceinstitute.org,https://www.adalovelaceinstitute.org/about/jobs/,other,adalovelaceinstitute.org,0,0,0,0,added,res_intl
+Berlin-Brandenburg Academy of Sciences and Humanities (BBAW),Berlin,DE,research academy (TELOTA digital humanities software team),bbaw.de,https://www.bbaw.de/stellenangebote,own,,2,0,0,0,added,gaps
+CABI,Wallingford,GB,"international agriculture and life science research, data",cabi.org,https://www.cabi.org/,own,cabi.org,0,0,0,0,added,res_intl
+Deltares,Delft,NL,"water and subsurface research, modelling",deltares.nl,https://careers.deltares.nl/en/vacancies,own,careers.deltares.nl,0,0,0,0,added,res_intl
+Deutsches Biomasseforschungszentrum (DBFZ),Leipzig,DE,federal research institute,dbfz.de,https://www.dbfz.de/karriere/stellenausschreibungen,own,,1,0,0,0,added,gaps
+DFN-Verein (German National Research and Education Network),Berlin,DE,research and education network operator,dfn.de,https://www.dfn.de/geschaeftsstelle/arbeiten-im-dfn/,own,,1,0,0,0,added,gaps
+DZHW German Centre for Higher Education and Science Studies,Berlin,DE,higher education research and data,dzhw.eu,https://www.dzhw.eu/gmbh/karriere,other,jobs.b-ite.com,0,0,0,0,added,res_de
+ECMWF,Reading,GB,"numerical weather prediction, HPC and data",ecmwf.int,https://jobs.ecmwf.int/,own,,0,0,0,0,added,res_intl
+Federal Institute for Vocational Education and Training (BIBB),Bonn,DE,federal research institute,bibb.de,https://www.bibb.de/de/172559.php,own,,0,0,0,0,added,gaps
+Federal Maritime and Hydrographic Agency (BSH),Hamburg,DE,federal research institute,bsh.de,https://bsh.de/DE/Das_BSH/BSH_als_Arbeitgeber/Stellenangebote/stellenangebote_node.html,other,(shared federal portal),1,0,0,0,added,gaps
+Federal Waterways Engineering and Research Institute (BAW),Karlsruhe,DE,federal research institute (numerical modelling),baw.de,https://baw.de/de/karriere/karriere.html,other,(shared federal portal),0,0,0,0,added,gaps
+Forest Research,Farnham,GB,forestry research and data,forestresearch.gov.uk,https://www.forestresearch.gov.uk/about-us/careers/current-opportunities/,own,forestresearch.gov.uk,1,0,0,0,added,res_intl
+Frankfurt Institute for Advanced Studies (FIAS),Frankfurt am Main,DE,independent research foundation (computational science),fias.institute,https://fias.institute/de/das-fias/freie-stellen/,own,,0,0,0,0,added,gaps
+German Archaeological Institute (DAI),Berlin,DE,federal research institute (iDAI.world data infrastructure),dainst.org,https://www.dainst.org/karriere,own,,0,0,0,0,added,gaps
+German Institute of Development and Sustainability (IDOS),Bonn,DE,development research institute,idos-research.de,https://idos-research.de/stellen-praktika/,own,,2,0,0,0,added,gaps
+Gesellschaft für wissenschaftliche Datenverarbeitung Göttingen (GWDG),Göttingen,DE,IT and HPC service centre (hosts NHR@Göttingen),gwdg.de,https://gwdg.de/about-us/career/,bewerbermanagement.net,(account not shown),1,0,0,0,added,res_de
+GRS (Gesellschaft für Anlagen- und Reaktorsicherheit) gGmbH,Cologne,DE,technical-scientific research organisation (simulation code development),grs.de,https://www.grs.de/de/karriere/stellenangebote,own,,1,0,0,0,added,gaps
+Halle Institute for Economic Research (IWH),Halle (Saale),DE,economic research,iwh-halle.de,https://www.iwh-halle.de/karriere/jobs/arbeiten-am-iwh,other,jobs.iwh-halle.de,1,0,0,0,added,res_de
+Helmholtz Institute for RNA-based Infection Research (HIRI),Würzburg,DE,RNA biology and infection research,helmholtz-hiri.de,https://www.helmholtz-hiri.de/en/jobs-talents/working-at-hiri/,own,,1,0,0,0,added,res_de
+Helmholtz-Zentrum Hereon,Geesthacht,DE,"coastal, materials and climate research",hereon.de,https://www.hereon.de/career/index.php.de,sap successfactors,,2,0,0,0,added,res_de
+Herder-Institut,Marburg,DE,East Central European studies,herder-institut.de,https://www.herder-institut.de/en/aktuelles/job-openings,own,,0,0,0,0,added,res_de
+Huygens Institute,Amsterdam,NL,KNAW institute (digital humanities),huygens.knaw.nl,https://www.huygens.knaw.nl/informatie/vacatures/,none (points to knaw vacancy page),,0,0,0,0,added,gaps
+IAMO – Leibniz Institute of Agricultural Development in Transition Economies,Halle (Saale),DE,Leibniz institute,iamo.de,https://iamo.de/karriere/stellenangebote-stipendien,own,,0,0,0,0,added,gaps
+ifo Institute – Leibniz Institute for Economic Research at the University of Munich,Munich,DE,Leibniz institute,ifo.de,https://www.ifo.de/karriere-am-ifo-institut,own,,0,0,0,0,added,gaps
+Institut für Zeitgeschichte München–Berlin (IfZ),Munich,DE,Leibniz institute,ifz-muenchen.de,https://ifz-muenchen.de/das-institut/stellenpraktika,own,,0,0,0,0,added,gaps
+Institute for Employment Research (IAB),Nuremberg,DE,federal research institute (runs a research data centre),iab.de,https://iab.de/karriere/,own,,2,0,0,0,added,gaps
+Institute of Cancer Research,London,GB,"cancer research, data science",icr.ac.uk,https://jobs.icr.ac.uk/,own,jobs.icr.ac.uk,0,0,0,0,added,res_intl
+International Institute of Social History (IISG),Amsterdam,NL,"KNAW institute (digital collections, data)",iisg.amsterdam,https://www.iisg.amsterdam/nl/over/vacatures,unknown,,0,0,0,0,added,gaps
+Jisc,Bristol,GB,digital and research infrastructure services,jisc.ac.uk,https://jobs.jisc.ac.uk/,own,jobs.jisc.ac.uk,0,0,0,0,added,res_intl
+JRC Petten,Petten,NL,"EU Joint Research Centre site, nuclear and data work",ec.europa.eu,https://recruitment.jrc.ec.europa.eu/vacancies,other,,0,0,0,0,added,res_intl
+Julius Kühn-Institut (JKI),Quedlinburg,DE,federal research on crop plants,julius-kuehn.de,https://wissen.julius-kuehn.de/karriere/stellenangebote,own,,1,0,0,0,added,res_de
+Kiel Institute for the World Economy (IfW Kiel),Kiel,DE,economic research,ifw-kiel.de,https://www.ifw-kiel.de/de/institut/karriere/stellenangebote/,own,ifw-kiel.de,5,0,0,0,added,res_de
+Leibniz Institute for Astrophysics Potsdam (AIP),Potsdam,DE,astrophysics and simulation,aip.de,https://www.aip.de/de/career/jobs/,own,,6,0,0,0,added,res_de
+Leibniz Institute for Financial Research SAFE,Frankfurt am Main,DE,Leibniz institute,safe-frankfurt.de,https://safe-frankfurt.de/about-safe/career/job-offers.html,own,,5,0,0,0,added,gaps
+Leibniz Institute for Prevention Research and Epidemiology – BIPS,Bremen,DE,Leibniz institute,bips-institut.de,https://www.bips-institut.de/das-institut/offene-stellen.html,own,,4,0,0,0,added,gaps
+Leibniz Institute for Psychology (ZPID),Trier,DE,psychology research data and infrastructure,zpid.de,https://leibniz-psychology.jobbase.io/,other,leibniz-psychology,2,0,0,0,added,res_de
+Leibniz Institute for Regional Geography (IfL),Leipzig,DE,regional geography and spatial data,ifl-leipzig.de,https://www.ifl-leipzig.de/karriere/offene-stellen,own,,1,0,0,0,added,res_de
+Leibniz Institute for Research on Society and Space (IRS),Erkner,DE,Leibniz institute,leibniz-irs.de,https://leibniz-irs.de/institut/arbeiten-am-irs/stellenangebote,own,,1,0,0,0,added,gaps
+Leibniz Institute for Resilience Research (LIR),Mainz,DE,resilience and mental health research,lir-mainz.de,https://lir-mainz.de/jobs,own,,0,0,0,0,added,res_de
+Leibniz Institute for Zoo and Wildlife Research (IZW),Berlin,DE,wildlife research and genomics,izw-berlin.de,https://www.izw-berlin.de/stellenangebote.html,softgarden,,0,0,0,0,added,res_de
+Leibniz Institute of Ecological Urban and Regional Development (IÖR),Dresden,DE,Leibniz institute,ioer.de,https://www.ioer.de/karriere/stellenangebote,softgarden,ioer,0,0,0,0,added,gaps
+Leibniz-Forschungsinstitut für Molekulare Pharmakologie (FMP),Berlin,DE,Leibniz institute,leibniz-fmp.de,https://leibniz-fmp.de/careers,softgarden,leibniz-fmp,2,0,0,0,added,gaps
+Leibniz-Institut für Deutsche Sprache (IDS),Mannheim,DE,German language research and corpus infrastructure,ids-mannheim.de,https://www.ids-mannheim.de/org/karriere/,own,,2,0,0,0,added,res_de
+Leibniz-Institut für Festkörper- und Werkstoffforschung (IFW Dresden),Dresden,DE,solid state and materials research,ifw-dresden.de,https://www.ifw-dresden.de/career/job-offers,own,,6,0,0,0,added,res_de
+Leibniz-Institut für Gartenbauwissenschaften (IGZ),Großbeeren,DE,Leibniz institute,igzev.de,https://igzev.de/karriere/stellenanzeigen,own,,0,0,0,0,added,gaps
+Leibniz-Institut für Katalyse (LIKAT),Rostock,DE,catalysis research,catalysis.de,https://www.catalysis.de/aktuell/beruf-und-karriere/stellenangebote,own,,1,0,0,0,added,res_de
+Leibniz-Institut für Neurobiologie (LIN),Magdeburg,DE,neurobiology,lin-magdeburg.de,https://www.lin-magdeburg.de/du-und-das-lin/stellenangebote,own,,4,0,0,0,added,res_de
+Leibniz-Institut für Plasmaforschung und Technologie (INP),Greifswald,DE,plasma research,inp-greifswald.de,https://jobs.inp-greifswald.de/7yqum,other,jobs.inp-greifswald.de/7yqum,0,0,0,0,added,res_de
+Leibniz-Zentrum Moderner Orient (ZMO),Berlin,DE,regional studies,zmo.de,https://www.zmo.de/ueber-uns/karriere/stellenausschreibungen,own,,2,0,0,0,added,res_de
+LIB – Leibniz Institute for the Analysis of Biodiversity Change,Bonn,DE,Leibniz institute (Bonn and Hamburg),leibniz-lib.de,https://leibniz-lib.de/de/karriere.html,other,8101202752,1,0,0,0,added,gaps
+Max Planck Institute for Astronomy,Heidelberg,DE,astronomy with large data and simulation groups,mpia.de,https://www.mpia.de/studium-und-karriere/stellenboerse,own,,2,0,0,0,added,res_de
+Max Planck Institute for Comparative and International Private Law,Hamburg,DE,Max Planck institute,mpipriv.de,https://www.mpipriv.de/stellenangebote,own,,4,0,0,0,added,gaps
+Max Planck Institute for Comparative Public Law and International Law,Heidelberg,DE,Max Planck institute,mpil.de,https://www.mpil.de/de/pub/aktuelles/stellenangebote.cfm,other,,0,0,0,0,added,gaps
+Max Planck Institute for Dynamics of Complex Technical Systems,Magdeburg,DE,Max Planck institute,mpi-magdeburg.mpg.de,https://www.mpi-magdeburg.mpg.de/stellenangebote,own,,4,0,0,0,added,gaps
+Max Planck Institute for Gravitational Physics (Albert Einstein Institute),Potsdam,DE,gravitational physics and numerical relativity,aei.mpg.de,https://www.aei.mpg.de/jobs,own,,3,0,0,0,added,res_de
+Max Planck Institute for Legal History and Legal Theory,Frankfurt am Main,DE,Max Planck institute,lhlt.mpg.de,https://www.lhlt.mpg.de/stellenangebote,other,,4,0,0,0,added,gaps
+Max Planck Institute for Neurobiology of Behavior – caesar,Bonn,DE,Max Planck institute,mpinb.mpg.de,https://mpinb.mpg.de/de/arbeiten-beim-mpinb/open-positions-de/,other,,4,0,0,0,added,gaps
+"Max Planck Institute for the Study of Crime, Security and Law",Freiburg im Breisgau,DE,Max Planck institute,csl.mpg.de,https://www.csl.mpg.de/karriere,umantis,5535,4,0,0,0,added,gaps
+Meertens Institute,Amsterdam,NL,"digital humanities and language research, data",meertens.knaw.nl,https://meertens.knaw.nl/vacature/,own,,0,0,0,0,added,res_intl
+Museum für Naturkunde Berlin – Leibniz Institute for Evolution and Biodiversity Science,Berlin,DE,Leibniz research museum (large collection-digitisation and data programme),museumfuernaturkunde.berlin,https://www.museumfuernaturkunde.berlin/museum/karriere/stellenausschreibungen/,other,,3,0,0,0,added,gaps
+National Oceanography Centre,Southampton,GB,"ocean research, data and computing",noc.ac.uk,https://www.noc.ac.uk/work-with-us/careers,own,noc.ac.uk,0,0,0,0,added,res_intl
+National Quantum Computing Centre,"Harwell, Didcot",GB,quantum computing research and software,nqcc.ac.uk,https://www.nqcc.ac.uk/vacancy/,own,nqcc.ac.uk,0,0,0,0,added,res_intl
+Natural History Museum,London,GB,natural history research and data,nhm.ac.uk,https://jobs.nhm.ac.uk/,own,jobs.nhm.ac.uk,0,0,0,0,added,res_intl
+Netherlands eScience Center,Amsterdam,NL,research software and data science,esciencecenter.nl,https://www.esciencecenter.nl/careers/,other,esciencecenter.nl,0,0,0,0,added,res_intl
+Netherlands Institute for Neuroscience (NIN),Amsterdam,NL,KNAW institute,nin.nl,https://nin.nl/vacancies/,own,,2,0,0,0,added,gaps
+Nikhef,Amsterdam,NL,particle physics research and computing,nikhef.nl,https://jobs.nikhef.nl/,own,jobs.nikhef.nl,0,0,0,0,added,res_intl
+NIOZ Royal Netherlands Institute for Sea Research,"Den Burg, Texel",NL,"marine research, data",nioz.nl,https://www.nioz.nl/en/about-nioz/working-at-nioz,own,,0,0,0,0,added,res_intl
+NIVEL,Utrecht,NL,"health services research, data",nivel.nl,https://www.nivel.nl/nl/vacatures,own,,0,0,0,0,added,res_intl
+Open Data Institute,London,GB,data infrastructure and research,theodi.org,https://theodi.org/about-the-odi/,own,theodi.org,0,0,0,0,added,res_intl
+PBL Netherlands Environmental Assessment Agency,The Hague,NL,"environmental assessment research, data and modelling",pbl.nl,https://www.pbl.nl/over-het-pbl/werken-bij-het-pbl,own,,0,0,0,0,added,res_intl
+Plymouth Marine Laboratory (PML),Plymouth,GB,independent marine research institute (hosts the NEODAAS Earth-observation data service),pml.ac.uk,https://pml.ac.uk/working-with-us/#current-vacancies,other,pml.ciphr-irecruit.com,1,0,0,0,added,gaps
+Research Center Borstel – Leibniz Lung Center,Borstel,DE,Leibniz institute,fz-borstel.de,https://fz-borstel.de/de/arbeiten-am-fzb/stellenanzeigen,other,fz-borstel,0,0,0,0,added,gaps
+"Royal Botanic Gardens, Kew",London,GB,plant science research and data,kew.org,https://careers.kew.org/vacancies.html,own,careers.kew.org,1,0,0,0,added,res_intl
+RWI Leibniz Institute for Economic Research,Essen,DE,economic research and data,rwi-essen.de,https://www.rwi-essen.de/rwi/karriere/jobs,own,,1,0,0,0,added,res_de
+Sanquin,Amsterdam,NL,"blood research and diagnostics, data",sanquin.org,https://www.sanquin.org/werken-bij,own,,0,0,0,0,added,res_intl
+SKA Observatory (SKAO),"Jodrell Bank, Macclesfield",GB,"radio observatory, science data processing",skao.int,http://recruitment.skao.int/vacancies.html,own,,0,0,0,0,added,res_intl
+Thünen-Institut,Braunschweig,DE,"federal research on rural areas, forests and fisheries",thuenen.de,https://www.karriere-thuenen.de/,own,,0,0,0,0,added,res_de
+UFZ Helmholtz Centre for Environmental Research,Leipzig,DE,environmental research and data science,ufz.de,https://www.ufz.de/index.php?de=34276,umantis,recruitingapp-5128,1,0,0,0,added,res_de
+UK Centre for Ecology & Hydrology,Wallingford,GB,"environmental science, data and modelling",ceh.ac.uk,https://www.ceh.ac.uk/careers,own,ceh.ac.uk,1,0,0,0,added,res_intl
+Weizenbaum Institute for the Networked Society,Berlin,DE,digital society research,weizenbaum-institut.de,https://www.weizenbaum-institut.de/en/institute/career-and-work/jobs/,own,,1,0,0,0,added,res_de
+Wetsus,Leeuwarden,NL,water technology research centre,wetsus.nl,https://www.wetsus.nl/phd-positions-2/,own,,2,0,0,0,added,res_intl
+ZBW Leibniz Information Centre for Economics,Kiel,DE,economics information and research data,zbw.eu,https://www.zbw.eu/de/karriere,own,zbw.eu,0,0,0,0,added,res_de
+ZEW Leibniz Centre for European Economic Research,Mannheim,DE,economic research and data,zew.de,https://www.zew.de/karriere/stellenangebote,own,zew.de,0,0,0,0,added,res_de
+Fraunhofer FOKUS,Berlin,DE,software and systems research,fokus.fraunhofer.de,https://jobs.fraunhofer.de/search/?optionsFacetsDD_customfield4=FOKUS+-+Offene+Kommunikationssysteme,other,FOKUS - Offene Kommunikationssysteme,329,167,0,8,held back: 329 jobs listed from an own page: check it is one company,res_intl
+Fraunhofer IOSB,Karlsruhe,DE,"automation, sensors and data analysis",iosb.fraunhofer.de,https://jobs.fraunhofer.de/search/?optionsFacetsDD_customfield4=IOSB+-+Optronik%2C+Systemtechnik+und+Bildauswertung,other,"IOSB - Optronik, Systemtechnik und Bildauswertung",315,158,0,6,held back: 315 jobs listed from an own page: check it is one company,res_intl
+Fraunhofer ITWM,Kaiserslautern,DE,industrial mathematics and HPC software,itwm.fraunhofer.de,https://jobs.fraunhofer.de/search/?optionsFacetsDD_customfield4=ITWM+-+Techno-+und+Wirtschaftsmathematik,other,ITWM - Techno- und Wirtschaftsmathematik,315,158,0,6,held back: 315 jobs listed from an own page: check it is one company,res_intl
+Fraunhofer IML,Dortmund,DE,logistics research and IT,iml.fraunhofer.de,https://jobs.fraunhofer.de/search/?optionsFacetsDD_customfield4=IML+-+Materialfluss+und+Logistik,other,IML - Materialfluss und Logistik,301,148,0,6,held back: 301 jobs listed from an own page: check it is one company,res_intl
+Holst Centre,Eindhoven,NL,wearable and printed electronics research,holstcentre.com,https://holstcentre.com/career/,own,,46,19,0,19,"held back: 19 of 19 shown jobs are on other sites, e.g. https://www.tno.nl/en/careers/vacancies/2026/06/senior-systems-engineer-optics-d",res_intl
+Physikalisch-Technische Bundesanstalt (PTB),Braunschweig,DE,national metrology institute with data and IT groups,ptb.de,https://www.ptb.de/karriere/en/entry-into-the-ptb/vacancies,softgarden,ptbjobs (ptbjobs.softgarden.io),15,5,5,2,"held back: 5 of 5 shown jobs are on other sites, e.g. https://short.sg/j/69464948",res_de
+Federal Office for Radiation Protection (BfS),Salzgitter,DE,federal research institute,bfs.de,https://www.bfs.de/DE/bfs/arbeiten/arbeiten_node.html,own,,5,2,0,0,"held back: 2 of 2 shown jobs are on other sites, e.g. https://interamt.de/koop/app/stelle?id=1520567",gaps
+Leibniz-Institut für Analytische Wissenschaften (ISAS),Dortmund,DE,analytical sciences,isas.de,https://www.isas.de/karriere/offene-stellen,other,bewerbermanagement.net,3,2,2,0,"held back: 2 of 2 shown jobs are on other sites, e.g. https://bewerbermanagement.net/jobposting/69e8e3d045a5d5fe1bc19fffa25e15fa72e085",res_de
+Alan Turing Institute,London,GB,national AI and data science institute,turing.ac.uk,,none,,,,,,blocked,res_intl
+Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung,Bremerhaven,DE,"polar and marine research, large data and HPC use",awi.de,https://www.awi.de/arbeiten-lernen/jobs/stellenangebote.html,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Babraham Institute,Cambridge,GB,"biological research, bioinformatics",babraham.ac.uk,,own,babraham.ac.uk,,,,,already in attempt-1,res_intl
+Berlin Institute of Health at Charité (BIH),Berlin,DE,"biomedical research, data and IT",bihealth.org,,none,,,,,,blocked,res_intl
+Bernhard Nocht Institute for Tropical Medicine (BNITM),Hamburg,DE,Leibniz institute,bnitm.de,https://jobs.bnitm.de,none,,,,,,already in attempt-1,gaps
+British Antarctic Survey,Cambridge,GB,"polar research, data and HPC",bas.ac.uk,https://www.bas.ac.uk/jobs/vacancies/,own,bas.ac.uk,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+Bundesanstalt für Materialforschung und -prüfung (BAM),Berlin,DE,materials testing and research,bam.de,,,,,,,,already in attempt-1,res_de
+Bundesanstalt für Straßen- und Verkehrswesen (BASt),Bergisch Gladbach,DE,federal research institute,bast.de,https://bast.de/DE/BASt/Karriere/Karriere_node.html,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+CASUS Center for Advanced Systems Understanding,Görlitz,DE,systems and data science research,casus.science,,none,,,,,,site down,res_intl
+Cefas,Lowestoft,GB,aquatic science research and data,cefas.co.uk,https://www.cefas.co.uk/about-us/jobs/,other,cefas.co.uk,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+CISPA Helmholtz Center for Information Security,Saarbrücken,DE,IT security research,cispa.de,,,,,,,,already in attempt-1,res_de
+CRUK Scotland Institute,Glasgow,GB,cancer research institute,crukscotlandinstitute.ac.uk,,,,,,,,already in attempt-1,gaps
+CWI (Centrum Wiskunde & Informatica),Amsterdam,NL,mathematics and computer science research,cwi.nl,https://www.cwi.nl/en/jobs/vacancies/,own,cwi.nl,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+DANS (Data Archiving and Networked Services),The Hague,NL,research data archive and infrastructure,dans.knaw.nl,https://dans.knaw.nl/,unknown,,,,,,blocked,res_intl
+Deutscher Wetterdienst (DWD),Offenbach am Main,DE,weather service with research IT,dwd.de,https://karriere.bund.de,other,,,,,,blocked,res_de
+Deutsches Zentrum für Astrophysik (DZA),Görlitz,DE,new national large-scale research centre (data-intensive astrophysics),deutscheszentrumastrophysik.de,,,,,,,,not looked up,gaps
+Deutsches Zentrum für Luft- und Raumfahrt (DLR),Cologne,DE,"aerospace, space and transport research, many institutes",dlr.de,,,,,,,,already in attempt-1,res_de
+DFN-CERT Services GmbH,Hamburg,DE,security services for the research network,dfn-cert.de,https://www.dfn-cert.de/karriere/deine-karriere-beim-dfn-cert/,own,,,,,,blocked,gaps
+Diamond Light Source,Didcot,GB,"synchrotron facility, data and computing",diamond.ac.uk,,none,,,,,,blocked,res_intl
+DIFFER,Eindhoven,NL,fusion and energy research,differ.nl,https://differ.nl/,unknown,,,,,,blocked,res_intl
+Digital Catapult,London,GB,technology innovation centre (Catapult),digicatapult.org.uk,https://www.digicatapult.org.uk/apply/careers/current-vacancies/,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+DIPF Leibniz Institute for Research and Information in Education,Frankfurt am Main,DE,education research and information infrastructure,dipf.de,https://www.dipf.de/de/karriere,own,,,,,,no careers page,res_de
+DSMZ German Collection of Microorganisms and Cell Cultures,Braunschweig,DE,biological resource centre with bioinformatics,dsmz.de,,none,,,,,,already in attempt-1,res_de
+Earlham Institute,Norwich,GB,genomics and bioinformatics research,earlham.ac.uk,,,,,,,,already in attempt-1,res_intl
+EGI Foundation,Amsterdam,NL,federated research computing and cloud infrastructure,egi.eu,https://www.egi.eu/careers/,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+ELLIS Institute Tübingen,Tübingen,DE,non-university AI research institute,institute-tue.ellis.eu,,,,,,,,not looked up,gaps
+EMBL-EBI,Hinxton,GB,bioinformatics data services and research,ebi.ac.uk,,,,,,,,already in attempt-1,res_intl
+EPCC,Edinburgh,GB,"supercomputing centre, research software",epcc.ed.ac.uk,https://www.epcc.ed.ac.uk/about/vacancies,other,epcc.ed.ac.uk,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+Ernst Strüngmann Institute (ESI) for Neuroscience,Frankfurt am Main,DE,independent neuroscience institute (cooperates with the Max Planck Society),esi-frankfurt.de,https://esi-frankfurt.de/career,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+EUMETSAT,Darmstadt,DE,European meteorological satellite operator and data,eumetsat.int,,,,,,,,already in attempt-1,res_de
+EUROfusion,Garching bei München,DE,"European fusion research consortium, HPC use",euro-fusion.org,,,,,,,,no careers page,res_intl
+European Molecular Biology Laboratory (EMBL) Heidelberg,Heidelberg,DE,international molecular biology research and bioinformatics,embl.org,,,,,,,,already in attempt-1,res_de
+European Space Operations Centre (ESA ESOC),Darmstadt,DE,spacecraft operations and ground systems,esa.int,,,,,,,,already in attempt-1,res_de
+European XFEL,Schenefeld,DE,X-ray free-electron laser facility and data,xfel.eu,https://xfel.hr4you.org/bewerber,other,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+FAIR GmbH (Facility for Antiproton and Ion Research),Darmstadt,DE,accelerator facility construction and operation,fair-center.eu,https://fair-center.eu/career/jobs,own,,,,,,held back: the same postings as GSI (gsi-helmholtzzentrum),res_de
+Federal Agency for Cartography and Geodesy (BKG),Frankfurt am Main,DE,federal research institute (geodata infrastructure),bkg.bund.de,,none,,,,,,blocked,gaps
+Federal Institute for Geosciences and Natural Resources (BGR),Hannover,DE,federal research institute,bgr.bund.de,https://www.bgr.bund.de/DE/Karriere/Karrieremoeglichkeiten/karrieremoeglichkeiten_node.html,other,bgr,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+Federal Institute for Occupational Safety and Health (BAuA),Dortmund,DE,federal research institute,baua.de,,none,,,,,,blocked,gaps
+Federal Institute of Hydrology (BfG),Koblenz,DE,federal research institute,bafg.de,https://www.bafg.de/DE/1_Die_BfG/Arbeiten_in_der_BfG/Stellenangebote/stellenangebote_node.html,other,(shared federal portal),,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+Ferdinand-Braun-Institut (FBH),Berlin,DE,high-frequency and laser electronics,fbh-berlin.de,https://www.fbh-berlin.de/karriere/stellenangebote,own,fbh-berlin.de,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Forschungszentrum Jülich,Jülich,DE,"multidisciplinary research: energy, information, health",fz-juelich.de,,,,,,,,already in attempt-1,res_de
+fortiss – Research Institute of the Free State of Bavaria for software-intensive systems,Munich,DE,non-university software research institute,fortiss.org,https://www.fortiss.org/karriere/stellenangebote,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+Francis Crick Institute,London,GB,"biomedical research, bioinformatics",crick.ac.uk,,none,,,,,,blocked,res_intl
+Fraunhofer AISEC,Garching bei München,DE,IT security research,aisec.fraunhofer.de,,,,,,,,already in attempt-1,res_intl
+Fraunhofer FIT,Sankt Augustin,DE,information and software technology,fit.fraunhofer.de,https://www.fit.fraunhofer.de/de/jobs.html,own,fit,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+Fraunhofer HHI,Berlin,DE,"communication and imaging research, software",hhi.fraunhofer.de,,none,,,,,,blocked,res_intl
+Fraunhofer IAIS,Sankt Augustin,DE,AI and data science research,iais.fraunhofer.de,https://www.iais.fraunhofer.de/de/karriere/stellenangebote.html,own,iais,,,,,held back: Fraunhofer's group board,res_intl
+Fraunhofer IPA,Stuttgart,DE,automation and software research,ipa.fraunhofer.de,,none,,,,,,no careers page,res_intl
+Fraunhofer ISE,Freiburg im Breisgau,DE,energy systems research and data,ise.fraunhofer.de,,none,,,,,,no careers page,res_intl
+Fraunhofer SCAI,Sankt Augustin,DE,simulation and scientific software,scai.fraunhofer.de,https://www.scai.fraunhofer.de/de/karriere/stellenangebote.html,own,scai,,,,,held back: Fraunhofer's group board,res_intl
+Friedrich-Loeffler-Institut (FLI),Greifswald – Insel Riems,DE,federal research institute,fli.de,,none,,,,,,already in attempt-1,gaps
+Fritz Haber Institute of the Max Planck Society,Berlin,DE,chemistry research and computing,fhi.mpg.de,https://fhi.mpg.de/de/karriere,own,fhi,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",res_intl
+FZI Forschungszentrum Informatik,Karlsruhe,DE,applied computer science and technology transfer,fzi.de,,,,,,,,already in attempt-1,res_de
+Genomics England,London,GB,genomic data infrastructure (government-owned company),genomicsengland.co.uk,https://www.genomicsengland.co.uk/careers/open-positions,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+GEOMAR Helmholtz Centre for Ocean Research Kiel,Kiel,DE,ocean research and ocean data,geomar.de,https://www.geomar.de/karriere-campus/karriere/stellenangebote,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Georg-Eckert-Institut (GEI) for International Textbook Research,Braunschweig,DE,textbook research and digital education data,gei.de,https://www.gei.de/gei-aktuell/stellenangebote,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+German Cancer Research Center (DKFZ),Heidelberg,DE,cancer research with large data science groups,dkfz.de,https://www.dkfz.de/karriere/stellenangebote,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+German Center for Neurodegenerative Diseases (DZNE),Bonn,DE,neurodegeneration research,dzne.de,,,,,,,,already in attempt-1,res_de
+German Diabetes Center (DDZ),Düsseldorf,DE,Leibniz institute,ddz.de,https://ddz.de/karriere/,own,,,,,,blocked,gaps
+"German Environment Agency (Umweltbundesamt, UBA)",Dessau-Roßlau,DE,federal research institute,umweltbundesamt.de,,none,,,,,,no careers page,gaps
+German Federal Institute for Risk Assessment (BfR),Berlin,DE,federal research institute,bfr.bund.de,https://bfr.bund.de/karriere/stellenanzeigen/,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+German Institute for Economic Research (DIW Berlin),Berlin,DE,economic research and panel data (SOEP),diw.de,https://www.diw.de,own,diw.de,,,,,blocked,res_de
+German Primate Center (DPZ) Leibniz Institute for Primate Research,Göttingen,DE,primate research,dpz.eu,,none,,,,,,site down,res_de
+German Research Center for Artificial Intelligence (DFKI) Saarbrücken,Saarbrücken,DE,applied AI research,dfki.de,,,,,,,,already in attempt-1,res_de
+German Rheumatism Research Centre (DRFZ),Berlin,DE,Leibniz institute,drfz.de,,none,,,,,,already in attempt-1,gaps
+GESIS Leibniz Institute for the Social Sciences,Cologne,DE,social science data infrastructure,gesis.org,https://www.gesis.org/institut/karriere/karriere-bei-gesis-wir-suchen/personal-fuer-wissenschaftsmanagement-administration-informatik-datenkuration-und-weitere-berufsfelder,own,gesis.org,,,,,blocked,res_de
+GFZ Helmholtz Centre for Geosciences,Potsdam,DE,"geosciences, geodesy and geodata services",gfz-potsdam.de,,,,,,,,already in attempt-1,res_de
+GIGA German Institute for Global and Area Studies,Hamburg,DE,Leibniz institute,giga-hamburg.de,https://www.giga-hamburg.de,none,,,,,,blocked,gaps
+GÉANT Association,Amsterdam,NL,European research network and services,geant.org,https://geant.org/,unknown,,,,,,blocked,res_intl
+Health Data Research UK (HDR UK),London,GB,national health data research institute,hdruk.ac.uk,,,,,,,,already in attempt-1,gaps
+Health-RI,Utrecht,NL,national health research data infrastructure,health-ri.nl,,not looked up,,,,,,already in attempt-1,gaps
+Heidelberg Institute for Theoretical Studies (HITS),Heidelberg,DE,computational science research,h-its.org,,,,,,,,already in attempt-1,res_intl
+Helmholtz Centre for Infection Research (HZI),Braunschweig,DE,infection biology and bioinformatics,helmholtz-hzi.de,,,,,,,,already in attempt-1,res_de
+Helmholtz Munich,Neuherberg,DE,environmental health and computational biology,helmholtz-munich.de,,,,,,,,already in attempt-1,res_de
+High-Performance Computing Center Stuttgart (HLRS),Stuttgart,DE,HPC centre,hlrs.de,https://www.hlrs.de/careers/,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Hubrecht Institute,Utrecht,NL,"developmental biology research, computing",hubrecht.eu,,,,,,,,already in attempt-1,res_intl
+IKNL (Netherlands Comprehensive Cancer Organisation),Utrecht,NL,cancer registry and research data organisation,iknl.nl,https://vacatures.iknl.nl/,unknown (javascript job site),,,,,,blocked,gaps
+Institute of Labor Economics (IZA),Bonn,DE,labour economics research and data,iza.org,https://www.iza.org/ueber-uns/jobs,unknown,,,,,,site down,res_de
+James Hutton Institute,Dundee,GB,"land and food research, data",hutton.ac.uk,https://www.hutton.ac.uk/careers-opportunities/,own,hutton.ac.uk,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+JIVE (Joint Institute for VLBI ERIC),Dwingeloo,NL,international research organisation (ERIC),jive.eu,https://www.jive.eu/vacancies-jive.html,recruitee,astron1,,,,,held back: the same ASTRON board as astron,gaps
+John Innes Centre,Norwich,GB,plant science research and bioinformatics,jic.ac.uk,,,,,,,,already in attempt-1,res_intl
+KIT Steinbuch Centre for Computing (SCC),Karlsruhe,DE,HPC and scientific computing centre,scc.kit.edu,,,,,,,,already in attempt-1,res_de
+KNAW (Royal Netherlands Academy of Arts and Sciences) – central job board,Amsterdam,NL,"research organisation, central job board",knaw.nl,https://www.knaw.nl/,unknown,,,,,,blocked,gaps
+KNMI (Royal Netherlands Meteorological Institute),De Bilt,NL,"weather and climate research, data and HPC",knmi.nl,,none,knmi.nl,,,,,no careers page,res_intl
+Leibniz Centre for Agricultural Landscape Research (ZALF),Müncheberg,DE,agricultural landscape research and modelling,zalf.de,https://www.zalf.de,own,zalf.de,,,,,blocked,res_de
+Leibniz Institute for Baltic Sea Research Warnemünde (IOW),Rostock,DE,marine research and modelling,io-warnemuende.de,,,,,,,,not looked up,res_de
+Leibniz Institute for Food Systems Biology at the Technical University of Munich (LSB),Freising,DE,Leibniz institute,leibniz-lsb.de,,,,,,,,not looked up,gaps
+Leibniz Institute for Immunotherapy (LIT),Regensburg,DE,Leibniz institute,lit.eu,,none,,,,,,blocked,gaps
+Leibniz Institute for Media Research | Hans-Bredow-Institut (HBI),Hamburg,DE,Leibniz institute,leibniz-hbi.de,https://www.leibniz-hbi.de,none,,,,,,site down,gaps
+Leibniz Institute for Solar Physics (KIS),Freiburg im Breisgau,DE,Leibniz institute,leibniz-kis.de,https://leibniz-kis.de/de/stellenangebote/,own,,,,,,blocked,gaps
+Leibniz Institute for Tropospheric Research (TROPOS),Leipzig,DE,atmospheric research and measurement data,tropos.de,https://www.tropos.de/institut/beruf-karriere/stellenausschreibungen,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Leibniz Institute of Plant Genetics and Crop Plant Research (IPK),Gatersleben,DE,plant genetics and bioinformatics,ipk-gatersleben.de,,none,,,,,,already in attempt-1,res_de
+Leibniz Institute of Virology (LIV),Hamburg,DE,Leibniz institute,leibniz-liv.de,https://leibniz-liv.de/karriere,own,,,,,,blocked,gaps
+Leibniz Institute on Aging – Fritz Lipmann Institute (FLI),Jena,DE,Leibniz institute,leibniz-fli.de,,unknown,,,,,,already in attempt-1,gaps
+Leibniz Supercomputing Centre (LRZ),Garching,DE,HPC and data centre for Bavaria and Germany,lrz.de,,none,,,,,,already in attempt-1,res_de
+Leibniz-Institut für Agrartechnik und Bioökonomie (ATB),Potsdam,DE,agricultural engineering and bioeconomy,atb-potsdam.de,https://www.atb-potsdam.de/de/karriere/offene-stellen,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Leibniz-Institut für innovative Mikroelektronik (IHP),Frankfurt (Oder),DE,microelectronics and wireless systems,ihp-microelectronics.com,,,,,,,,not looked up,res_de
+Leibniz-Institut für Kristallzüchtung (IKZ),Berlin,DE,crystal growth,ikz-berlin.de,https://www.ikz-berlin.de/karriere/stellenangebote,own,,,,,,already in attempt-1,res_de
+Leibniz-Institut für Nutztierbiologie (FBN),Dummerstorf,DE,farm animal biology,fbn-dummerstorf.de,,none,,,,,,site down,res_de
+Leibniz-Institut für Oberflächenmodifizierung (IOM),Leipzig,DE,surface engineering,iom-leipzig.de,https://www.iom-leipzig.de/karriere/stellenangebote.html,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Leibniz-Institut für Pflanzenbiochemie (IPB),Halle (Saale),DE,plant biochemistry and metabolomics,ipb-halle.de,,,,,,,,already in attempt-1,res_de
+Leibniz-Institut für Photonische Technologien (IPHT),Jena,DE,photonics,leibniz-ipht.de,https://www.leibniz-ipht.de/karriere/stellenportal/,own,,,,,,already in attempt-1,res_de
+Leibniz-Institut für Polymerforschung Dresden (IPF),Dresden,DE,polymer research,ipfdd.de,,none,,,,,,site down,res_de
+Leibniz-Institut für Umweltmedizin (IUF),Düsseldorf,DE,environmental medicine,iuf-duesseldorf.de,https://iuf-duesseldorf.de/karriere/stellenausschreibungen/,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Leibniz-Institute of Freshwater Ecology and Inland Fisheries (IGB),Berlin,DE,freshwater ecology,igb-berlin.de,https://www.igb-berlin.de/stellenangebote,softgarden,igb,,,,,blocked,res_de
+LIAG Institute for Applied Geophysics,Hannover,DE,geophysics research institute,liag-institut.de,,own,,,,,,blocked,gaps
+Max Born Institute for Nonlinear Optics and Short Pulse Spectroscopy (MBI),Berlin,DE,Leibniz institute,mbi-berlin.de,https://mbi-berlin.de/career,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+Max Delbrück Center for Molecular Medicine (MDC),Berlin,DE,molecular medicine and systems biology,mdc-berlin.de,,,,,,,,already in attempt-1,res_de
+Max Planck Computing and Data Facility (MPCDF),Garching,DE,HPC and data centre for the Max Planck Society,mpcdf.mpg.de,https://www.mpcdf.mpg.de/career,own,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",res_de
+Max Planck Digital Library (MPDL),Munich,DE,digital library and research data infrastructure,mpdl.mpg.de,https://www.mpdl.mpg.de,own,mpdl.mpg.de,,,,,blocked,res_de
+Max Planck Institute for Astrophysics,Garching,DE,astrophysics and simulation,mpa-garching.mpg.de,https://www.mpa-garching.mpg.de/vacancies,own,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",res_de
+Max Planck Institute for Behavioral Economics,Bonn,DE,Max Planck institute,econ.mpg.de,https://www.econ.mpg.de/en/vacancies,other,max-gemeinschaftsguetern,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",gaps
+Max Planck Institute for Biological Cybernetics,Tübingen,DE,neuroscience and machine learning,kyb.tuebingen.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Biological Intelligence,Martinsried / Seewiesen,DE,Max Planck institute,bi.mpg.de,https://www.bi.mpg.de/stellenangebote,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+Max Planck Institute for Biology of Ageing,Cologne,DE,ageing research,age.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Brain Research,Frankfurt am Main,DE,neuroscience,brain.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Chemical Ecology,Jena,DE,chemical ecology,ice.mpg.de,https://www.ice.mpg.de/95314/job-offers,own,ice.mpg.de,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",res_de
+Max Planck Institute for Chemical Energy Conversion,Mülheim an der Ruhr,DE,chemical energy conversion research,cec.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Chemical Physics of Solids,Dresden,DE,Max Planck institute,cpfs.mpg.de,https://www.cpfs.mpg.de/de/jobs,own,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",gaps
+Max Planck Institute for Chemistry,Mainz,DE,atmospheric and geochemistry research,mpic.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Coal Research,Mülheim an der Ruhr,DE,catalysis and chemistry research,kofo.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Demographic Research,Rostock,DE,demographic research and data,demogr.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Dynamics and Self-Organization,Göttingen,DE,complex systems and data-driven physics,ds.mpg.de,https://www.ds.mpg.de/stellenangebote,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Max Planck Institute for Empirical Aesthetics,Frankfurt am Main,DE,empirical aesthetics research,ae.mpg.de,https://www.ae.mpg.de,own,ae.mpg.de,,,,,blocked,res_de
+Max Planck Institute for Evolutionary Anthropology,Leipzig,DE,evolutionary anthropology and data-intensive research,eva.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Evolutionary Biology,Plön,DE,Max Planck institute,evolbio.mpg.de,https://www.evolbio.mpg.de/1639143/stellenangebote,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+Max Planck Institute for Extraterrestrial Physics,Garching,DE,space and astrophysics instruments and data,mpe.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Heart and Lung Research,Bad Nauheim,DE,cardiopulmonary research,mpi-bn.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Human Cognitive and Brain Sciences,Leipzig,DE,cognitive neuroscience with imaging and data groups,cbs.mpg.de,https://www.cbs.mpg.de/stellenmarkt/stellenangebote,other,5218,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",res_de
+Max Planck Institute for Human Development,Berlin,DE,human development research with data science groups,mpib-berlin.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Infection Biology,Berlin,DE,infection biology,mpiib-berlin.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Informatics,Saarbrücken,DE,computer science research,mpi-inf.mpg.de,,,,,,,,already in attempt-1,res_de
+Max Planck Institute for Innovation and Competition,Munich,DE,intellectual property and competition research,ip.mpg.de,https://www.ip.mpg.de/de/das-institut/stellenangebote,own,ip.mpg.de,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",res_de
+"Max Planck Institute for Intelligent Systems, Tübingen",Tübingen,DE,machine learning and robotics,is.mpg.de,https://is.mpg.de/careers,none,,,,,,blocked,res_de
+Max Planck Institute for Marine Microbiology,Bremen,DE,marine microbiology,mpi-bremen.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Mathematics,Bonn,DE,pure mathematics,mpim-bonn.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Mathematics in the Sciences,Leipzig,DE,mathematics and data-driven science,mis.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Medical Research,Heidelberg,DE,biomedical research,mpimf-heidelberg.mpg.de,https://www.mpimf-heidelberg.mpg.de/career/job_board,own,mpimf-heidelberg.mpg.de,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Max Planck Institute for Metabolism Research,Cologne,DE,Max Planck institute,sf.mpg.de,https://www.sf.mpg.de/en,none,,,,,,no careers page,gaps
+Max Planck Institute for Meteorology,Hamburg,DE,climate and Earth system modelling,mpimet.mpg.de,https://mpimet.mpg.de/karriere/stellenangebote,own,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",res_de
+Max Planck Institute for Molecular Biomedicine,Münster,DE,molecular biomedicine,mpi-muenster.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Molecular Genetics,Berlin,DE,molecular genetics and genomics,molgen.mpg.de,,,,,,,,already in attempt-1,res_de
+Max Planck Institute for Nuclear Physics,Heidelberg,DE,nuclear and astroparticle physics,mpi-hd.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Physics (Werner Heisenberg Institute),Munich,DE,particle physics,mpp.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Plant Breeding Research,Cologne,DE,plant biology and breeding,mpipz.mpg.de,,none,,,,,,already in attempt-1,res_de
+Max Planck Institute for Polymer Research,Mainz,DE,polymer science,mpip-mainz.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Psycholinguistics,Nijmegen,NL,"language research, language data and IT",mpi.nl,,none,,,,,,no careers page,res_intl
+Max Planck Institute for Radio Astronomy,Bonn,DE,radio astronomy and data processing,mpifr-bonn.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Security and Privacy,Bochum,DE,security and privacy research,mpi-sp.org,,none,,,,,,already in attempt-1,res_de
+Max Planck Institute for Social Anthropology,Halle (Saale),DE,Max Planck institute,eth.mpg.de,https://www.eth.mpg.de/2919699/career,umantis,5034,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",gaps
+Max Planck Institute for Social Law and Social Policy,Munich,DE,social law research,mpisoc.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Software Systems,Saarbrücken,DE,computer science and software systems research,mpi-sws.org,,,,,,,,already in attempt-1,res_de
+Max Planck Institute for Solar System Research,Göttingen,DE,solar system and space science,mps.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Solid State Research,Stuttgart,DE,solid state physics and materials,fkf.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Sustainable Materials,Düsseldorf,DE,materials research and computational materials science,mpie.de,,,,,,,,not looked up,res_de
+Max Planck Institute for Tax Law and Public Finance,Munich,DE,tax law research,tax.mpg.de,https://www.tax.mpg.de/de/institut/stellenangebote,own,tax.mpg.de,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",res_de
+Max Planck Institute for Terrestrial Microbiology,Marburg,DE,microbiology,mpi-marburg.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for the History of Science,Berlin,DE,Max Planck institute,mpiwg-berlin.mpg.de,https://www.mpiwg-berlin.mpg.de/news-events/career/opportunities,own,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",gaps
+Max Planck Institute for the Physics of Complex Systems,Dresden,DE,theoretical and computational physics,pks.mpg.de,https://www.pks.mpg.de/work-with-us,own,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",res_de
+Max Planck Institute for the Science of Light,Erlangen,DE,Max Planck institute,mpl.mpg.de,https://mpl.mpg.de/divisions/marquardt-division/job-opportunities,own,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",gaps
+Max Planck Institute for the Structure and Dynamics of Matter,Hamburg,DE,ultrafast and condensed matter physics,mpsd.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute for the Study of Religious and Ethnic Diversity,Göttingen,DE,Max Planck institute,mmg.mpg.de,https://www.mmg.mpg.de/stellenausschreibungen,own,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",gaps
+Max Planck Institute for the Study of Societies (MPIfG),Cologne,DE,Max Planck institute,mpifg.de,https://www.mpifg.de,none,,,,,,site down,gaps
+Max Planck Institute of Animal Behavior,Konstanz,DE,animal behaviour research,ab.mpg.de,https://www.ab.mpg.de/322153/job-offers,own,ab.mpg.de,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",res_de
+Max Planck Institute of Biochemistry,Martinsried (Planegg),DE,Max Planck institute,biochem.mpg.de,,unknown,,,,,,already in attempt-1,gaps
+Max Planck Institute of Biophysics,Frankfurt am Main,DE,Max Planck institute,biophys.mpg.de,https://www.biophys.mpg.de/career/people-culture,own,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",gaps
+Max Planck Institute of Colloids and Interfaces,Potsdam,DE,colloid and interface science,mpikg.mpg.de,https://www.mpikg.mpg.de/karriere,own,mpikg.mpg.de,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",res_de
+Max Planck Institute of Geoanthropology,Jena,DE,Max Planck institute,gea.mpg.de,https://www.gea.mpg.de/12033/job-offers,other,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",gaps
+Max Planck Institute of Immunobiology and Epigenetics,Freiburg,DE,immunology and epigenetics,immunbio.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Institute of Molecular Cell Biology and Genetics (MPI-CBG),Dresden,DE,Max Planck institute,mpi-cbg.de,,unknown,,,,,,already in attempt-1,gaps
+Max Planck Institute of Molecular Physiology,Dortmund,DE,Max Planck institute,mpi-dortmund.mpg.de,https://www.mpi-dortmund.mpg.de/aktuelles/jobs,own,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",gaps
+Max Planck Institute of Molecular Plant Physiology,Potsdam,DE,Max Planck institute,mpimp-golm.mpg.de,https://www.mpimp-golm.mpg.de/2285789/karriere,own,,,,,,"held back: the jobs read are the Max Planck Society's general job page, not the institute's own list",gaps
+Max Planck Institute of Psychiatry,Munich,DE,Max Planck institute,psych.mpg.de,https://www.psych.mpg.de/2905698/job-opportunities,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+Max Planck Institute of Quantum Optics,Garching,DE,quantum optics,mpq.mpg.de,,,,,,,,not looked up,res_de
+Max Planck Society (Max-Planck-Gesellschaft) – head office and central job board,Munich,DE,"research organisation, central job board",mpg.de,,unknown,,,,,,already in attempt-1,gaps
+Met Office,Exeter,GB,"weather and climate science, HPC",metoffice.gov.uk,,none,,,,,,no careers page,res_intl
+MRC Laboratory of Medical Sciences (LMS),London,GB,MRC (UKRI) institute,lms.mrc.ac.uk,https://lms.mrc.ac.uk/work-and-study/vacancies/,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+MRC Laboratory of Molecular Biology,Cambridge,GB,molecular biology research and computing,mrc-lmb.cam.ac.uk,,none,,,,,,blocked,res_intl
+Naturalis Biodiversity Center,Leiden,NL,natural history research and data,naturalis.nl,https://www.naturalis.nl/over-ons/werken-bij-naturalis,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+Netherlands Forensic Institute (NFI),The Hague,NL,forensic research and data,forensicinstitute.nl,https://www.forensicinstitute.nl/en/careers-nfi,own,,,,,,blocked,res_intl
+NHR@FAU,Erlangen,DE,national HPC centre (NHR),nhr.fau.de,https://hpc.fau.de/about-us/jobs/,other,,,,,,"held back: the university's job board (every faculty job), not the computing centre's",res_de
+NIAB,Cambridge,GB,"plant breeding and crop research, data",niab.com,https://www.niab.com/careers/vacancies,own,niab.com,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+NIOO-KNAW Netherlands Institute of Ecology,Wageningen,NL,KNAW institute,nioo.knaw.nl,https://www.nioo.knaw.nl/nl/vacatures,unknown,,,,,,blocked,gaps
+NLR (Royal Netherlands Aerospace Centre),Amsterdam,NL,"aerospace research, software and data",nlr.nl,,unknown,,,,,,already in attempt-1,res_intl
+NWO-I (NWO Institutes Organisation),Utrecht,NL,"research organisation, central job board",nwo-i.nl,https://www.nwo-i.nl/werken-bij,none,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",gaps
+OFFIS – Institute for Information Technology,Oldenburg,DE,non-university IT research institute,offis.de,,,,,,,,already in attempt-1,gaps
+Our Future Health,London,GB,health research programme and data infrastructure (charity),ourfuturehealth.org.uk,https://apply.workable.com/our-future-health/,workable,our-future-health,,,,,ok (workable),gaps
+Paul-Drude-Institut für Festkörperelektronik (PDI),Berlin,DE,Leibniz institute,pdi-berlin.de,,none,,,,,,blocked,gaps
+Paul-Ehrlich-Institut (PEI),Langen,DE,vaccine and biomedicine regulatory research,pei.de,https://www.pei.de/karriere,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Pirbright Institute,Woking,GB,animal virus research and data,pirbright.ac.uk,https://pirbright.ac.uk/jobs,other,pirbright,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+Potsdam Institute for Climate Impact Research (PIK),Potsdam,DE,climate impact research and modelling,pik-potsdam.de,https://www.pik-potsdam.de/en/people/career/jobs,own,pik-potsdam.de,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+Quadram Institute,Norwich,GB,"food and gut health research, bioinformatics",quadram.ac.uk,,own,quadram.ac.uk,,,,,already in attempt-1,res_intl
+RIVM,Bilthoven,NL,"national public health institute, data science",rivm.nl,https://www.rivm.nl/werken-bij-rivm,own,,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+Robert Koch-Institut (RKI),Berlin,DE,public health research and surveillance data,rki.de,https://jobs.rki.de,own,,,,,,site down,res_de
+Rosalind Franklin Institute,"Harwell, Didcot",GB,"life science technology institute, data",rfi.ac.uk,,,,,,,,already in attempt-1,res_intl
+Rothamsted Research,Harpenden,GB,"agricultural research, data and modelling",rothamsted.ac.uk,https://jobs.rothamsted.ac.uk/,own,jobs.rothamsted.ac.uk,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+Satellite Applications Catapult,"Harwell, Didcot",GB,technology innovation centre (Catapult),sa.catapult.org.uk,,,,,,,,already in attempt-1,gaps
+Science and Technology Facilities Council (STFC),Swindon,GB,"national research council, facilities and computing",stfc.ac.uk,https://www.stfc.ac.uk/careers,own,stfc,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+Scottish Association for Marine Science (SAMS),Oban,GB,marine research and data,sams.ac.uk,https://www.sams.ac.uk/vacancies/,own,sams.ac.uk,,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_intl
+Senckenberg Gesellschaft für Naturforschung,Frankfurt am Main,DE,biodiversity research and natural history collections data,senckenberg.de,https://www.senckenberg.de/de/stellenanzeigen/,softgarden,jobdb.softgarden.de (account not shown),,,,,"held back: the jobs read are menu, research-group, news or staff-profile links; the real job list loads by script or sits elsewhere",res_de
+SRON Netherlands Institute for Space Research,Utrecht,NL,"space research, instrument software and data",sron.nl,,,,,,,,already in attempt-1,res_intl
+TIB Leibniz Information Centre for Science and Technology,Hannover,DE,science library and research data infrastructure,tib.eu,https://www.tib.eu/de/karriere,own,tib.eu,,,,,blocked,res_de
+TNO,Delft,NL,"applied research organisation, software and data",tno.nl,,own,tno.nl,,,,,already in attempt-1,res_intl
+UK Atomic Energy Authority (Culham),Abingdon,GB,"fusion research, software and HPC",ukaea.uk,,none,,,,,,site down,res_intl
+UK Biobank,Stockport,GB,research data resource (charity),ukbiobank.ac.uk,,none,,,,,,blocked,gaps
+United Kingdom National Nuclear Laboratory (UKNNL),Warrington,GB,government-owned national laboratory,uknnl.com,,none,,,,,,blocked,gaps
+Wageningen Research,Wageningen,NL,applied research foundation,wur.nl,,not looked up,,,,,,already in attempt-1,gaps
+Weierstrass Institute for Applied Analysis and Stochastics (WIAS),Berlin,DE,applied mathematics and scientific computing,wias-berlin.de,,,,,,,,already in attempt-1,res_de
+Wellcome Sanger Institute,Hinxton,GB,genomics research and computing,sanger.ac.uk,,,,,,,,already in attempt-1,res_intl
+Westerdijk Fungal Biodiversity Institute,Utrecht,NL,"KNAW institute (bioinformatics, software engineering)",wi.knaw.nl,https://www.wi.knaw.nl/nl/vacatures,unknown,,,,,,blocked,gaps
+ZB MED Leibniz Information Centre for Life Sciences,Köln,DE,life science information infrastructure and IT,zbmed.de,,,,,,,,already in attempt-1,res_intl
+Zuse Institute Berlin (ZIB),Berlin,DE,computational mathematics and HPC (hosts NHR@ZIB),zib.de,,none,,,,,,already in attempt-1,res_de
