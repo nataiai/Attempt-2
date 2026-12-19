@@ -81,8 +81,8 @@ Gaps in attempt-1 that this check found:
 | [`famous_targets.csv`](famous_targets.csv) | 171 famous Germany-based companies that were missing, same format (see [Famous Germany-based companies](#famous-germany-based-companies)). |
 | [`research/famous_coverage.csv`](research/famous_coverage.csv) | The 317 famous companies checked, where each one is covered or why it is still missing. |
 | [`research/accounts.csv`](research/accounts.csv) | Every job-board account that was checked (12,438), with jobs, IT jobs per country, verdict counts and status. Use it to avoid checking an account twice. |
-| [`research/map_koeln_muelheim.csv`](research/map_koeln_muelheim.csv) | 297 organisations in and around I/D Cologne (Köln-Mülheim) from the map, the LEI register and the landlords' tenant lists, with careers page, job system, jobs listed and whether each was added (see [Offices on the map](#offices-on-the-map-köln-18-dec)). |
-| [`research/map_koeln.csv`](research/map_koeln.csv) | 123 Köln employers from the city-wide map search whose rows were checked against the live site, with the verdict and the reason. |
+| [`research/map_koeln_muelheim.csv`](research/map_koeln_muelheim.csv) | 307 organisations in and around I/D Cologne (Köln-Mülheim) from the map, the LEI register and the landlords' tenant lists, with careers page, job system, jobs listed and whether each was added (see [Offices on the map](#offices-on-the-map-köln-18-dec)). |
+| [`research/map_koeln.csv`](research/map_koeln.csv) | 141 Köln employers from the city-wide map search whose rows were checked against the live site, with the verdict and the reason. |
 | [`research/industries.md`](research/industries.md) | The industries to search, in order (global-talent sectors first, games first), with the status and counts of each. |
 | [`research/space_de.csv`](research/space_de.csv) | 92 space companies and organisations (55 in Germany, 26 UK, 11 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
 | [`research/robotics_de.csv`](research/robotics_de.csv) | 150 robotics, drone and autonomous-systems companies (104 in Germany, 32 UK, 14 NL; Dec 2026 search), with careers page, job system, the IT jobs attempt-1's collector read, and whether it was added. |
@@ -199,10 +199,12 @@ A third way in, next to the job systems and the industry lists: by **where the o
 | … already in attempt-1 | 33 | 71 (64 by the selection, 7 more found by the agents) |
 | … careers pages read | 79 researched by agents, all read with the collector | 1,259 IT-type and 2,448 office-type read so far |
 | … rows proposed and checked | 39 | 123 |
-| **Added to attempt-1** (source `map-18dec`) | **23** | **72** (4 of them group boards: adesso, NEXUS, Medialine, ISGUS) |
+| **Added to attempt-1** (source `map-18dec`) | **24** (with Sparkasse KölnBonn) | **82** (4 of them group boards: adesso, NEXUS, Medialine, ISGUS) |
 | Held back or left out | 16 (big non-IT employers with no IT job now, whole worldwide boards, lists drawn by script) | 44 |
 
 What it found that the other searches missed: small Köln IT firms and system houses with their own job page and no job system (netzorange, Mahr EDV, DOM I.T., Trevedi), firms with a hosted board under another name (talentsconnect, Perbility, NX3), and larger IT employers whose Köln office is not their head office (q.beyond, Sopra Steria Germany, HRS, NTT DATA Business Solutions). The yield is low per address: most places on a map are shops, practices and one-person businesses, and most office tenants are not IT employers. A district gives about one new IT employer per 20 organisations, and the rest of the city about one per 40 places read.
+
+What the deep look at the district added (19 Dec): tenant lists and press name employers the map does not (Renault Deutschland's HQ, Sparkasse KölnBonn, JTI, BBL — found via Art-Invest letting releases and imprints). I/D Cologne is only about half built: all seven finished buildings are fully let, and the SCALA tower and STELLWERK (about 33,000 m²) are still to come, so new tenants will be announced with their pre-lets. Small Mülheim IT firms (under ~20 staff) usually run no job board at all: hiring is "write to us", so they can only be research-list entries, not collector rows.
 
 The lists are [`research/map_koeln_muelheim.csv`](research/map_koeln_muelheim.csv) (the district) and [`research/map_koeln.csv`](research/map_koeln.csv) (the checked Köln rows). One-person businesses, people's names and contact data are left out.
 
@@ -235,7 +237,7 @@ python discovery/select_sites.py checks.csv --jobs jobs.jsonl --candidates candi
 
 ## Not done yet
 
-- **The rest of Köln on the map.** The quick read of the city's office-type places stopped at 2,448 of 7,045 (and 1,259 of 1,600 IT-type places); `check_sites.py` continues where it stopped. Other cities' office districts (Düsseldorf Medienhafen, Frankfurt Europaviertel, Munich Werksviertel, Berlin Mediaspree) would work the same way.
+- **The rest of Köln on the map.** The quick read of the city's office-type places stopped at 2,448 of 7,045 (the 1,600 IT-type places are done); `check_sites.py` continues where it stopped. Other cities' office districts (Düsseldorf Medienhafen, Frankfurt Europaviertel, Munich Werksviertel, Berlin Mediaspree) would work the same way.
 - **Most Ashby and Greenhouse boards.** Common Crawl lists about 4,388 Ashby and 7,065 Greenhouse accounts, mostly US companies. Their APIs sit on one host each, so at 2–4 s per request a full pass takes hours. So far only these were checked:
   - the startup-name guesses
   - the Greenhouse boards with German-language pages

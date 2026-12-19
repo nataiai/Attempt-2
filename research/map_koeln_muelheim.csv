@@ -17,7 +17,7 @@ FOGTEC Brandschutz GmbH,FOGTEC Brandschutz GmbH,Schanzenstraße 19a,fire protect
 GreenPocket GmbH,Greenpocket Gmbh,Schanzenstraße 6,energy software,,high,http://www.greenpocket.de/,http://www.greenpocket.de/,,,15,added,overture
 iFunds Germany GmbH,Ifunds Germany Gmbh,Schanzenstraße 35,fundraising software,,high,https://www.ifunds-germany.de/,https://www.ifunds-germany.de/karriere/,,,0,added,overture
 ithinx GmbH,ithinx GmbH,Am Kabellager 7,IoT software engineering,,high,https://www.ithinx.io/,https://www.ithinx.io/karriere/,,,1,added,overture
-JT International Germany GmbH,Jt International Germany Gmbh,Peter-Huppertz-Straße 11,"tobacco, German head office",Japan Tobacco International,medium,https://www.jti.com/,https://jobs.jti.com/search/?q=&locationsearch=&optionsFacetsDD_country=DE,successfactors,jobs.jti.com,226,added,overture
+JT International Germany GmbH,Jt International Germany Gmbh,"HANGAR, Peter-Huppertz-Str. 11 (I/D Cologne)","tobacco, German head office",Japan Tobacco International,medium,https://www.jti.com/,https://jobs.jti.com/search/?q=&locationsearch=&optionsFacetsDD_country=DE,successfactors,jobs.jti.com,226,added,overture
 Kegler IT,,"Schanzenstraße 39c, 51063 Köln (Innovation Lab; head office at Nelly-Sachs-Straße 4 in another town)",IT service provider; its Cologne branch is called Innovation Lab,,high,https://www.kegler-it.com/,https://www.kegler-it.com/jobs/,personio,kegler-it-service-gmbh.de,3,added,sweep:schanzen
 KEYENCE DEUTSCHLAND GmbH,,"Schanzenstraße 6-20, 51063 Köln","sensors, measuring systems and factory automation; branch office of a Japanese group",,medium,https://www.keyence.de,https://career.keyence.de/go/JOBS/2945201/,successfactors,career.keyence.de,4,added,sweep:gap
 KHD Humboldt Wedag International AG,,"Schanzenstraße 6-20, 51063 Köln (Carlswerk; unit not stated)",cement plant engineering,,medium,https://www.khd.com,https://www.khd.com/career/,personio,humboldtwedaggmbh.de,2,added,sweep:gap
@@ -31,6 +31,7 @@ NTT DATA Business Solutions AG,NTT Data Business Solutions AG,Schanzenstraße 37
 PTA GmbH,PTA GmbH,Schanzenstr. 31,IT consulting,,high,http://www.pta.de/,http://www.pta.de/,,,12,added,overture
 REWE digital GmbH,REWE digital GmbH,Schanzenstraße 6-20,retail software development,REWE Group,high,https://www.rewe-digital.com/,https://www.rewe-digital.com/de/jobs,dvinci,rewe-digital,8,added,osm+overture
 Solvares FSM GmbH,,"Peter-Huppertz-Straße 5, 51063 Köln","Software company (field service management, route planning), Solvares Group, head office in Heikendorf; job ads name Köln as a location",,high,https://solvares-fieldservice.com/,https://solvares.com/karriere/,personio,solvares.de,11,added,sweep:press
+Sparkasse KölnBonn,,"Güterhaus, I/D Cologne (advice centre)","savings bank, about 3,500 staff",,medium,https://www.sparkasse-koelnbonn.de/,https://karriere.sparkasse-koelnbonn.de/jobs/,,,17,added,press + tenant lists
 Stadt Köln - Amt für Schulentwicklung,,"Güterhaus, Peter-Huppertz-Straße 7, 51063 Köln","City authority (school administration office); the city is anchor tenant with about 400 staff on 8,300 m2",,medium,https://www.stadt-koeln.de/,https://karriere.stadt-koeln.de/search/?q=,successfactors,karriere.stadt-koeln.de,13,added,sweep:addr-idc+addr-west+official+press
 sunzinet GmbH,sunzinet GmbH,Schanzenstraße 23,digital agency,,high,https://www.sunzinet.com/,https://www.sunzinet.com/offene-stellen,dvinci,sunzinet,1,added,osm+overture
 Technische Hochschule Köln,,"Schanzenstraße 28, 51063 Köln",Public university of applied sciences; its institutes Cologne Game Lab and Code & Context sit here,,medium,https://www.th-koeln.de/,https://www.th-koeln.de/hochschule/stellenangebote_90041.php,,,10,added,sweep:schanzen
@@ -51,6 +52,7 @@ access KellyOCG GmbH,access KellyOCG,"Schanzenstraße 23, 51063 Cologne",recruit
 Advanced Dynamics GmbH,Advanced Dynamics GmbH,Schanzenstraße 24,engineering services,,medium,https://www.advanceddynamics.de,,,,0,left out: no careers page,overture
 AIM-West-Antriebstechnik GmbH & Co. KG,AIM-West-Antriebstechnik GmbH & Co,Schanzenstraße 30,drive technology,,low,http://www.inkoma.de,,,,0,left out: scan: error,overture
 AMC All Media Communication UG,AMC All Media Communication UG,Schanzenstr. 22,advertising agency,,low,https://www.gelbeseiten.de/gsbiz/40077b95-8b51-4d1b-a27f-987dd5073274,,,,1,"unclear: scan: links found, but the titles do not look like job ads",overture
+apiro Entertainment,,"Depot 1, Carlswerk area",musical producer (from Nov 2026),,low,,,,,,"left out: theatre operator, not IT",Stadt Köln press release
 Areas Deutschland Holding GmbH,Areas Deutschland Holding Gmbh,Carlswerkstraße 11,travel catering,Areas,medium,http://de.areas.com/,,,,7,"left out: scan: real job list (ad titles), no IT job in scope now",overture
 areto consulting gmbh,Areto Consulting Gmbh,Schanzenstraße 6,data and BI consulting,,high,http://www.areto.de/,,,,8,already in attempt-1,overture+lei
 Art-Invest Real Estate Funds GmbH,Art-Invest Real Estate Funds GmbH,Am Kabellager 11 - 13,real estate fund management,Art-Invest Real Estate,medium,https://www.art-invest.de/,https://art-invest.softgarden.io/de/vacancies,softgarden,art-invest,8,left out: same board as Art-Invest,lei
@@ -66,6 +68,7 @@ Baumwollkontor CCAA GmbH,Baumwollkontor Ccaa Gmbh,Schanzenstraße 29A,textile tr
 Bauwestco Immobilien GmbH,,"Am Kabellager 11-13, 51063 Köln",Real estate broker,,low,,,,,,left out: no website in the map data,sweep:addr-idc
 Bavaria Entertainment GmbH,Bavaria Entertainment GmbH,Schanzenstraße 22,TV production,Bavaria Film,medium,https://www.bavaria-entertainment.de/,https://www.bavaria-entertainment.de/karriere,,,0,"left out: small, not IT, or no job list",overture
 BBL GmbH,BBL GmbH Gesellschaft der Basketball-Bundesliga,Am Kabellager 11-13,sports league office,,low,,,,,,left out: no website in the map data,lei
+BBL GmbH (easyCredit Basketball Bundesliga),,Am Kabellager 11-13,"basketball league head office, about 25 office staff",,low,https://www.easycredit-bbl.de/,https://www.easycredit-bbl.de/bbl/jobs,,,0,"left out: no job now, rarely IT",press + imprint
 Beamer-Discount.de,Beamer-Discount.de,Schanzenstraße 7,online AV retail,,medium,https://www.beamer-discount.de/,https://visunext.jobs.personio.de/,personio,visunext.de,5,"left out: small, not IT, or no job list",overture
 Bechtle IT-Systemhaus Köln,Bechtle IT Systemhaus,Schanzenstraße 41D,IT systems house,Bechtle,high,http://www.bechtle.com/unternehmen/bechtle-standorte/systemhaus/koeln,,,,,already in attempt-1 (targets:bechtle-bonn),overture
 bellicon Deutschland GmbH,bellicon Deutschland GmbH,Schanzenstraße 6,"fitness trampolines, e-commerce",bellicon,medium,https://www.bellicon.com,,,,0,left out: no careers page,overture
@@ -105,6 +108,7 @@ Dassault Systèmes,,"Am Kabellager 11-13, 51063 Köln",Branch office of the Fren
 DATAGROUP,DATAGROUP,"Gebäude Wickelei 2.12, Schanzenstr. 6-20",IT services,DATAGROUP SE,high,https://www.datagroup.de/datagroup/its-datagroup/standorte/koeln/,,,,,already in attempt-1 (targets:datagroup-service-hub),overture
 DATAGROUP Köln GmbH,Datagroup Köln GmbH,Schanzenstraße 6-20,IT services,DATAGROUP SE,high,https://www.datagroup.de/ueber-uns/its-datagroup/standorte/koeln/,,,,,already in attempt-1 (targets:datagroup-service-hub),osm+lei
 defacto realations Köln GmbH,defacto realations Köln GmbH,Schanzenstr. 6-20,CRM and dialogue agency,defacto,medium,http://www.defacto-realations.de,https://www.defacto.de/de/karriere,,,0,"left out: small, not IT, or no job list",overture
+Design Offices GmbH,,Patiohaus (operator),"coworking and flex-office operator, about 40 locations",,low,https://www.designoffices.de/,https://designoffices.softgarden.io/de/vacancies,softgarden,designoffices,,"left out: hospitality and location roles, IT rare",press
 detector GmbH,detector GmbH,Schanzenstr. 37,business consulting,,low,http://www.detector.de,,,,1,"unclear: scan: links found, but the titles do not look like job ads",overture
 Deutsche Hochschule für Gesundheit und Sport,,"Schanzenstraße 2-4, 51063 Köln","Private university, study centre (office and teaching space)",,low,https://www.dhgs-hochschule.de/,,,,9,"unclear: scan: public body, school, care, staffing firm or job board by its name or the m",sweep:carlswerk+press+schanzen
 Dieter Richrath Elektronik GmbH,Dieter Richrath Elektronik Gmbh,Schanzenstraße 39,electronics,,medium,https://richrath-elektronik.de/,,,,0,left out: no careers page,overture
@@ -114,6 +118,7 @@ dispo-Tf Education GmbH,dispo-Tf Education GmbH,Schanzenstr. 2-4,train driver tr
 Doc Brown GmbH,Doc Brown GmbH,Schanzenstraße 38,unknown small firm,,low,,,,,,left out: no website in the map data,overture
 DogDoor Consulting UG (haftungsbeschränkt),DogDoor Consulting UG (haftungsbeschränkt),Am Kabellager 11,consulting,,low,,,,,,left out: no website in the map data,lei
 DPU GmbH,,"Schanzenstraße 38, 51063 Köln",Film and TV production company,,low,http://produktionsunion.com/,,,,0,left out: scan: error,sweep:schanzen
+DPU GmbH (Deutsche ProduktionsUnion),,"Schanzenstr. 38, Geb. 81",TV production holding,,low,,,,,,"left out: insolvent, liquidated 2023",tenant list
 Drahtwerk St. Ingbert GmbH,Drahtwerk St. Ingbert GmbH,Schanzenstraße 28,wire manufacturing,,low,http://www.draht-dwi.de,,,,0,left out: scan: error,overture
 DUAL Deutschland GmbH,Dual Deutschland Gmbh,Schanzenstraße 36,insurance underwriting,Howden Group,medium,https://www.dualinsurance.com/de-de,https://hyperiongrp.wd3.myworkdayjobs.com/de-DE/Hyperion_External,workday,hyperiongrp/wd3/Hyperion_External,1,"held back: the group's board is worldwide, insurance, no IT job",overture+lei
 Duhamel Deutschland GmbH,,"Schanzenstraße 35 / Gebäude 381B, 51063 Köln",Audio modules and seat-reservation displays for rail vehicles (German arm of a French supplier),,medium,,,,,,left out: no careers page,sweep:schanzen
@@ -149,13 +154,14 @@ Glawe GmbH Unternehmensvermittlung,Glawe Gmbh Unternehmensvermittlung,Schanzenst
 GLB Parkland Verlags- und Vertriebsgesellschaft,Glb Parkland Verlags- Und Vertriebsgesellschaft,Schanzenstraße 33,book publisher,,medium,https://www.avus-bm.de/,https://www.avus-bm.de/jobangebote/,,,0,"left out: small, not IT, or no job list",overture
 Global Gastronomie- und Veranstaltungsgesellschaft mbH,,"Schanzenstraße 36 / Gebäude 197, 51063 Köln (office); venue E-Werk at Schanzenstraße 37",Operator of the E-Werk concert and event hall (events and catering),,low,https://www.e-werk-cologne.com/,,,,0,left out: scan: no jobs found,sweep:schanzen
 Graf Maschinenteile GmbH,Graf Maschinenteile Gmbh,Schanzenstraße 38,machine parts trade,,low,http://www.maschinenteile.de,,,,0,left out: scan: no jobs found,overture
-grandcentrix GmbH,grandcentrix GmbH,Schanzenstrasse 6-20,IoT software,Vodafone,high,https://grandcentrix.net,,,,0,left out: site refused automated visits,overture
+grandcentrix GmbH,grandcentrix GmbH,Schanzenstrasse 6-20,IoT software,Vodafone,high,https://grandcentrix.net,,,,0,"left out: its Personio board forbids reading in robots.txt and its site refuses automated visitors (English, IT-heavy: a good address for a direct application)",overture
 H & P Bauingenieure GmbH & Co. KG,H & P Bauingenieure Gmbh & Co,Schanzenstraße 31,civil engineering,,low,http://www.harms-partner.de,,,,13,"left out: scan: real job list (ad titles), no IT job in scope now",overture
 Hansen Kommunikation Collier GmbH,Hansen Kommunikation Collier Gmbh,Schanzenstraße 38,PR agency,,low,http://www.hansenkommunikation.de/impressum/,,,,0,left out: scan: no jobs found,overture
 Heinz von Heiden GmbH Massivhäuser,Heinz von Heiden GmbH Massivhäuser,,house building,,low,https://www.heinzvonheiden.de/,,,,9,"left out: scan: real job list (ad titles), no IT job in scope now",overture
 Hochschule für angewandtes Management,,"Schanzenstraße 2-4, 51063 Köln","Private university, study centre (office and teaching space)",,low,https://www.fham.de/,,,,6,"unclear: scan: public body, school, care, staffing firm or job board by its name or the m",sweep:addr-west+carlswerk+press+schanzen
 HPR Künstler & Medien GmbH,,"Schanzenstraße 30, 51063 Köln","Artist management and booking agency (comedy, entertainment)",,low,,,,,,left out: no website in the map data,sweep:schanzen
 Hunderunde GmbH,,"Schanzenstraße 21, 51063 Köln",Not stated in the source,,low,,,,,,left out: no website in the map data,sweep:gap
+IB West gGmbH,,Gewerbepark Schanzenstraße,education and social work (Internationaler Bund group),Internationaler Bund,low,https://www.internationaler-bund.de/,https://www.internationaler-bund.de/jobs-karriere/jobboerse,,,339,"left out: the group board lists no IT job (339 jobs, 0 IT)",tenant list
 icon,icon,Berliner Straße 67,design agency,,high,https://www.icon-design.de/,,,,,already in attempt-1 (new_employers:icon),osm+overture
 ifs campus media GmbH,,"Schanzenstraße 28, 51063 Köln",Subsidiary of the ifs Internationale Filmschule Köln; activity not checked,,low,,,,,,left out: no website in the map data,sweep:schanzen
 ifs internationale filmschule köln,ifs international filmschool cologne,Schanzenstraße 28,film school,,medium,https://www.filmschule.de/,https://www.filmschule.de/de/aktuelles?content=job,,,6,"held back: film school, no IT job",overture
@@ -166,6 +172,7 @@ Insigne real-estate GmbH,Insigne real-estate GmbH,Carlswerkstr. 13D,real estate,
 Insirah GmbH,Insirah Gmbh,Keupstraße 37,jewellery trade,,low,,,,,,left out: no website in the map data,overture
 Institut für Betriebliche Gesundheitsförderung BGF GmbH,,"Am Kabellager 5, 51063 Köln","Workplace health promotion institute, owned by AOK Rheinland/Hamburg",,low,https://www.bgf-institut.de,,,,2,"unclear: scan: links found, but the titles do not look like job ads",sweep:addr-idc
 Institut für Teamarbeit & Schulentwicklung,Institut Für Teamarbeit & Schulentwicklung,Keupstraße 48,teacher training institute,,low,http://teaminstitut-koeln.de/,,,,0,left out: scan: error,overture
+International Football Institute,,Schanzenstr. 2-4,football research and education institute,,low,,,,,,left out: small institute,press
 Internationales Fußball Institut,,"Schanzenstraße 2-4, 51063 Köln","Further-education institute for football management, linked to HAM",,low,,,,,,left out: no website in the map data,sweep:addr-west+carlswerk+press
 "IPROconsult GmbH, Zweigniederlassung Rheinland",IPROconsult GmbH Zweigniederlassung Rheinland Köln,Schanzenstraße 41,architecture and engineering,IPROconsult,medium,https://www.iproconsult.com,https://www.iproconsult.com/de/karriere/stellenangebote-und-bewerbungsprozess,,,31,"left out: small, not IT, or no job list",overture
 ISS Netzwerk gGmbH,ISS Netzwerk,Genovevastraße 94,social services,,low,http://www.iss-netzwerk.de,,,,9,"unclear: scan: public body, school, care, staffing firm or job board by its name or the m",overture
@@ -186,7 +193,9 @@ Konzept zum Wohnen Grundstückseigentümer GmbH,Konzept Zum Wohnen Grundstückse
 kuniva GmbH,,"Schanzenstraße 30, 51063 Köln",Software development (directory category 'Development'),,high,https://kuniva.de,,,,,left out: no careers page,sweep:gap
 KVB stop Von-Sparr-Straße,Köln Mülheim Von-sparr-strasse,Von-Sparr-Straße 66,public transport stop,Kölner Verkehrs-Betriebe,low,http://www.kvb-koeln.de/,,,,3,already in attempt-1,overture
 Köln Event Veranstaltungsgesellschaft mbH,,"Schanzenstraße 36 / Gebäude 197, 51063 Köln (office); venue Palladium at Schanzenstraße 40",Operator of the Palladium concert and event hall; venue listings also name it for the E-Werk,,low,https://www.palladium-koeln.de/,,,,0,left out: scan: no jobs found,sweep:schanzen
+Köln.Sport Verlag GmbH,,Schanzenstr. 36,"sports magazine publisher, 10-20 staff",,low,https://koelnsport-verlag.de/,,,,,left out: no jobs page,tenant list
 KölnKitas gGmbH,KölnKitas,Clevischer Ring 130,daycare operator,Stadt Köln,medium,https://www.koelnkitas.de,https://bewerbung.jugendhilfe-koeln.de/jobs,,,0,left out: public childcare,overture
+Königstein Holding GmbH,,Schanzenstr. 39,holding; the operating firm is IT staffing (Circle8 Deutschland),Circle8,low,,,,,,left out: holding / IT staffing,tenant list
 Lean Autovermietung GmbH,,"Schanzenstraße 41 d, 51063 Köln",Car rental / car subscription company on Fleetpool's brand portal,,medium,https://abo.fleetpool.de,https://www.ayvens.com/de-de/ueber-uns/karriere/aktuelle-stellenangebote/,workday,ayvens/wd3/AyvensCareers,0,already in attempt-1,sweep:gap
 like2drive GmbH,like2drive,Schanzenstraße 41 d,car subscription,,medium,https://www.like2drive.de/,,,,0,left out: no careers page,overture
 LOS! Medien GmbH,LOS! Medien GmbH,Schanzenstraße 35,media production,,medium,https://los-medien.de/,,,,,left out: no careers page,lei
@@ -271,6 +280,7 @@ Talkevent Software GmbH,Talkevent Software Gmbh,Carlswerkstraße 13B,event softw
 Tamesis DUAL Europe GmbH,Tamesis DUAL Europe GmbH,Schanzenstraße 36 (Gebäude 197),insurance underwriting,DUAL Group (Howden),medium,https://www.dualinsurance.com/europe,https://hyperiongrp.wd3.myworkdayjobs.com/de-DE/Hyperion_External,workday,hyperiongrp/wd3/Hyperion_External,,"left out: small, not IT, or no job list",lei
 Taxsolution GmbH,Taxsolution Gmbh - Steuerberater,Am Kabellager 11,tax advisory,,low,https://www.txso.de/,,,,0,left out: scan: no jobs found,overture
 Teltec AG,Teltec Köln,Schanzenstr. 29,broadcast equipment retail,,low,https://teltec.de/standort-koeln/,,,,,left out: not scanned,overture
+The Chocolate on the Pillow Group,,Loft Haus,hotel operator's head office,,low,,,,,,"left out: hotel operator, not an IT employer",press
 The&Partnership Germany GmbH,,"Schanzenstraße 6-20, 51063 Köln",advertising agency,,low,https://theandpartnership.com,,,,0,left out: not scanned,sweep:gap
 Think Big Event- und Veranstaltungsgesellschaft mbH,Think Big Event- Und Veranstaltungsgesellschaft,Schanzenstraße 36,event agency,,low,https://www.think-big-gmbh.de,,,,0,left out: scan: error,overture
 Toneheads GmbH,Toneheads Gmbh,Schanzenstraße 1,audio production,,low,http://www.toneheads.de,,,,0,left out: scan: no jobs found,overture
