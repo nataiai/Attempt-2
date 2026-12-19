@@ -208,6 +208,26 @@ What the deep look at the district added (19 Dec): tenant lists and press name e
 
 The lists are [`research/map_koeln_muelheim.csv`](research/map_koeln_muelheim.csv) (the district) and [`research/map_koeln.csv`](research/map_koeln.csv) (the checked Köln rows). One-person businesses, people's names and contact data are left out.
 
+## Other ways in (Köln, 19 Dec)
+
+The map finds offices, but not every firm has a sign on the door, and a Common Crawl list only finds what is already on a job board. So the Köln search also went in through evidence of other kinds. Each angle sees firms the others miss:
+
+| Angle | What it read | Found |
+|---|---|---|
+| GitHub organisations | organisations whose profile gives Köln as the location (`search/users`, then their public repos) | 560 orgs, 159 active since mid-2025 |
+| EU research funding | CORDIS bulk data (Horizon Europe, H2020): Köln-area companies in software, AI or robotics projects | 139 firms |
+| Federal Employment Agency | the public job search API, for **employer names only** (like arbeitnow) | 696 IT ads within 25 km, 278 employers |
+| Scientific papers | OpenAlex: companies in Köln and nearby whose staff publish in computer science or engineering | mostly big firms |
+| AI maps | appliedAI, KI.NRW's KI.Landkarte, Plattform Lernende Systeme, KölnBusiness's "KI in Köln" | about 90 firms |
+| Robotics and spin-offs | DLR Startup Factory, Uni Bonn PhenoRob, RWTH and Fraunhofer spin-off lists | about 40 firms |
+| Meetups | who hosts, sponsors and speaks at PyCologne, the Cologne AI & ML meetup, AI Tinkerers, CologneJS | 14 teams |
+| Start-ups | accelerator, university and VC portfolios (STARTPLATZ, Gateway, Capnamic), funding news, Hacker News "Who is hiring"; each HQ checked in the imprint | 29 Köln HQs new to attempt-1 |
+| Research and international | GESIS, the UN in Bonn, Bonn NGO headquarters, Max Planck institutes | 30+ boards |
+
+Each firm's careers page was then read with `check_sites.py` and chosen with `select_sites.py`, as for the map. **44 were added to attempt-1** (source `koeln-19dec`): all 44 boards read, 1,773 jobs listed, 378 in IT scope. Eight were left out with a reason (boards on Workable or HiBob, which the collector cannot read; empty boards; no IT jobs). Most young Köln firms run no job board at all: hiring is an e-mail or a contact form, so they stay research entries. The list is [`research/koeln_angles.csv`](research/koeln_angles.csv).
+
+Where the 44 came from: Employment Agency names 13, AI maps 7, robotics and spin-off lists 7, the Common Crawl-based board list of the EU job search 7, start-ups 5, GitHub and CORDIS 4, research bodies 1. The Employment Agency names reach established Köln employers that no start-up list has; the start-up, AI-map and meetup angles find the small HQs, most of which have no board yet. GitHub and CORDIS found many real tech firms, but few with a readable job board.
+
 ## How to rerun
 
 You need a local checkout of attempt-1 next to this repo, or `ATTEMPT1=/path/to/attempt-1`, with its dependencies installed (`pip install -e ../attempt-1`). The scripts reuse its code, so the checks match what the collector does.
